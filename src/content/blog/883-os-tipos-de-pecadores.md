@@ -19,7 +19,7 @@ Lista dos 15 tipos de pecadores condenados: </br>
 </br>
 Ora, as obras da carne são estas: fornicação, impureza, libertinagem, idolatria, superstição, inimizades, brigas, ciúmes, ódio, ambição, discórdias, partidos, invejas, bebedeiras, orgias e outras coisas semelhantes. Dessas coisas vos previno, como já vos preveni: os que as praticarem não herdarão o Reino de Deus! </br>
 Romanos 1,28-32</br>
-Lista dos 20 tipos de pecadores condenados: </br>
+Lista dos 21 tipos de pecadores condenados: </br>
 </br>
 Como não se preocupassem em adquirir o conhecimento de Deus, Deus entregou-os aos sentimentos depravados, e daí o seu procedimento indigno. São repletos de toda espécie de malícia, perversidade, cobiça, maldade; cheios de inveja, homicídio, contenda, engano, malignidade. São difamadores, caluniadores, inimigos de Deus, insolentes, soberbos, altivos, inventores de maldades, rebeldes contra os pais. São insensatos, desleais, sem coração, sem misericórdia. Apesar de conhecerem o justo decreto de Deus que considera dignos de morte aqueles que fazem tais coisas, não somente as praticam, como também aplaudem os que as cometem. </br>
 </br>
