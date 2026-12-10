@@ -1,5 +1,5 @@
 ---
-title: Aguardando o céu no puegatório
+title: Aguardando o céu no purgatório
 description: Artigo sobre a variedade das penas do purgatório
 pubDate: 2026-12-08
 heroImage: /images/posts/aguardando_no_purgatorio.png
