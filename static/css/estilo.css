@@ -59,3 +59,39 @@ article img {
   height: auto;
   border-radius: 4px;
 }
+
+/* Leitura de artigo para layouts/blog/single.html */
+.post-article {
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 6px;
+  padding: 28px 24px;
+}
+
+.post-header h1 {
+  margin-top: 0;
+  margin-bottom: 8px;
+  line-height: 1.25;
+  color: #1b365d;
+}
+
+.post-meta {
+  margin: 0 0 20px;
+  color: #6b7280;
+  font-size: 0.95rem;
+}
+
+.post-hero {
+  margin: 20px 0;
+}
+
+.post-hero img,
+.post-content img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 4px;
+}
+
+.post-content p {
+  margin-bottom: 16px;
+}
