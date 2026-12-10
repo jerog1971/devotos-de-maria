@@ -1,14 +1,16 @@
 {{ define "main" }}
-  <article>
-    <header>
+  <article class="post-article">
+    <header class="post-header">
       <h1>{{ .Title }}</h1>
       {{ with .Date }}
-        <p><time datetime="{{ .Format "2006-01-02T15:04:05Z07:00" }}">{{ .Format "02/01/2006" }}</time></p>
+        <p class="post-meta">
+          <time datetime="{{ .Format "2006-01-02T15:04:05Z07:00" }}">{{ .Format "02/01/2006" }}</time>
+        </p>
       {{ end }}
     </header>
 
     {{ with .Params.heroImage }}
-      <figure>
+      <figure class="post-hero">
         <img src="{{ . }}" alt="{{ $.Title }}" loading="eager">
       </figure>
     {{ end }}
