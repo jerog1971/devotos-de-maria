@@ -1,22 +1,22 @@
 backend:
   name: github
-  repo: jerog1971/devotos-de-maria # Substitua NOME-DO-SEU-REPOSITORIO pelo nome correto
-  branch: main
+  repo: jerog1971/devotos-de-maria
+  branch: migracao-hugo
   base_url: https://decap-oauth.jerog1971.workers.dev
   auth_endpoint: /auth
 
-media_folder: "public/images/posts" # Onde as imagens serão salvas no repositório
-public_folder: "/images/posts" # Como o Astro enxergará o caminho das imagens
+media_folder: "static/images/posts"
+public_folder: "/images/posts"
 
 collections:
   - name: "blog"
     label: "Artigos / Blog"
-    folder: "src/content/blog" # Ajuste se sua pasta de posts/artigos for 'src/pages/blog' ou similar
+    folder: "content/blog"
     create: true
     slug: "{{year}}-{{month}}-{{day}}-{{slug}}"
     fields:
       - { label: "Título", name: "title", widget: "string" }
-      - { label: "Descrição", name: "description", widget: "string" }
-      - { label: "Data de Publicação", name: "pubDate", widget: "datetime", format: "YYYY-MM-DD" }
+      - { label: "Descrição", name: "description", widget: "string", required: false }
+      - { label: "Data de Publicação", name: "date", widget: "datetime" }
       - { label: "Imagem de Capa/Principal", name: "heroImage", widget: "image", required: false }
       - { label: "Conteúdo do Artigo", name: "body", widget: "markdown" }
