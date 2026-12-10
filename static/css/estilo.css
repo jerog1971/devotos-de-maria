@@ -1,0 +1,61 @@
+/* static/css/estilo.css */
+body {
+  margin: 0;
+  font-family: Georgia, "Times New Roman", serif;
+  line-height: 1.7;
+  color: #1f2933;
+  background: #f8f7f4;
+}
+
+.container {
+  max-width: 780px;
+  margin: 0 auto;
+  padding: 24px 20px;
+}
+
+.site-header {
+  background: #1b365d;
+  color: #ffffff;
+  padding: 16px 20px;
+}
+
+.site-header a {
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.post-list {
+  list-style: none;
+  padding: 0;
+  margin: 20px 0;
+}
+
+.post-list li {
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 6px;
+  padding: 12px 16px;
+  margin-bottom: 10px;
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.post-list a {
+  color: #1b365d;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.post-date {
+  color: #6b7280;
+  font-size: 0.9rem;
+  white-space: nowrap;
+}
+
+article img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 4px;
+}
