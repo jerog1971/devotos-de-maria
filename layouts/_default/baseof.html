@@ -7,11 +7,18 @@
   <title>{{ if .IsHome }}{{ site.Title }}{{ else }}{{ .Title }} | {{ site.Title }}{{ end }}</title>
 </head>
 <body>
-  <header>
-    <a href="/">{{ site.Title }}</a>
+  <header class="site-header">
+    <div class="container">
+      <a href="/">{{ site.Title }}</a>
+    </div>
   </header>
-  <main>
+  <main class="container">
     {{ block "main" . }}{{ end }}
   </main>
+  <footer class="site-footer">
+    <div class="container">
+      <p>{{ site.Title }}</p>
+    </div>
+  </footer>
 </body>
 </html>
