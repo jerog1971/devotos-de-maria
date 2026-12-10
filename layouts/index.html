@@ -2,14 +2,16 @@
   <h1>{{ site.Title }}</h1>
   <p>Últimos artigos publicados:</p>
 
-  <ul>
+  <ul class="post-list">
     {{ range first 20 (where site.RegularPages "Section" "blog").ByDate.Reverse }}
       <li>
         <a href="{{ .RelPermalink }}">{{ .Title }}</a>
         {{ with .Date }}
-          <small>— {{ .Format "02/01/2006" }}</small>
+          <span class="post-date">— {{ .Format "02/01/2006" }}</span>
         {{ end }}
       </li>
     {{ end }}
   </ul>
+
+  <p><a href="/blog/">Ver todos os artigos →</a></p>
 {{ end }}
