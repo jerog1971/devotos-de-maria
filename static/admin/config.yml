@@ -1,7 +1,7 @@
 backend:
   name: github
   repo: jerog1971/devotos-de-maria
-  branch: migracao-hugo
+  branch: main
   base_url: https://decap-oauth.jerog1971.workers.dev
   auth_endpoint: /auth
 
