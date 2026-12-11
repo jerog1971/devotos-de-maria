@@ -15,10 +15,29 @@
   <main class="container">
     {{ block "main" . }}{{ end }}
   </main>
-  <footer class="site-footer">
-    <div class="container">
-      <p>{{ site.Title }}</p>
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-verses">
+      <div class="footer-verse">
+        <strong>1ª Pedro 3,15:</strong>
+        <p>Estais sempre pronto a responder em vossa defesa a todo aquele que vos pedir a razão da vossa esperança.</p>
+      </div>
+      <div class="footer-verse">
+        <strong>Atos 5,29:</strong>
+        <p>Importa obedecer antes a Deus do que aos homens.</p>
+      </div>
+      <div class="footer-verse">
+        <strong>Hebreus 12,4:</strong>
+        <p>Ainda não tendes resistido até ao sangue, na luta contra o pecado.</p>
+      </div>
     </div>
-  </footer>
+
+    <hr class="footer-divider">
+
+    <p class="footer-copy">
+      &copy; {{ now.Year }} Jefferson Roger — Criado em 2014 e Desenvolvido em <span class="footer-brand">Hugo</span>.
+    </p>
+  </div>
+</footer>
 </body>
 </html>
