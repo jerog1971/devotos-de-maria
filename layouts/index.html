@@ -18,15 +18,15 @@
         {{ $rest := after 1 $paginator.Pages }}
         {{ if gt (len $rest) 0 }}
           <div class="post-grid">
-            {{ range first 12 $rest }}
+            {{ range $card := first 12 $rest }}
               <article class="grid-card">
-                {{ with .Params.heroImage }}
-                  <a href="{{ $.RelPermalink }}" class="grid-thumb">
-                    <img src="{{ . }}" alt="{{ $.Title }}">
+                {{ with $card.Params.heroImage }}
+                  <a href="{{ $card.RelPermalink }}" class="grid-thumb">
+                    <img src="{{ . }}" alt="{{ $card.Title }}">
                   </a>
                 {{ end }}
-                <h2 class="grid-title"><a href="{{ .RelPermalink }}">{{ .Title }}</a></h2>
-                <p class="post-date-label">{{ .Date.Format "02/01/2006" }}</p>
+                <h2 class="grid-title"><a href="{{ $card.RelPermalink }}">{{ $card.Title }}</a></h2>
+                <p class="post-date-label">{{ $card.Date.Format "02/01/2006" }}</p>
               </article>
             {{ end }}
           </div>
