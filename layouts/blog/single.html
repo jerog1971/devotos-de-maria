@@ -9,9 +9,10 @@
       {{ end }}
     </header>
 
-    {{ with .Params.heroImage }}
+    {{ $hasBodyImg := in .Content "<img" }}
+    {{ if and .Params.heroImage (not $hasBodyImg) }}
       <figure class="post-hero">
-        <img src="{{ . }}" alt="{{ $.Title }}" loading="eager">
+        <img src="{{ .Params.heroImage }}" alt="{{ $.Title }}" loading="eager">
       </figure>
     {{ end }}
 
