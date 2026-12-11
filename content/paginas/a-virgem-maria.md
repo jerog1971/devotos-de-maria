@@ -1,45 +1,44 @@
 ---
 title: 'A Virgem Maria'
 description: 'Coletânea de links, artigos e relatos sobre a Santíssima Virgem Maria e Suas aparições'
-heroImage: '/images/paginas/a-virgem-maria.png'
 ---
 
 ![Virgem Maria](/images/virgem_maria.png)
 
 ### Artigos e Devocionários
 
-* [01 - A Virgem Maria em Medjugorje](/blog/198-a-virgem-maria-em-medjugorge/)
-* [02 - Os 10 segredos de Medjugorje - parte 01](/blog/1808-os-10-segredos-de-medjugorje-parte-01/)
-* [03 - Os 10 segredos de Medjugorje - parte 02](/blog/1004-os-10-segredos-de-medjugorje-parte-02/)
-* [04 - Os 10 segredos de Medjugorje - parte 03](/blog/1804-os-10-segredos-de-medjugorje-parte-03/)
-* [05 - Mensagem de Nossa Senhora](/blog/1581-mensagem-de-nossa-senhora-em-02-de-maio-de-2018/)
-* [06 - Não faça pela metade](/blog/212-não-faça-pela-metade/)
-* [07 - Palavras de Nossa Senhora](/blog/2044-palavras-de-nossa-senhora/)
-* [08 - A intercessão de Nossa Senhora](/blog/683-a-intercessão-de-nossa-senhora/)
-* [09 - Depoimento de um bispo](/blog/1918-depoimento-de-um-bispo/)
-* [10 - Saindo do caminho da perdição](/blog/1150-saindo-do-caminho-da-perdição/)
-* [11 - Por que dos segredos de Medjugorje?](/blog/660-já-pararam-para-pensar-no-por-que-dos-segredos-de-/)
-* [12 - A maior dor de Mirjana](/blog/029-a-maior-dor-de-mirjana/)
-* [13 - A presença da Virgem Maria](/blog/711-a-presença-da-virgem-maria/)
-* [14 - A Virgindade de Maria](/blog/1988-a-virgindade-de-maria/)
-* [15 - A assistência de Maria aos pecadores](/blog/2101-a-assistência-de-maria-aos-pecadores/)
-* [16 - O início das aparições em Medjugorje](/blog/1118-o-início-das-aparições-em-medjugorje/)
-* [17 - O devoto de Maria não se perde](/blog/237-o-devoto-de-maria-não-se-perde/)
-* [18 - Aparições públicas da Virgem Maria](/blog/1286-aparições-públicas-da-virgem-maria/)
-* [19 - Será que ela ajuda mesmo?](/blog/1272-será-que-ela-ajuda-mesmo/)
+* [01 - A Virgem Maria em Medjugorje](/blog/a-virgem-maria-em-medjugorge/)
+* [02 - Os 10 segredos de Medjugorje - parte 01](/blog/os-10-segredos-de-medjugorje-parte-01/)
+* [03 - Os 10 segredos de Medjugorje - parte 02](/blog/os-10-segredos-de-medjugorje-parte-02/)
+* [04 - Os 10 segredos de Medjugorje - parte 03](/blog/os-10-segredos-de-medjugorje-parte-03/)
+* [05 - Mensagem de Nossa Senhora](/blog/mensagem-de-nossa-senhora-em-02-de-maio-de-2018/)
+* [06 - Não faça pela metade](/blog/não-faça-pela-metade/)
+* [07 - Palavras de Nossa Senhora](/blog/palavras-de-nossa-senhora/)
+* [08 - A intercessão de Nossa Senhora](/blog/a-intercessão-de-nossa-senhora/)
+* [09 - Depoimento de um bispo](/blog/depoimento-de-um-bispo/)
+* [10 - Saindo do caminho da perdição](/blog/saindo-do-caminho-da-perdição/)
+* [11 - Por que dos segredos de Medjugorje?](/blog/já-pararam-para-pensar-no-por-que-dos-segredos-de-medjugorje/)
+* [12 - A maior dor de Mirjana](/blog/a-maior-dor-de-mirjana/)
+* [13 - A presença da Virgem Maria](/blog/a-presença-da-virgem-maria/)
+* [14 - A Virgindade de Maria](/blog/a-virgindade-de-maria/)
+* [15 - A assistência de Maria aos pecadores](/blog/a-assistência-de-maria-aos-pecadores/)
+* [16 - O início das aparições em Medjugorje](/blog/o-início-das-aparições-em-medjugorje/)
+* [17 - O devoto de Maria não se perde](/blog/o-devoto-de-maria-não-se-perde/)
+* [18 - Aparições públicas da Virgem Maria](/blog/aparições-públicas-da-virgem-maria/)
+* [19 - Será que ela ajuda mesmo?](/blog/será-que-ela-ajuda-mesmo/)
 
 ---
 
-* [Papa Francisco duvida das aparições de Medjugorje](/blog/1347-papa-francisco-duvida-das-aparições-de-medjugorje/)
+* [Papa Francisco duvida das aparições de Medjugorje](/blog/papa-francisco-duvida-das-aparições-de-medjugorje/)
 
 ---
 
 ### Outras Devoções Marianas
 
-* [Nossa Senhora de Fátima](/blog/1425-13-de-maio-nossa-senhora-de-fátima/)
-* [Nossa Senhora das Graças](/blog/1531-nossa-senhora-das-graças/)
-* [Nossa Senhora das Lágrimas](/blog/1861-nossa-senhora-das-lágrimas/)
-* [O Santo Rosário](/blog/753-o-rosário/)
+* [Nossa Senhora de Fátima](/blog/13-de-maio-nossa-senhora-de-fátima/)
+* [Nossa Senhora das Graças](/blog/nossa-senhora-das-graças/)
+* [Nossa Senhora das Lágrimas](/paginas/nossa-senhora-das-lagrimas/)
+* [O Santo Rosário](/blog/o-rosário/)
 
 ---
 
