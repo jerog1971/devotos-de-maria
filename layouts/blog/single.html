@@ -1,0 +1,23 @@
+{{ define "main" }}
+  <article class="post-article">
+    <header class="post-header">
+      <h1>{{ .Title }}</h1>
+      {{ with .Date }}
+        <p class="post-meta">
+          <time datetime="{{ .Format "2006-01-02T15:04:05Z07:00" }}">{{ .Format "02/01/2006" }}</time>
+        </p>
+      {{ end }}
+    </header>
+
+    {{ $hasBodyImg := in .Content "<img" }}
+    {{ if and .Params.heroImage (not $hasBodyImg) }}
+      <figure class="post-hero">
+        <img src="{{ .Params.heroImage }}" alt="{{ $.Title }}" loading="eager">
+      </figure>
+    {{ end }}
+
+    <div class="post-content">
+      {{ .Content }}
+    </div>
+  </article>
+{{ end }}

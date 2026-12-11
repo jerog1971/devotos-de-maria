@@ -1,0 +1,26 @@
+{{ define "main" }}
+  <h1>{{ .Title }}</h1>
+
+  <ul class="post-list">
+    {{ range .Paginator.Pages }}
+      <li>
+        <a href="{{ .RelPermalink }}">{{ .Title }}</a>
+        {{ with .Date }}
+          <span class="post-date">— {{ .Format "02/01/2006" }}</span>
+        {{ end }}
+      </li>
+    {{ end }}
+  </ul>
+
+  {{ if gt .Paginator.TotalPages 1 }}
+    <nav class="pagination" aria-label="Paginação">
+      {{ with .Paginator.Prev }}
+        <a href="{{ .URL }}">Anterior</a>
+      {{ end }}
+      <span>Página {{ .Paginator.PageNumber }} de {{ .Paginator.TotalPages }}</span>
+      {{ with .Paginator.Next }}
+        <a href="{{ .URL }}">Próxima</a>
+      {{ end }}
+    </nav>
+  {{ end }}
+{{ end }}

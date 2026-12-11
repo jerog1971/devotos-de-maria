@@ -1,0 +1,15 @@
+{{ define "main" }}
+  <section class="search-page">
+    <h1>{{ .Title }}</h1>
+    <div id="search"></div>
+  </section>
+  <link href="/pagefind/pagefind-ui.css" rel="stylesheet">
+  <script src="/pagefind/pagefind-ui.js"></script>
+  <script>
+    window.addEventListener("DOMContentLoaded", function () {
+      if (window.PagefindUI) {
+        new PagefindUI({ element: "#search", showSubResults: true });
+      }
+    });
+  </script>
+{{ end }}

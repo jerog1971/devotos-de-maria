@@ -1,0 +1,49 @@
+{{ define "main" }}
+  {{ $posts := where .Site.RegularPages "Section" "blog" }}
+  {{ $paginator := .Paginate $posts 13 }}
+
+  <div class="home-feed">
+    {{ range $i, $page := $paginator.Pages }}
+      {{ if eq $i 0 }}
+        <article class="hero-post">
+          {{ with $page.Params.heroImage }}
+            <a href="{{ $page.RelPermalink }}" class="hero-thumb">
+              <img src="{{ . }}" alt="{{ $page.Title }}">
+            </a>
+          {{ end }}
+          <h1 class="hero-title"><a href="{{ $page.RelPermalink }}">{{ $page.Title }}</a></h1>
+          <p class="post-date-label">{{ $page.Date.Format "02/01/2006" }}</p>
+        </article>
+
+        {{ $rest := after 1 $paginator.Pages }}
+        {{ if gt (len $rest) 0 }}
+          <div class="post-grid">
+            {{ range $card := first 12 $rest }}
+              <article class="grid-card">
+                {{ with $card.Params.heroImage }}
+                  <a href="{{ $card.RelPermalink }}" class="grid-thumb">
+                    <img src="{{ . }}" alt="{{ $card.Title }}">
+                  </a>
+                {{ end }}
+                <h2 class="grid-title"><a href="{{ $card.RelPermalink }}">{{ $card.Title }}</a></h2>
+                <p class="post-date-label">{{ $card.Date.Format "02/01/2006" }}</p>
+              </article>
+            {{ end }}
+          </div>
+        {{ end }}
+      {{ end }}
+    {{ end }}
+
+    {{ if gt $paginator.TotalPages 1 }}
+      <nav class="pagination-bar" aria-label="Paginação de artigos">
+        {{ if $paginator.HasPrev }}
+          <a class="pagination-btn" href="{{ $paginator.Prev.URL }}">← Anteriores</a>
+        {{ end }}
+        <span class="pagination-status">Página {{ $paginator.PageNumber }} de {{ $paginator.TotalPages }}</span>
+        {{ if $paginator.HasNext }}
+          <a class="pagination-btn" href="{{ $paginator.Next.URL }}">Próximos →</a>
+        {{ end }}
+      </nav>
+    {{ end }}
+  </div>
+{{ end }}

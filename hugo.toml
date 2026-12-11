@@ -1,0 +1,12 @@
+baseURL = "https://devotos-de-maria.com.br/"
+languageCode = "pt-br"
+title = "Devotos de Maria"
+staticDir = ["static", "public"]
+
+[permalinks]
+  blog = "/blog/:slug/"
+
+[markup]
+  [markup.goldmark]
+    [markup.goldmark.renderer]
+      unsafe = true
