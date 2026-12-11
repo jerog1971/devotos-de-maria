@@ -95,3 +95,60 @@ article img {
 .post-content p {
   margin-bottom: 16px;
 }
+
+/* Rodapé com colunas bíblicas e crédito do Hugo */
+.site-footer {
+  background: #050505;
+  color: #e5e7eb;
+  padding: 36px 20px 28px;
+  margin-top: 40px;
+}
+
+.footer-inner {
+  max-width: 1080px;
+  margin: 0 auto;
+}
+
+.footer-verses {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 32px;
+}
+
+.footer-verse strong {
+  display: block;
+  color: #ffffff;
+  margin-bottom: 8px;
+  font-size: 1rem;
+}
+
+.footer-verse p {
+  margin: 0;
+  color: #d1d5db;
+  font-size: 0.92rem;
+  line-height: 1.5;
+}
+
+.footer-divider {
+  border: 0;
+  border-top: 1px solid #262626;
+  margin: 28px 0 20px;
+}
+
+.footer-copy {
+  margin: 0;
+  text-align: center;
+  color: #9ca3af;
+  font-size: 0.9rem;
+}
+
+.footer-brand {
+  color: #ef4444;
+}
+
+@media (max-width: 768px) {
+  .footer-verses {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+}
