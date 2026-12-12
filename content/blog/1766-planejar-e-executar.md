@@ -14,10 +14,6 @@ Quem vos escreve, em tempos passados era uma pessoa que definiam como calmo, obj
 
 Voltando ao assunto que mencionei linhas atrás, as corridas, a foto deste artigo ilustra minha chegada na supermaratona de Urubici-SC em junho de 2011. Prova de montanha de 52km. Não existe nesse tipo de prova a condição de se correr em velocidade e sim completar o percurso da melhor forma possível e sem, é claro machucar-se, uma vez que o trajeto não acontece por vias pavimentadas e sim em meio à natureza, matas, carreiros e trilhas. São provas duríssimas que exigem grande esforço físico e mental porque ela coloca o atleta numa condição de solidão e silêncio por muitas horas. Ouve-se apenas o som das passadas e a respiração. É uma prova silenciosa onde os competidores economizam energia não falando. Nessa chegada, após 6h36min fui acompanhado nos últimos 300 metros pela minha filha mais velha Yasmin, que na ocasião tinha 8 anos. Todo o cansaço, todo o planejamento, meses de preparação e dedicação todos os dias da semana, tudo foi substituído pela alegria de poder completar a prova, ser recebido pela família, que aguardava na chegada e escoltado pela Yasmin, que aguardou ansiosa a chegada do seu pai. Fica a satisfação, a boa lembrança e os votos de que essa participação, desde o primeiro dia de treino até a entrega da medalha, sirva de exemplo de que tudo na vida pode ser realizado, com preparo, planejamento, organização, dedicação e execução. Nesta vida que é para o corpo e para a alma.
 
-Artigos relacionados:
-
-<a href="https://devotos-de-maria.blogspot.com.br/2017/02/nosso-tempo-e-os-filhos.html" target="_blank">Nosso tempo e os filhos</a>
-
-<a href="https://devotos-de-maria.blogspot.com.br/2017/02/e-preciso-ser-exemplo-e-testemunhar-com.html" target="_blank">É preciso ser exemplo e testemunhar com a vida</a>
+</a>
 
 fonte: Jefferson Roger

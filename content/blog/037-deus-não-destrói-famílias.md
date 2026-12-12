@@ -18,9 +18,8 @@ Como vemos, não é assim que funciona; casamentos não são temporários enquan
 </br>
 Homem casado não pode ter namorado, mulher casada não pode ter namorado. Se o casal se separa por incompatibilidade severa que não torne possível a convivência no mesmo local, é possível a separação, mas apenas fisicamente, enquanto vivos ainda são casados, pois a “regra”, que é divina, não foi alterada. O que fazem as pessoas? Ignoram. Separam-se, começam a viverem com outra pessoa como se estivesse tudo bem, num estado público de pecado grave e isso nem ao menos lhes causam algum sentimento de dever não cumprido perante o criador. Deus não destrói famílias, as pessoas tentando viverem sem que Deus faça parte de suas famílias permitem que o mal interaja com elas e as tentações às convençam de coisas diferentes. Tua família, dada por Deus não corre o risco de ter sido dada por ele por engano, ou depois de um tempo ele viu que “isso não era bom” e resolveu desmanchar tudo isso (sua família) e recomeçar sua história. Olhos e ouvidos abertos como nos ensinou Jesus, vigiai e orai sem cessar para não cairdes em tentação porque o espírito está pronto mas a carne é fraca.</br>
 </br>
-Artigo relacionado:</br>
-</br>
-<a href="https://vinde-benditos.blogspot.com/2017/03/destruicao-das-familias.html">Destruição das Famílias</a>
+
+</a>
 </br>
 </br>
 fonte: Jefferson Roger

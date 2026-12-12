@@ -16,10 +16,6 @@ Nosso corpo se comporta como uma criança birrenta que esperneia e faz aquele dr
 
 No entanto essa ordem se altera se um dos nossos inimigos da alma, que são três, conseguirem êxito contra nossa santidade. O mundo, o corpo e o diabo tentam invadir nosso centro de comando, o coração, para então embotar nossa mente e tomar as rédeas de nossas atitudes. Pecado gera pecado e seu sabor é muito gostoso na boca (se fazer), mas quando chega no estômago (depois que se fez), sua essência aparece e todo um mal-estar acontece (no coração e consciência). Se não dobrarmos nossas vontades e não utilizarmos constantemente a virtude da temperança, facilmente, mas muito facilmente nossa balança irá pender para o lado das facilidades, prazeres e falta de compromissos com tudo que é sério e realmente importa e contribui para nossa salvação. Quando se modera os prazeres sensíveis através da virtude da temperança, o que se faz é corrigir o uso que fazemos dos sentidos e da mente. Por isso se chamam prazeres sensíveis, pois é tudo aquilo que pode ser sentido e experimentado. Corrigindo o uso dos sentidos mantendo cada um dentro da sua finalidade, a tentação da curiosidade se manterá afastada e não haverá vontade de “se ver como é” isso ou aquilo. Quando cedemos um pouco isso não importa porque de fato cedemos por inteiro abrindo toda a nossa guarda. Ou alguém já ouviu dizer que fulano teve um meio tombo? Levou um tombo pela metade? Quando se cai, realmente se cai, não se cai um pouco. Então, sigamos em frente colocando todos os dons recebidos de Deus ao seu serviço, primeiramente, depois ao serviço do próximo e posteriormente ao nosso serviço pois do contrário, sem a temperança, nossa vida será temperada com o veneno do inimigo.
 
-Artigos relacionados:
-
-<a href="https://www.devotos-de-maria.com.br/2016/06/o-desequilibrio-das-pessoas.html" target="_blank">O desequilíbrio das pessoas</a>
-
-<a href="https://www.devotos-de-maria.com.br/2016/05/haja-paciencia.html" target="_blank">Haja Paciência</a><br />
+</a><br />
 
 fonte: Jefferson Roger

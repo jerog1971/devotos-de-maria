@@ -18,8 +18,6 @@ Se damos ouvidos precisamos estar preparados. Podemos ouvir o que queremos ou n�
 
 1ª Tessalonicenses 5,14-19 e 21 – “Pedimo-vos, porém, irmãos, corrigi os desordeiros, encorajai os tímidos, amparai os fracos e tende paciência para com todos. Vede que ninguém pague a outro mal por mal. Antes, procurai sempre praticar o bem entre vós e para com todos. Vivei sempre contentes. Orai sem cessar. Em todas as circunstâncias, dai graças, porque esta é a vosso respeito a vontade de Deus em Jesus Cristo. Não extingais o Espírito. Examinai tudo: abraçai o que é bom.”
 
-Artigo relacionado:
-
-<a href="http://devotos-de-maria.blogspot.com.br/2017/04/somos-perfeitos-ou-imperfeitos.html" target="_blank">Somos Perfeitos ou Imperfeitos?</a>
+</a>
 
 fonte: Jefferson Roger

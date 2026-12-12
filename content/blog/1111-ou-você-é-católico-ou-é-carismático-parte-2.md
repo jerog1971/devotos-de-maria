@@ -14,8 +14,6 @@ Qualquer um que tenha frequentado um grupo de oração da renovação carismáti
 
 A bagunça e extravagância é uma nota inconfundível de qualquer reunião carismática digna do nome. Quem conviveu, sabe muito bem disso. Não é o mau carismático que ignora a ordem e a dignidade, mas é o carismático tal e qual. 1ª Coríntios 14,34 - “As mulheres estejam caladas nas igrejas, por que não lhes é permitido falar, mas devem estar sujeitas, como também o ordena a lei.”, eis outro preceito simplesmente ignorado por eles em suas reuniões. <a href="https://www.devotos-de-maria.com.br/2020/03/ou-voce-e-catolico-ou-e-carismatico_27.html" target="_blank">(continua na parte 3)</a>
 
-Artigo relacionado:
-
-<a href="https://www.devotos-de-maria.com.br/2016/02/nao-seja-um-carismatico.html" target="_blank">Não seja um carismático</a>
+</a>
 
 Fonte: Jefferson Roger e adaptação do site controversiacatolica

@@ -15,8 +15,6 @@ A gula consiste em não se contentar e querer sempre mais e mais. Alguém enxerg
 Não devia ser assim, mas é; ao nosso redor nos deparamos não com cenas como a dessa foto, no país em que vivemos, mas nos acostumamos a ser indiferentes quando vemos pessoas que vivem nas ruas de nossa cidade se alimentando de restos e de doações pontuais. Que Deus olhe por todos e que em sua justiça divina recompense e sentencie a todos conforme suas obras. Isso é uma certeza dita pelo próprio Cristo (Apocalipse 22,12). Às vezes achamos que não podemos resolver o problema da fome mundial, nos julgamos uma gota no oceano. É verdade, somos uma gota mesmo, mas já dizia Santa Teresa de Calcutá “que sem essa gota o oceano será menor.”
 Podemos muito, não nos enganemos, somos filhos do altíssimo. Podemos rezar por todos, concretamente fazermos parte de alguma entidade que ajuda os mais necessitados, podemos (e devemos) contribuir com o dízimo até porque nós temos o que comer em nossas casas e podemos sair do trivial da rotina alimentar fazendo passeios culinários e gastronômicos. Gostamos de tantos alimentos e de alguns nem tão saudáveis. Ficamos de namoro com a gula e deixamos que ela invada nossas vidas em outras áreas. Que perigo! Se temos o pão nosso de cada dia, tanto material quanto espiritual, que agradeçamos a Deus. Os dons, vale lembrar, são distribuídos pelo Espírito Santo como ele quer para o “bem comum”. Para o bem comum e não para o bem do nosso próprio umbigo.  Jesus disse que até um copo de água que dermos não ficará sem recompensa e por que tantos não fazem nem isso?
 
-Artigo relacionado:
-
-<a href="https://devotos-de-maria.blogspot.com.br/2017/07/escravos-ate-da-comida.html" target="_blank">Escravos até da comida</a>
+</a>
 
 fonte: Jefferson Roger

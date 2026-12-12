@@ -18,10 +18,6 @@ Mas, se você está puto da vida com o diabo é bom sinal, significa que tudo aq
 
 Ah não é assim? Você acha que ele tem razão em algumas coisas e que Deus não é o dono de toda a verdade? Algumas coisas que os homens colocam como verdade se encaixam melhor para você em sua vida do que tudo aquilo que Deus te ensina? Cuidado! Jesus disse que não podemos servir a dois senhores e disse que o morno ele vomita.
 
-Artigos relacionados:
-
-<a href="https://www.devotos-de-maria.com.br/2017/04/homossexualismo-e-as-sagradas-escrituras.html" target="_blank">Homossexualismo e as sagradas escrituras</a>
-
-<a href="https://www.devotos-de-maria.com.br/2017/05/lgbt-direitos-iguais.html" target="_blank">LGBT - Direitos Iguais?</a>
+</a>
 
 Fonte: Jefferson Roger

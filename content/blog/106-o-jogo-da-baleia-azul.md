@@ -15,14 +15,6 @@ E se não é extrema essa vigilância, nos distraímos e distraídos agimos com 
 
 Primeiramente os danos são pessoais, no corpo, depois na mente, na alma e no coração. Também se alastram seus efeitos colaterais de variadas espécies sobre os que nos cercam. Aqui falo das famílias, que também serão afetadas pois um de seus membros trouxe as mazelas do mundo para dentro do lar. Trouxe a semente do mal para dentro de casa. Por isso é imprescindível contarmos com toda a ajuda celeste, sempre importantíssima e indispensável para mantermos fora de nossas casas, todas as formas de mal. Assim, dessa forma, pais e filhos unidos em torno do Cristo e em comunhão, conseguirão proferir na oração do Pai Nosso, um sincero desejo de que Deus, “não nos deixeis cair em tentação, mas livrai-nos do mal, amém!”
 
-Artigos relacionados:
-
-<a href="http://devotos-de-maria.blogspot.com.br/2016/07/o-jogo-do-charlie-e-fe-catolica.html" target="_blank">O jogo do Charlie</a>
-
-<a href="http://devotos-de-maria.blogspot.com.br/2015/12/primeiro-deus.html" target="_blank">Regido por Deus</a>
-
-<a href="http://devotos-de-maria.blogspot.com.br/2016/08/pokemon-go-pode-ou-nao-pode.html" target="_blank">Pokémon Go, pode ou não pode?</a>
-
-<a href="http://devotos-de-maria.blogspot.com.br/2016/07/tempo-x-vicio.html" target="_blank">Tempo x Vício</a>
+</a>
 
 fonte: Jefferson Roger

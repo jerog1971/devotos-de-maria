@@ -20,8 +20,6 @@ No entanto a tarefa é bem difícil porque num mundo como o de hoje, onde o mark
 
 Empunhemos nossa bandeira de cristãos, que é a nossa cruz (Lucas 9,23) e não relaxemos em nenhuma etapa de nossas vidas para “torcermos o pepino e de ensinarmos os outros a torcerem o pepino”, e como diz o ditado, “desde pequenino”, pois afinal é preciso, como diz o apóstolo quanto aos filhos, “cria-los na educação e doutrina do Senhor” (Efésios 6,4).
 
-Artigo Relacionado:
-
-<a href="http://devotos-de-maria.blogspot.com.br/2016/05/primeiro-o-reino-de-deus.html" target="_blank">Primeiro o Reino de Deus - 30/05/2016</a>
+</a>
 
 fonte: Jefferson Roger

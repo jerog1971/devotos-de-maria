@@ -24,8 +24,6 @@ Duas pessoas que se amam sempre estão a repetir as mesmas juras e atitudes de a
 
 Os que rezam diariamente o seu Rosário são como os membros de uma família que todos os dias dispõem de alguns momentos para ficarem com seus familiares, para uma troca de companhia, para mostrar agradecimento, ajudar e trocar experiências e ensinamentos. É o intercâmbio e a troca do amor, de um para com todos, de todos para com um e entre todos. Na família, o reencontro no lar, depois de um dia de muitos acontecimentos para seus membros não é uma coisa qualquer, é motivo de celebração e agradecimento porque saímos cedo de casa e não sabemos se todos vamos nos reencontrar no fim do dia. O Rosário coloca uma direção e fornece uma disciplina mental e espiritual para quem o recita. O foco é Jesus e nessa meditação sobre seu evangelho vamos recorrendo a Maria Santíssima para que ela nos ajude a nos configurarmos ao seu filho, fazermos tudo que ele nos disser e vivermos segundo a vontade do Pai.
 
-Artigo relacionado:
-
-<a href="http://devotos-de-maria.blogspot.com.br/2017/03/a-arma.html" target="_blank">A arma</a>
+</a>
 
 fonte: Jefferson Roger

@@ -22,8 +22,6 @@ Eclesiástico 34,10 – “Aquele que não tem experiência pouca coisa sabe, ma
 
 Como vemos, dificuldades nos cercam durante a vida, fazem parte das provações, tribulações e sofrimentos pelos quais devemos todos passar para crescermos no amor e na santidade. Se é possível ao corredor atleta vencer a dificuldade de se correr no frio da noite, não desanimando porque a temperatura é baixa, chove e está ventando, muito mais deve ser o empenho que devemos ter em vencer qualquer dificuldade espiritual que possa nos afastar a alma de sua salvação. Se sentimos o peso dela, da dificuldade, Jesus nos ensinou o que fazer (João 15,5), é preciso acorrermos a ele que nos aliviará o fardo. Do contrário corremos o risco de tornar as dificuldades doentes e crônicas, não nos abandonando mais e nos impedindo de nos tornarmos pessoas melhores.
 
-Artigo relacionado:
-
-<a href="http://devotos-de-maria.blogspot.com.br/2016/05/haja-paciencia.html" target="_blank">Haja Paciência</a>
+</a>
 
 fonte: Jefferson Roger

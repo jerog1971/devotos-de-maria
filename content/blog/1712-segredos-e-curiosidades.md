@@ -37,7 +37,9 @@ secretamente (aos olhos alheios, mas não aos olhos de Deus).<o:p></o:p></p>
 
 <p class="MsoNormal">Eclesiastes 12,13-14 – “Em conclusão: tudo bem entendido,
 teme a Deus e observa seus preceitos, é este o dever de todo homem. Deus fará
-prestar contas de tudo o que está oculto, todo ato, seja ele bom ou mau”.<o:p></o:p></p><p class="MsoNormal">Artigo relacionado:</p><p class="MsoNormal"><a href="https://www.devotos-de-maria.com.br/2016/04/o-perigo-da-curiosidade.html" target="_blank">O perigo da curiosidade</a><br /></p>
+prestar contas de tudo o que está oculto, todo ato, seja ele bom ou mau”.<o:p></o:p></p><p class="MsoNormal">
+
+</a><br /></p>
 
 <p class="MsoNormal">Fonte: Jefferson Roger<o:p></o:p></p></div>
 

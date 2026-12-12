@@ -47,7 +47,9 @@ alto, as coisas que não passam. Nosso agradecimento a Deus por colocar esse
 homem em nossas vidas e nosso reconhecimento e apreço cada vez mais crescente à
 sua pessoa, tão querida em nossas famílias.<o:p></o:p></p>
 
-<p class="MsoNormal">Artigo relacionado:</p><p class="MsoNormal"><a href="https://www.devotos-de-maria.com.br/2020/08/sacerdotes-do-senhor.html" target="_blank">Sacerdotes do Senhor</a><br /></p><p class="MsoNormal">Fonte: Jefferson Roger<o:p></o:p></p></div>
+<p class="MsoNormal">
+
+</a><br /></p><p class="MsoNormal">Fonte: Jefferson Roger<o:p></o:p></p></div>
 
 <br /> 
 

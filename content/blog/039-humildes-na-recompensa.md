@@ -22,9 +22,7 @@ Mais recentemente recebi mais alguns agradecimentos de pais e seus filhos por oc
 [1/5 22:05] ‪+55 41 XXXX-XXXX‬: Obrigado Catequista
 [1/5 22:06] ‪+55 41 XXXX-XXXX: Seus ensinamentos eu vou levar para minha vida inteira.
 
-Artigo relacionado:
-
-<a href="https://www.devotos-de-maria.com.br/2015/06/os-maus-exemplos.html" target="_blank">Os maus exemplos</a> 
+</a> 
 
 fonte: Jefferson Roger
 

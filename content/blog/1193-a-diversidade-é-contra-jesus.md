@@ -16,8 +16,6 @@ Ademais, a palavra preconceito é erroneamente utilizada por causa do erro que s
 
 Ora, o cristão que quer viver o evangelho e o mandato de Deus, sabendo por conta disso que não pode ter uma atitude diferente da natureza pensada, desejada e criada pelo Altíssimo, é visto como uma pessoa que não tem a mente aberta, que é preconceituosa em relação a essas pessoas que infelizmente para elas, não passam de farinha do mesmo saco, papel higiênico sendo usado por satanás. Escolheram ficar fora da arca e esqueceram que ao decidirem “rir” agora, se continuarem batendo o pé em suas atitudes, não farão parte daqueles que irão “rir” por último.
 
-Artigo relacionado:
-
-<a href="https://www.devotos-de-maria.com.br/2017/05/lgbt-direitos-iguais.html" target="_blank">LGBT - Direitos iguais?</a>
+</a>
 
 Fonte: Jefferson Roger

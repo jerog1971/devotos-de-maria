@@ -16,8 +16,6 @@ Nesse ponto vaidade e egoísmo caminham juntas. O vaidoso que tem plateia cativa
 
 No fim a vaidade vai se desenvolvendo na vida da pessoa e vai perigosamente caminhando para uma ausência de valores que a mantém próximas de Deus. Quanto mais distantes menos purificadas pelo fogo divino serão e mais próximas do fogo do inferno estarão. O vaidoso desenvolveu tanto o seu amor próprio para um nível doentio que agora se desencaminhou dos trilhos que conduzem ao céu. O esforço é sempre para se manter na crista da onda. Não fazem assim tantos famosos? A indústria de cosmético contribui para isso estimulando a vaidade e a beleza do corpo. A cultura da magreza cultiva a ideia de que é preciso ter um corpo atlético para ser saudável. Então dinheiro e tempo são gastos para manter a forma do corpo e sua aparência enquanto isso o espírito vai ficando em frangalhos. Percebem a intromissão de satanás? Devemos cuidar do corpo, ele é presente de Deus e um dia o apresentaremos no juízo final para recebermos a sentença segundo nossas obras (Apocalipse 22,12). O motivo foi adulterado pela influência do inimigo e por conta da vaidade o cuidado do corpo supera o da alma e acontece por motivos errados, uma vez que o corpo é colocado acima do amor a Deus. Deus, que vê os corações e enxerga no oculto se entristece em ver as pessoas fazerem mau uso do seu corpo, ferirem o pudor e a modéstia e incentivarem e aplaudirem aqueles que fazem o mesmo. Quanto erro, quanto pecado. Que pela misericórdia de Jesus muitos acordem enquanto ainda vivemos o tempo da graça, porque depois vem a prestação de contas.
 
-Artigo relacionado:
-
-<a href="http://devotos-de-maria.blogspot.com.br/2016/03/cuidado-com-vaidade.html" target="_blank">Cuidado com a vaidade</a>
+</a>
 
 fonte: Jefferson Roger

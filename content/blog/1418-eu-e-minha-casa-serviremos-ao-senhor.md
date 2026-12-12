@@ -20,9 +20,7 @@ Salmo 111,1 – “Aleluia. Feliz o homem que teme o Senhor, e põe o seu prazer
 
 É tudo uma questão de escolha: a quem obedecer? A Deus em primeiro lugar? Aos homens? Atos 5,29 – “Pedro e os apóstolos replicaram: Importa obedecer antes a Deus do que aos homens.”
 
-Artigo relacionado:
-
-<a href="https://www.devotos-de-maria.com.br/2016/09/maldito-o-homem-que-confia-em-outro.html" target="_blank">Maldito o homem que confia em outro homem</a>
+</a>
 
 Fonte: Jefferson Roger
 

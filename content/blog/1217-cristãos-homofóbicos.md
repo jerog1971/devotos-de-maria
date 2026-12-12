@@ -24,17 +24,4 @@ Mateus 13,41-42 – “O Filho do Homem enviará seus anjos, que retirarão de s
 
 Pois bem, está escrito e há de se cumprir. Aqueles que não dão crédito às sagradas escrituras e não dão crédito às revelações de Deus zombam de seu próprio criador, viram as costas para ele e com isso caminham rumo a ladeira dos ímpios. Gálatas 6,7 – “Não vos enganeis: de Deus não se zomba. O que o homem semeia, isso mesmo colherá." Jesus disse que o que se fizer a alguém é a ele mesmo que se faz, portanto, se somos membros do corpo de Cristo, aqueles que praticam o que é abominável diante de Deus e para com seus filhos não ficarão impunes, haja vista o exemplo bíblico da conversão de Paulo. Estes que escolheram viver seu paraíso aqui nesta terra abrindo mão das leis divinas e já escolhendo sua recompensa, aliam-se ao claro interesse do diabo em transformar a Glória de Deus em vergonha, estimulando a séculos a prática abominável do homossexualismo como se fosse algo normal e aceitável. Pobres destes, quem lhes garante isso é o próprio Deus. Agora fazem barulho e querem impor a cultura da morte, mas no dia final, o julgamento acontecerá segundo os critérios de Jesus, que é a verdade, o caminho e a vida. A entrada no céu passa pela vivência da verdade do Cristo, não da verdade humana. Assim são as coisas, assim são as regras, assim é imposto por Deus a todo aquele que aceita seu projeto de eternidade na sua glória. Ou se aceita e se humilha ou se rejeita e se revolta. Provações agora e paraíso eterno depois ou paraíso terrestre agora e inferno depois.
 
-Artigos relacionados:
-
-<a href="https://www.devotos-de-maria.com.br/2017/04/homossexualismo-e-as-sagradas-escrituras.html" target="_blank">Homossexualismo e as sagradas escrituras</a>
-
-<a href="https://www.devotos-de-maria.com.br/2016/06/mesmo-sendo-rumores.html" target="_blank">Mesmo sendo rumores...</a>
-
-<a href="https://www.devotos-de-maria.com.br/2015/12/sexo-livre.html" target="_blank">Sexo Livre</a>
-
-Vídeo relacionado:
-
-<div style="height: 0px; padding-bottom: 56.3%; position: relative; width: 100%;"><iframe allowfullscreen="" frameborder="0" height="240" scrolling="no" src="https://gloria.tv/embed/+/video/39Aj7vRP4XzPC61qamsCsi1ZW" style="bottom: 0; height: 100%; left: 0; position: absolute; right: 0; top: 0; width: 100%;" width="426"></iframe></div>
-Duração = 8min53s
-
 fonte: Jefferson Roger

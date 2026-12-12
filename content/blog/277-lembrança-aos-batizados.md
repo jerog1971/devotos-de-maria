@@ -16,8 +16,6 @@ O batizado católico que abandonou a fé, procurou outra denominação religiosa
 
 Ademais, do mesmo modo os que foram batizados validamente fora da igreja católica e se convertem ao catolicismo, não serão rebatizados, irão apenas assumir a fé católica (graças a Deus) publicamente no rito do “creio”. E por fim, as denominações católicas que dizem que o batismo da igreja católica não vale porque a criança não tinha a intenção e fé, cometem um grande erro. Normalmente são religiões que buscam seguir mais o antigo testamento e argumentam que Jesus foi batizado quando era adulto. Ora, nos tempos dos judeus seus filhos eram levados no período certo para a circuncisão (batismo judeu) que representava o rito de pertença da criança ao povo de Deus. Nenhum pai judeu esperava o filho crescer. Assim é até o hoje no cristianismo. O batismo judeu (circuncisão) era feito na fé dos pais. Hoje acontece o mesmo, batiza-se os filhos na fé dos pais, que é a fé da igreja. Se o bebê vai ser mergulhado, aspergido ou derramado água sobre ele não importa, a matéria está presente. Se Deus é o que temos de melhor e mais precioso em nossas vidas porque deixar a criança crescer para decidir a respeito do que é tão importante para sua alma? Cuidado! É uma negligência das grandes. Nosso batismo não é o mesmo batismo que aconteceu com Jesus no Rio Jordão. Nos batizamos para nos tornarmos por adoção, filhos de Deus e herdeiros do seu Reino, deixando de ser criaturas. Bem diferente da finalidade que Jesus queria mostrar a todos quando se encontrou com João Batista. Que fiquemos firmes naquilo que Deus ensina, que é imutável e não naquilo que os homens ensinam conforme seus livres exames e interpretações.
 
-Artigo Relacionado:
-
-<a href="https://devotos-de-maria.blogspot.com.br/p/sacramento-do-batismo.html" target="_blank">O sacramento do batismo</a>
+</a>
 
 fonte: Jefferson Roger

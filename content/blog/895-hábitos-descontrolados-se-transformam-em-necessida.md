@@ -39,7 +39,9 @@ que o pecado promove na vida. Quedas que colocam a pessoa em risco de acostumar-
 com elas, com o mal e esquecerem que evitar a dureza e as provações da vida e o
 desapego a Deus, só credenciam a pessoa para uma vida eterna de trevas.<o:p></o:p></p>
 
-<p class="MsoNormal">Artigos relacionados:</p><p class="MsoNormal"><a href="https://www.devotos-de-maria.com.br/2018/03/ovelhas-nao-chafurdam.html" target="_blank">Ovelhas não chafurdam</a><br /></p><p class="MsoNormal"><a href="https://www.devotos-de-maria.com.br/2020/05/nao-deixe-o-que-e-importante-de-lado.html" target="_blank">Não deixe o que é importante de lado</a><br /></p><p class="MsoNormal"><a href="https://www.devotos-de-maria.com.br/2020/10/nao-seja-como-ela.html" target="_blank">Não seja como ela</a><br /></p><p class="MsoNormal"><a href="https://www.devotos-de-maria.com.br/2019/02/eu-quero-pecar.html" target="_blank">Eu quero pecar</a><br /></p><p class="MsoNormal"><a href="https://www.devotos-de-maria.com.br/2017/05/o-lamacal-do-pecado.html" target="_blank">O lamaçal do pecado</a><br /></p><p class="MsoNormal"><a href="https://www.devotos-de-maria.com.br/2018/01/sempre-em-busca.html" target="_blank">Sempre em busca</a><br /></p><p class="MsoNormal">Fonte: Jefferson Roger<o:p></o:p></p></div>
+<p class="MsoNormal">
+
+</a><br /></p><p class="MsoNormal">Fonte: Jefferson Roger<o:p></o:p></p></div>
 
 <br /> 
 

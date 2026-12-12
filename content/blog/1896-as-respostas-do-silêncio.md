@@ -14,14 +14,6 @@ Aqui entra em cena uma bela conexão: silêncio e organização. Um contribui pa
 
 Silenciar é sempre preciso, precisa como nos ensina o livro do Eclesiastes haver tempo também para o tempo de se fazer silêncio. Ele nos faz bem. Uma pessoa em silêncio transmite tranquilidade, transmite falta de agitação e organização de ideias. As conversões religiosas trazem um pouco desse silêncio porque o convertido olha para dentro de si, encontra Jesus, se arrepende de tudo que já fez, se confessa e muda de vida, abandonando velhos hábitos que eram hábitos do mundo e hábitos barulhentos. Alguém já viu uma freira de clausura? Pois é, até no modo de andar, olhar, falar e ouvir “enxerga-se o silêncio interior, oriundo também de uma paz que o mundo não pode dar, que é paz de Jesus.
 
-Artigos relacionados:
-
-<a href="https://www.devotos-de-maria.com.br/2016/08/ficar-quieto-ou-nao-fazer-nada.html" target="_blank">Ficar quieto ou não fazer nada?</a>
-
-<a href="https://www.devotos-de-maria.com.br/2016/07/o-silencio-interior-atitude-de-escuta.html" target="_blank">O silêncio Interior</a>
-
-<a href="https://www.devotos-de-maria.com.br/2016/04/a-importancia-do-retiro.html" target="_blank">A importância do retiro</a>
-
-<a href="https://www.devotos-de-maria.com.br/2016/07/tempo-de-voltar-para-nazare.html" target="_blank">Tempo de voltar para Nazaré</a>
+</a>
 
 fonte: Jefferson Roger

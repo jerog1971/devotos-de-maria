@@ -39,7 +39,9 @@ Não é assim que Deus quis? Lembremos da sagrada família, modelo de todas as f
 Por fim, a série passou, quem venham outras com boas mensagens e tantos
 lembretes, pois, em meio ao entretenimento e ao lazer também podemos honrar e
 glorificar a Deus com nossas vidas, e se em família, que mais poderíamos
-querer?<o:p></o:p></p><p class="MsoNormal">Artigo relacionado:</p><p class="MsoNormal"><a href="https://www.devotos-de-maria.com.br/2022/09/pela-familia.html" target="_blank">Pelas Famílias</a><br /></p>
+querer?<o:p></o:p></p><p class="MsoNormal">
+
+</a><br /></p>
 
 <p class="MsoNormal">Fonte: Jefferson Roger<o:p></o:p></p></div>
 

@@ -14,8 +14,6 @@ Que perigo para alguém que acaba por se acostumar a agir assim na vida. Começa
 
 Agora, se não é culpa própria fácil é de se retratar pelo ocorrido com a boa e velha verdade, que aliás, diga-se de passagem, é muito mais fácil de lembrar do que a mentira! E assim, pautados no dever de sermos como convém a santos (Efésios 5,3), devemos levar a sério tudo aquilo que fazemos, pois, nossas obras e nossos comportamentos serão por onde seremos julgados (Apocalipse 22,12).
 
-Artigo relacionado:
-
-<a href="http://devotos-de-maria.blogspot.com.br/2015/12/levamos-tudo-serio.html" target="_blank">Levamos tudo a sério?</a>
+</a>
 
 fonte: Jefferson Roger

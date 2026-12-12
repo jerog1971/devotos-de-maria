@@ -13,10 +13,6 @@ Não deve ser assim, se todo o fiel batizado e crismado tem um compromisso como 
 
 O mundo com sua catequese se renova e sempre busca meios de promover seus prazeres terrenos que no final das contas abrem possibilidades para que muitos desistam da subida para a pátria celeste. O catequista não pode relaxar, não pode fraquejar e deve ter sempre em mente este porquê – 1ª Pedro 3,15. Porque é preciso ser catequista, porque é preciso conhecer bem a religião que pratica. Dentro e fora do ambiente catequético, a evangelização continua. Nas orações, nas leituras, nas meditações e reflexões, nos rosários e nos exemplos, fora e dentro de casa. É preciso sentir-se “catequista”, assumir o chamado, as responsabilidades e a confiança que Deus colocou sobre si. Receio da missão? Recorra aos Corações Santíssimos de Jesus e de Maria, nossos primeiros catequistas.
 
-Artigo relacionado:
-
-<a href="http://devotos-de-maria.blogspot.com.br/2016/03/como-o-profeta-jonas.html" target="_blank">Como o profeta Jonas</a>
-
-<a href="http://devotos-de-maria.blogspot.com.br/2017/05/a-catequese-em-5d.html" target="_blank">A catequese em 5D</a>
+</a>
 
 fonte: Jefferson Roger

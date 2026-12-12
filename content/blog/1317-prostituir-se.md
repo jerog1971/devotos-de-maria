@@ -16,14 +16,6 @@ Casamento não é como um buffet onde a pessoa se serve somente daquilo que gost
 
 E encerro o artigo com esta oração retirada do livro de Tobias – “todo aquele que vos honra tem a certeza de que sua vida, se for provada, será coroada; que depois da tribulação haverá a libertação, e que, se houver castigo, haverá também acesso à vossa misericórdia. Porque vós não vos comprazeis em nossa perda: após a tempestade, mandais a bonança; depois das lágrimas e dos gemidos, derramais a alegria.” Como vemos, “paciência” com o próximo, é amor, “paciência” consigo mesmo, é esperança em Deus e “paciência” com Deus, é fé.
 
-Artigo relacionado:
-
-<a href="http://devotos-de-maria.blogspot.com.br/2016/08/porque-os-casamentos-santificam.html" target="_blank">Porque os casamentos santificam</a>
-
-<a href="http://devotos-de-maria.blogspot.com.br/2016/02/moteis.html" target="_blank">Motéis</a>
-
-<a href="http://devotos-de-maria.blogspot.com.br/2016/03/os-pecados-da-carne.html" target="_blank">Os pecados da carne</a>
-
-<a href="http://devotos-de-maria.blogspot.com.br/2016/02/o-prazer.html" target="_blank">O prazer no adultério e na fornicação</a>
+</a>
 
 fonte: Jefferson Roger

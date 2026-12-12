@@ -20,10 +20,6 @@ Imaginemos um novo membro da família que ansiamos sua chegada, tão aguardado e
 
 Nas imagens desse artigo vemos mais um casal, que vive na Inglaterra, que perdeu o filho com 11 meses de vida. Uma vida que veio ao mundo e nem desabrochou. Partiu para muitos prematuramente, mas, para Deus, partiu na hora dela e veio a este mundo cumprir seu papel, papel este que não compreendemos porque fugiu àquilo que os homens chamam de tendência, uma tendência puramente humana.
 
-Artigos Relacionados:
-
-<a href="https://devotos-de-maria.blogspot.com.br/2017/07/a-imposicao-da-nova-ordem-mundial.html" target="_blank">A imposição da nova ordem mundial</a>
-
-<a href="https://devotos-de-maria.blogspot.com.br/2016/08/pais-que-enterram-os-filhos.html" target="_blank">Pais que enterram os filhos</a>
+</a>
 
 fonte: Jefferson Roger

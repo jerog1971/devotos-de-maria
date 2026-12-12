@@ -12,10 +12,6 @@ E de fato as coisas são assim mesmo, para qualquer um de nós. Este episódio d
 
 Tudo isso gera um grande paradoxo porque senão existir um equilíbrio facilmente o alimento, que é necessário para a sobrevivência, humana acaba por tornar-se item de idolatria e a pessoa fica com a mente embotada pela comida não sendo mais capaz de trata-la como é preciso. É a chamada “gastrimargia” que pode ser traduzida por “loucura do estômago”. A pessoa se vicia em comer até a saciedade desordenada e suas consequências. Acontecem os ganhos de peso, as doenças, as depressões, a baixa autoestima, as farras gastronômicas acompanhadas de noitadas, bebedeiras e também dos entorpecentes, outros pecados consequentes da luxúria e assim, os pequenos passos aparentemente inofensivos levam a pessoa de uma ponta para outra. No início são exageros culinários, alguns excessos; mais tarde, a comida começa a substituir área importantes da vida e no outro lado, a saúde física e por associação, a saúde espiritual sufocam e soterram a pobre alma que escolheu entrar por esse caminho ao invés de entrar pelo caminho que Cristo fez quando foi conduzido pelo Espírito ao deserto para se preparar. Comer é muito bom, muito prazeroso, os alimentos criados por Deus para nos servir e manufaturados pela inteligência humana, dom de Deus, para nos atender muito são necessários, porém, o olhar sobre eles deve sempre ser um olhar sobrenatural. Dessa forma não iremos esquecer a finalidade deles e conseguiremos aproveitar esse bem que o criador nos deixou sem nos mancharmos nas seduções do mundo e do diabo. Eis aí, um grande auxiliar, muito recomendado pela igreja, a prática do jejum. Meio muito eficaz para manter a pessoa ciente do valor dos alimentos, sua necessidade e seu lugar na vida de cada um.
 
-Artigos relacionados:
-
-<a href="http://devotos-de-maria.blogspot.com.br/2016/09/toda-sexta-feira-e-dia-de-penitencia.html" target="_blank">Toda a sexta-feira é dia de penitência</a>
-
-<a href="http://devotos-de-maria.blogspot.com.br/2016/11/o-jejum-da-tecnologia.html" target="_blank">O jejum da tecnologia</a>
+</a>
 
 fonte: Jefferson Roger

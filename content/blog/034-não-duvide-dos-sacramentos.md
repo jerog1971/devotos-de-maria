@@ -18,10 +18,6 @@ Para encerrarmos o artigo vale lembrar que sacramentos fazem parte da nova e ete
 
 Então, não precisamos duvidar de bens celestes que nos são dados. Tudo que vem dos céus concorre para o bem de cada um. Negligenciar sacramentos, rosário, comunhão dos santos, o Espírito Paráclito prometido por Jesus na assunção não parece ser um ato de humildade e sim de soberba. Eu não preciso de nada disso, me viro direto com Deus... Ok, se és uma pessoa super, hiper, mega, ultra, power, vá em frente. Agora se quer fazer parte das ovelhas do Senhor, coloque os pés no chão, desça do trono, pare de brincar de Deus e se una aos mortais dependentes de Jesus para tudo.
 
-Artigos relacionados:
-
-<a href="https://devotos-de-maria.blogspot.com.br/2016/11/porque-todos-nao-recorrem-aos.html" target="_blank">Por que todos não recorrem aos sacramentos?</a>
-
-<a href="https://devotos-de-maria.blogspot.com.br/2016/08/deixar-igreja-e-um-absurdo.html" target="_blank">Deixar a Igreja é um absurdo</a>
+</a>
 
 fonte: Jefferson Roger

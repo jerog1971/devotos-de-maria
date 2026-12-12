@@ -46,7 +46,9 @@ não serão revogadas” – Isaías 45,23?<o:p></o:p></p>
 para compreender as “aparentes” contradições, Deus pede que tenhamos fé até
 porque “O que está oculto pertence ao Senhor, nosso Deus; o que foi revelado é
 para nós e para nossos filhos, para sempre, a fim de que ponhamos em prática
-todas as palavras desta lei” – Deuteronômio 29,29. <o:p></o:p></p><p class="MsoNormal">Artigo relacionado:</p><p class="MsoNormal"><a href="https://www.devotos-de-maria.com.br/2021/09/a-matanca-na-biblia.html" target="_blank">A matança na bíblia</a><br /></p>
+todas as palavras desta lei” – Deuteronômio 29,29. <o:p></o:p></p><p class="MsoNormal">
+
+</a><br /></p>
 
 <p class="MsoNormal">Fonte: Jefferson Roger<o:p></o:p></p></div>
 

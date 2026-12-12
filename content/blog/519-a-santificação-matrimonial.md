@@ -16,22 +16,6 @@ Ora, se pararmos para pensar iremos enxergar que quem escolheu nosso marido, nos
 
 Sendo assim, alguém que nos ama tanto a ponto de entregar seu filho por nós na cruz não iria fazer escolhas erradas quando o que está em jogo é a salvação de cada um. A melhor mulher que você pode ter é a que Deus te deu. O melhor marido que você pode ter é aquele que Deus te deu. Os melhores filhos são os seus. Nada de ficarmos olhando para a realidade dos outros, que são deles próprios e ficarmos “cobiçando as coisas alheias”. Sejamos felizes com a vida que levamos e com o que temos porque é preciso ser “alegres na esperança, pacientes na tribulação e perseverantes na oração – Romanos 12,12.
 
-Artigos relacionados:
-
-<a href="https://www.devotos-de-maria.com.br/2016/08/meu-casamento-vai-mal-sera.html" target="_blank">Meu casamento vai mal, será?</a>
-
-<a href="https://www.devotos-de-maria.com.br/2016/07/o-matrimonio.html" target="_blank">O matrimônio</a>
-
-<a href="https://www.devotos-de-maria.com.br/2016/08/porque-os-casamentos-santificam.html" target="_blank">Porque os casamentos santificam</a>
-
-<a href="https://www.devotos-de-maria.com.br/2016/10/casamento-nao-e-alvara.html" target="_blank">Casamento não é alvará</a>
-
-<a href="https://www.devotos-de-maria.com.br/2016/07/unico-casamento-possivel-sob-os-olhos.html" target="_blank">Único casamento possível sob os olhos de Deus</a>
-
-<a href="https://www.devotos-de-maria.com.br/2016/08/isso-que-da-fazer-filho-com-um-velho.html" target="_blank">Isso que dá fazer filho com um velho</a>
-
-<a href="https://www.devotos-de-maria.com.br/2016/09/quem-ama-nao-trai.html" target="_blank">Quem ama não trai</a>
-
-<a href="https://www.devotos-de-maria.com.br/2016/08/casou-e-agora.html" target="_blank">Casou? ... e agora?</a>
+</a>
 
 fonte: Jefferson Roger

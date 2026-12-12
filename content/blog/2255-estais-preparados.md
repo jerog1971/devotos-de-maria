@@ -16,8 +16,6 @@ O católico não pode ser assim. A mala sempre deve estar pronta para a viagem d
 
 Não houve rodeios, não sabemos quanto tempo temos então o que importa é o que fazemos com o tempo que nos é dado. Ou ouvimos o mundo ou ouvimos Jesus, temos uma decisão. Estamos com Jesus ou nos tornamos inimigos de Deus se nos tornarmos amigos do mundo – Tiago 4,4.
 
-Artigo relacionado:
-
-<a href="http://devotos-de-maria.blogspot.com.br/2016/11/a-incerteza-da-hora-da-morte.html" target="_blank">A incerteza da hora da morte</a>
+</a>
 
 fonte: Jefferson Roger

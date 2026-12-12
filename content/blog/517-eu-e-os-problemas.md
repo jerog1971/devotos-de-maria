@@ -38,7 +38,9 @@ realidade de nossas vidas nos apresenta, não podemos ficar inertes ao tão real
 e verdadeiro chamado de Jesus que disse: “Vinde a mim, vós todos que estais
 aflitos sob o fardo, e eu vos aliviarei. Tomai meu jugo sobre vós e recebei
 minha doutrina, porque eu sou manso e humilde de coração e achareis o repouso
-para as vossas almas. Porque meu jugo é suave e meu peso é leve” – Mateus 11,28-30.<o:p></o:p></p><p class="MsoNormal">Artigo relacionado:</p><p class="MsoNormal"><a href="https://www.devotos-de-maria.com.br/2017/11/nao-sao-problemas-sao-oportunidades.html" target="_blank">Não são problemas, são oportunidades</a><br /></p>
+para as vossas almas. Porque meu jugo é suave e meu peso é leve” – Mateus 11,28-30.<o:p></o:p></p><p class="MsoNormal">
+
+</a><br /></p>
 
 <p class="MsoNormal">Fonte: Jefferson Roger<o:p></o:p></p></div>
 

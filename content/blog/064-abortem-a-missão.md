@@ -18,24 +18,6 @@ Qual a diferença de se matar um filho estando ainda dentro da barriga ou já do
 
 1ª Coríntios 6,19-20 – “Não sabeis que o vosso corpo é templo do Espírito Santo, que habita em vós, o qual recebestes de Deus e que, por isso mesmo, <b>já não vos pertenceis</b>? Porque fostes comprados por um grande preço. Glorificai, pois, a Deus no vosso corpo.” Portanto, quem pensa poder fazer o que quiser com seu corpo, aguarde no dia do juízo a sentença do justo juiz que julgará a todos por suas obras – Apocalipse 22,12.
 
-Artigos relacionados:
-
-<a href="https://www.devotos-de-maria.com.br/2018/08/matar-ou-morrer.html" target="_blank">Matar ou Morrer</a>
-
-<a href="https://www.devotos-de-maria.com.br/2016/08/celebridades-e-o-aborto.html" target="_blank">Celebridades e o abordo</a>
-
-<a href="https://www.devotos-de-maria.com.br/2016/08/o-disparate.html" target="_blank">O disparate</a>
-
-<a href="https://www.devotos-de-maria.com.br/2015/11/catolicos-nao-arredemos-o-pe.html" target="_blank">Não arredemos o pé</a>
-
-<a href="https://www.devotos-de-maria.com.br/2015/11/para-refletir-aborto-em-caso-de-estupro.html" target="_blank">Aborto em caso de estupro</a>
-
-<a href="https://www.devotos-de-maria.com.br/2016/08/nao-farei-mais-um-aborto.html" target="_blank">Não farei mais um aborto</a>
-
-<a href="https://www.devotos-de-maria.com.br/2015/08/ate-que-ponto.html" target="_blank">Até que ponto?</a>
-
-<a href="https://www.devotos-de-maria.com.br/2016/08/preciso-fazer-um-aborto.html" target="_blank">Preciso fazer um aborto</a>
-
-<a href="https://www.devotos-de-maria.com.br/2016/04/diario-de-um-bebe-nao-nascido.html">Diário de um bebê não nascido</a>
+</a>
 
 Fonte: Jefferson Roger

@@ -14,9 +14,7 @@ Se no dia de finados, os cemitérios ficam abarrotados de pessoas que vão visit
 
 O tempo de preparação da quaresma, que antecedeu a semana santa, não foi apenas um período litúrgico onde não se rezou o “glória”; muito mais que isso, por esse tempo fizemos uma caminhada junto a Jesus até o domingo de ramos. Agora é o momento onde os meninos são separados dos homens. Aqui a fé é empunhada, o coração é elevado e o brado cristão que mantém o cerne católico da razão orienta a consciência, todos convergindo para um mesmo ponto, onde mente, corpo e coração, se unem a alma para como membros do corpo de Cristo, vivermos a esperança de uma vida eterna na glória dos céus. Ou então, será mais um feriadão, mais uma folga estendida e assim vamos levando a vida deixando Jesus de lado e procurando, com nossas atitudes no aqui e agora, sermos como o rico da parábola (Lucas 16,19-31).
 
-Artigo relacionado:
-
-<a href="http://devotos-de-maria.blogspot.com.br/2016/05/aproveitamos-os-feriados.html" target="_blank">Aproveitamos os feriados?</a>
+</a>
 
 fonte: Jefferson Roger
 

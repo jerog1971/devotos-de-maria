@@ -34,7 +34,9 @@ conta e das atitudes originalmente contrárias ao puro espírito natalino. Frisa
 mais uma vez, o que é proibido, segundo a santa palavra, é colocar algo ou
 alguma coisa acima do primeiro lugar, que deve ser a busca pelo reino de Deus
 (onde se inclui a verdadeira comemoração do natal), já que dessa maneira, pela
-regra divina, tudo mais nos será acrescentado – Mateus 6,33.<o:p></o:p></p><p class="MsoNormal">Artigos relacionados:</p><p class="MsoNormal"><a href="https://www.devotos-de-maria.com.br/2015/12/o-natal-e-de-jesus.html" target="_blank">O Natal é de Jesus</a><br /></p><p class="MsoNormal"><a href="https://www.devotos-de-maria.com.br/2018/12/cuidado-com-o-natal.html" target="_blank">Cuidado com o Natal</a><br /></p><p class="MsoNormal"><a href="https://www.devotos-de-maria.com.br/2016/12/os-presentes-e-o-natal.html" target="_blank">Os presentes e o Natal</a><br /></p><p class="MsoNormal"><a href="https://www.devotos-de-maria.com.br/2020/12/natal-sem-festa.html" target="_blank">Natal sem festa</a><br /></p>
+regra divina, tudo mais nos será acrescentado – Mateus 6,33.<o:p></o:p></p><p class="MsoNormal">
+
+</a><br /></p>
 
 <p class="MsoNormal">Fonte: Jefferson Roger<o:p></o:p></p></div>
 

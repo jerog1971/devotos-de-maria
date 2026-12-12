@@ -18,10 +18,6 @@ Pois bem, caros leitores, nestes poucos trechos bíblicos vemos que nosso corpo,
 
 Nossa Senhora disse em Fátima que surgiriam muitas modas que ofenderiam seu filho Jesus.
 
-Artigos relacionados:
-
-<a href="https://www.devotos-de-maria.com.br/2019/03/pobre-da-carne.html" target="_blank">Pobre da Carne</a>
-
-<a href="https://www.devotos-de-maria.com.br/2016/03/os-pecados-da-carne.html" target="_blank">Os pecados da carne</a>
+</a>
 
 Fonte: Jefferson Roger

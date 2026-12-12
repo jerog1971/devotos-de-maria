@@ -18,8 +18,6 @@ E então, colocadas as coisas nesse prisma, como ficamos em relação ao nosso c
 
 Ou então, seremos repetitivos, mas no sentido de sermos perseverantes! Vale recordar que Jesus disse que a única virtude que será recompensada é a perseverança. Disse Jesus: “aquele que perseverar até o fim será salvo”. Todavia, atrelado a ela está a fé, pois se a fé desfalecer não teremos mais porque perseverar. Que esta virada de ano nos sirva também para essa passada geral, detalhada e atenta pelas atitudes que tivemos durante o ano que se vai para que não se torne uma constante em nossas vidas termos sempre atitudes que são em vão e em consequência disso desagradem aquele que nos espera no céu.
 
-Artigo relacionado:
-
-<a href="https://www.devotos-de-maria.com.br/2015/12/feliz-ano-novo-sera.html" target="_blank">Feliz Ano Novo! Será?</a>
+</a>
 
 Fonte: Jefferson Roger

@@ -49,7 +49,9 @@ Assim como sai um hálito fétido de um estômago estragado, assim como a perdiz
 atrai para a armadilha, e o cabrito para os laços, assim é o coração dos
 soberbos, e daquele que está à espreita para ver a ruína do próximo.
 Transformando o bem em mal, ele arma ciladas, e põe nódoas nas coisas mais
-puras”.<o:p></o:p></p><p class="MsoNormal">Artigo relacionado:</p><p class="MsoNormal"><a href="https://www.devotos-de-maria.com.br/2016/09/maldito-o-homem-que-confia-em-outro.html" target="_blank">Maldito o homem que confia em outro homem</a><br /></p>
+puras”.<o:p></o:p></p><p class="MsoNormal">
+
+</a><br /></p>
 
 <p class="MsoNormal">Fonte: Jefferson Roger<o:p></o:p></p></div>
 

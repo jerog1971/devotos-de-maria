@@ -14,9 +14,7 @@ Por outro lado, existe um porém. No dia de nosso juízo Jesus irá lembrar de t
 
 Não tem como, falamos a verdade, ótimo, é nossa obrigação, mentimos, nossa escolha terá consequências. Para Deus, diferentemente de nós, é muito fácil lembrar de toda a mentira, a falsidade, as atitudes erradas que fizemos ao longo de nossas vidas. Tudo será colocado em evidência no dia do juízo. Nós sabemos disso e se damos pouca ou nenhuma importância, agora que é o tempo de conversão, quando não existir mais tempo, não teremos mais como mudar a sentença divina.
 
-Artigo relacionado:
-
-<a href="https://www.devotos-de-maria.com.br/2017/05/a-perna-curta-da-mentira.html" target="_blank">A perna curta da mentira</a>
+</a>
 
 Fonte: Jefferson Roger
 

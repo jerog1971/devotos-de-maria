@@ -18,8 +18,6 @@ Portanto, nos cabe a vigilância constante, como nos recorda Jesus. A concupisc�
 
 Pois ninguém merece estar ao lado de alguém mau humorado, acho que isso é ponto quase unânime. Parece que a pessoa vai “minando” nossa energia, nosso bem-estar. O mau humorado se torna ranzinza, antipático, má companhia. Ninguém suporta uma pessoa assim, ela fica impaciente e nada a agrada, tudo a incomoda. Sem ao menos uma pitada sequer de bom humor, até seu corpo reage somatizando na carne todos os reflexos dos problemas de toda a natureza. Do contrário é reclamação em cima de reclamação sobre tudo e sobre todos e, o que é pior, no fim das contas, termina-se reclamando de Deus para os outros e nesse ponto, o diabo sempre atento, vai lhe ouvir e te atender prontamente em suas reclamações, fazendo você trocar o caminho das pedras que leva ao céu, o qual você tanto reclama, pelos caminhos dos prazeres e vida fácil, o qual você sempre quis. Quão sério é isso tudo, quem poderia imaginar que na ponta desse novelo, a atitude de bom ou mau humor pode nos levar à meada da condenação eterna ou prêmio eterno. As coisas são assim na vida, muitas vezes não estamos atentos a pequenos detalhes que poderão desencadear grandes consequências físicas e/ou espirituais.
 
-Artigo relacionado:
-
-<a href="http://devotos-de-maria.blogspot.com.br/2016/10/irritar-se-contra-deus.html" target="_blank">Irritar-se contra Deus</a>
+</a>
 
 fonte: Jefferson Roger

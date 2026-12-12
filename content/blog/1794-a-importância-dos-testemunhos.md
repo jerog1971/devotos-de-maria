@@ -19,8 +19,6 @@ No entanto, a turma que optou pelo falso testemunho não passará ileso pela cor
 
 E como sabemos que a coisa está andando para frente? Quando conseguimos ouvir, entender e aprender e quando conseguimos falar a partir do coração, não apenas da boca para fora, como faziam os fariseus hipócritas, tão criticados por Jesus.
 
-Artigo relacionado:
-
-<a href="http://devotos-de-maria.blogspot.com.br/2017/05/as-sete-coisas-que-deus-odeia.html" target="_blank">As sete coisas que Deus odeia</a>
+</a>
 
 fonte: Jefferson Roger

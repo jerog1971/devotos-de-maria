@@ -21,8 +21,6 @@ Ezequiel 22,26 - “Seus sacerdotes violam a minha lei, profanam o meu santuári
 
 Lucas 16,15 - “Ele lhes disse: Vós pretendeis passar por justos perante os homens, mas Deus conhece-vos os corações: porque o que para os homens é estimável, é abominável perante Deus.”
 
-Artigo relacionado:
-
-<a href="http://devotos-de-maria.blogspot.com.br/2016/01/verdadeiros-sacerdotes.html" target="_blank">Verdadeiros Sacerdotes?</a>
+</a>
 
 fonte: Jefferson Roger

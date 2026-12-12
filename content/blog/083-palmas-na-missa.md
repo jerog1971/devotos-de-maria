@@ -16,17 +16,4 @@ E o povo bate palmas, nem sabem direito porque o fazem ou o fazem porque alguém
 
 Vão pensar, tenha certeza, o porquê será você está agindo daquela forma, com uma postura correta, expressão tranquila e coerente, com atitudes sensatas e humildes, sem alardes. Afinal, você foi na santa missa para agradecer, pedir, adorar e louvar a Deus. Ou será que você foi fazer outra coisa?
 
-Artigos relacionados:
-
-<a href="https://www.devotos-de-maria.com.br/2016/05/palmas-na-santa-missa-nao.html" target="_blank">Palmas na Santa Missa não</a>
-
-<a href="https://www.devotos-de-maria.com.br/2017/09/as-imposicoes-da-igreja.html" target="_blank">As imposições da Igreja</a>
-
-<a href="https://www.devotos-de-maria.com.br/2017/07/as-imundicies-da-missa-catolica.html" target="_blank">As imundícies da Missa Católica</a>
-
-Vídeo relacionado ao tema:
-
-<div style="height: 0px; padding-bottom: 75%; position: relative; width: 100%;"><iframe allowfullscreen="" frameborder="0" height="270" scrolling="no" src="https://gloria.tv/post/XddbPwvhT1P41NZnhY2rM6mMB/embed" style="bottom: 0; height: 100%; left: 0; position: absolute; right: 0; top: 0; width: 100%;" width="360"></iframe></div>
-Duração - 15min07s
-
 Fonte: Jefferson Roger

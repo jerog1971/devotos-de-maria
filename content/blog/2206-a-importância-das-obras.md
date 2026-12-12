@@ -16,8 +16,6 @@ Esse é um dos grandes ensinamentos bíblicos que nos mostram que apenas a fé n
 
 Como vimos caros leitores aquilo que fazemos (obras), se más, boas ou ainda se não as fazemos podendo terem sido feitas (boas obras) ou deixado de fazê-las, isto é o que irá ser prestado contas. E Jesus esclarece mais ainda quando diz que nem todo aquele que diz Senhor, Senhor, entrará no reino dos céus (Mateus 7,21), explicando como acontecerá a sentença dos que acham que as coisas não acontecerão como Jesus nos ensina (Mateus 25,31-46). Dada a importância do que fazemos, tão alertada por aquele que morreu na cruz pelos nossos pecados, para nos remir da dívida e nos conceder a salvação para os que acolherem o seu evangelho e a sua cruz de cada dia (Lucas 9,23),  porque cada um não leva a sério o que se está a fazer hoje, o que deveria estar fazendo desde ontem e que não devia ter deixado para amanhã? Reflitamos o quanto antes porque quando acabar nosso prazo começa a nossa eternidade. E como diz Jesus: “a minha recompensa está comigo, para dar a cada um conforme as suas obras (Apocalipse 22,12)”.
 
-Artigo relacionado:
-
-<a href="http://devotos-de-maria.blogspot.com.br/2015/06/uma-fe-morta.html" target="_blank">Uma fé morta</a>
+</a>
 
 fonte: Jefferson Roger

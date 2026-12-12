@@ -14,9 +14,7 @@ Se sozinho precisamos ser vigilantes, quanto mais se vivemos uma vida a dois ou 
 
 Já sabemos pela boca do próprio Jesus que sem ele não podemos fazer nada (João 15,5). Sozinhos dificilmente conseguimos resolver os problemas. Sozinhos, já dizia Santa Catarina de Sena, “só conseguimos nos condenar e sem a ajuda dos demônios”. Somos muito bons em promover nossa própria miséria mas muito débeis em reconhece-la e nos humilharmos perante Deus para que ele estenda sua mão. O orgulho trabalha contra nossa humildade. Não deve ser assim e nem precisamos temer isso porque Jesus disse que “quem se humilhar será exaltado”.
 
-Artigo relacionado:
-
-<a href="http://devotos-de-maria.blogspot.com.br/2017/03/como-andam-as-coisas.html" target="_blank">Como andam as coisas?</a>
+</a>
 
 fonte: Jefferson Roger
 

@@ -20,8 +20,6 @@ Eu quero ser santo, eu só posso ser santo, pois quem não é santo acaba sendo 
 
 Na hora em que nos decidirmos, o Senhor nos dará a graça. As obras de Deus não se fazem pela força nem pelo poder, mas pelo Espírito Santo. Deus, que é trino, santíssima trindade não quer uma multidão de filhos infiéis e inúteis (Eclesiástico 15,22), quer de santos e como, embora misericordioso também é justo, não nos apresentaria um preço a pagar acima de nossas capacidades. Quem acha que não consegue fazer alguma coisa em prol de sua santidade para alcançar a vida eterna é porque está tentando fazer sozinho, sem a comunhão dos santos, sem a ajuda dos anjos, sem o auxílio da Virgem Santíssima e principalmente sem o preciosíssimo cuidado de Jesus. Deus nos quer no céu e sempre demonstra que não está de braços cruzados nos esperando, nós é que muitas vezes cruzamos os nossos, batemos o pé e ficamos esperando que, sem fazermos nossa parte, seremos admitidos na glória.
 
-Artigo relacionado:
-
-<a href="http://devotos-de-maria.blogspot.com.br/2016/01/sermos-santos.html" target="_blank">Sermos Santos</a>
+</a>
 
 fonte: Jefferson Roger

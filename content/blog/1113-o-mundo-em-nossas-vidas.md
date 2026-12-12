@@ -16,14 +16,6 @@ Jesus nos ensinou através de Santa Maria Faustina Kowalska que no alto da cruz,
 
 O mundo é um lugar sombrio, o mundo é um lugar bom de se viver. Como pode o mundo ser duas coisas aparentemente contraditórias? Pode porque Deus permite. É um lugar bom de se viver porque aqui temos tudo que precisamos. O problema é que aqui o diabo se mete e tenta nos fazer crer que aqui é um lugar que podemos ter tudo que queremos e aí reside o cabo de guerra. Temos que viver felizes com o que precisamos e temos e não precisamos ter tudo que queremos para sermos felizes. O mundo não se cansa de nos ofertar coisas nos alegando que precisamos delas se quisermos ser felizes. Deus disse que devemos buscar primeiro o Reino de Deus e sua justiça e tudo o mais nos será acrescentado. Eis o cabo de guerra, eis duas propostas, eis o bem e o mal apresentado a nós. Nos cabe uma escolha.
 
-Artigos relacionados:
-
-<a href="https://www.devotos-de-maria.com.br/2017/05/a-crueldade-do-mundo.html" target="_blank">A crueldade do mundo</a>
-
-<a href="https://www.devotos-de-maria.com.br/2017/01/aqui-na-terra-nada-vai-melhorar.html" target="_blank">Aqui na terra nada vai melhorar</a>
-
-<a href="https://www.devotos-de-maria.com.br/2016/08/como-manter-as-ofertas-do-mundo-fora-de.html" target="_blank">Manter as ofertas do mundo fora de casa</a>
-
-<a href="https://www.devotos-de-maria.com.br/2016/08/o-mundo-nao-prega-salvacao-que-vem-de.html" target="_blank">O mundo não prega a salvação que vem de Deus</a>
+</a>
 
 fonte: Jefferson Roger

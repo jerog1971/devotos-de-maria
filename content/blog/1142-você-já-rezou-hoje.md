@@ -60,10 +60,6 @@ Assim como atestam o Michaellis, o Aurélio e todos os dicionários da língua p
 
 No desenvolvimento do português, – esta língua tão complexa, – surgiram muitos termos sinônimos, como: andar e caminhar; experimentar e experienciar; trabalhar e laborar; alimentar e nutrir; orar e rezar, etc, etc... De fato, não há absolutamente nenhuma razão para se diferenciar radicalmente os termos orar e rezar. Na Santa Missa, por exemplo, o sacerdote usa a expressão "oremos" enquanto, – na oração dos fiéis, – costuma-se dizer "rezemos".
 
-Artigos Relacionados:
-
-<a href="https://www.devotos-de-maria.com.br/2016/09/ja-rezou-hoje-e-o-celular-ja-usou-hoje.html" target="_blank">Já rezou hoje? E o celular, já usou hoje?</a>
-
-<a href="https://www.devotos-de-maria.com.br/2016/11/o-jejum-da-tecnologia.html" target="_blank">O jejum da tecnologia</a>
+</a>
 
 fonte: Jefferson Roger e ofielcatolico.com.br

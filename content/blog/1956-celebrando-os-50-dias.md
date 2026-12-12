@@ -21,9 +21,7 @@ O detalhe muito importante que precisa ficar bem claro é que neste dia o dom de
 
 Ele não concederia um dom para benefício próprio ou para a soberba de alguém. Falar numa língua que ninguém entende não tem serventia alguma e não é próprio dele exaltar alguém dessa maneira. Isso está também explicado nas cartas de São Paulo aos Coríntios. Atenção para as escrituras e vamos bem viver os mistérios da nossa religião, pautados na doutrina, magistério, sagradas escrituras e tradição e através do que nos ensinou o Verbo Encarnado, sabedoria divina, amém.
 
-Artigo relacionado:
-
-<a href="https://www.devotos-de-maria.com.br/2016/02/nao-seja-um-carismatico.html" target="_blank">Não seja um carismático</a>
+</a>
 
  fonte: Jefferson Roger
 
