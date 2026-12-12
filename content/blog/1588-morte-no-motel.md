@@ -22,9 +22,7 @@ O fato serve, mais uma vez, para nossa reflexão. O rapaz que segundo a polícia
 
 Quem acha que não e que sexo é uma coisa boa inventada por Deus e que, portanto, deve ser praticado na mesma medida em que se escovam os dentes, depois não reclamem por não estarem em estado de graça e a vida não lhes garantir boas condições de vida eterna (Romanos 8,28). Se já escolheram, como disse Jesus, receberem sua recompensa aqui na terra, depois que o leite derramou, já era. Lágrimas existem neste mundo, é bíblico. Agora são de alegria, tristeza, felicidade, sofrimento ou arrependimento; depois elas serão substituídas pela prestação de contas, a sentença do justo juiz e a glória ou condenação eterna.
 
-Artigo relacionado:
-
-<a href="https://www.devotos-de-maria.com.br/2016/02/moteis.html" target="_blank">Motéis</a>
+</a>
 
 fonte: Jefferson Roger
 

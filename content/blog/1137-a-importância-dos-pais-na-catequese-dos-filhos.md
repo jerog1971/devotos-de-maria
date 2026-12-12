@@ -19,8 +19,6 @@ Portanto, se como pais sabemos o quão é importante acompanharmos as atividades
 
 Além de participar da catequese dos filhos é importante catequiza-los e isto, como vimos é uma obrigação e um mandato divinos.
 
-Artigo relacionado:
-
-<a href="http://devotos-de-maria.blogspot.com.br/2016/05/o-papel-dos-pais-na-catequese.html" target="_blank">O papel dos pais na catequese</a>
+</a>
 
 fonte: Jefferson Roger

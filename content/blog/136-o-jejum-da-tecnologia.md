@@ -16,16 +16,6 @@ Desta forma, já que o pano de fundo da realidade do mundo é esta, cabe como se
 
 Se alguém não pensa ser necessário pois afirma não ser dependente dessas coisas a ponto de ter tempo para o que realmente é importante, que faça a experiência. Saia de casa sem o celular logo pela manhã, passe o dia sem ele, ou fique o fim de semana sem assistir tv, desligue a internet de sua casa por alguns dias. Melhor ainda, faça isso e coisas semelhantes mais vezes e verá que se conseguir em todas elas realmente irá vivenciar o que é ser livre, do contrário verás que ainda existem continentes inteiros dentro de ti que precisam se configurar ao Cristo Ressuscitado.  Fazendo esta prática verás que irá te sobrar tempo para ler um livro, conversar ao vivo com alguém que não costuma conversar e vai te sobrar tempo, mais tempo para conversar com Deus. Pois é no silêncio do mundo tecnológico que ele nos fala e que tantas vezes não escutamos porque queremos que ele responda entre um clique e outro do mouse, ou ainda entre um vídeo do youtube e outro, ou entre um programa de tv e seu intervalo.
 
-Artigos Relacionados:
-
-<a href="http://devotos-de-maria.blogspot.com.br/2016/09/ja-rezou-hoje-e-o-celular-ja-usou-hoje.html" target="_blank">Já rezou hoje? E o celular já usou hoje?</a>
-
-<a href="http://devotos-de-maria.blogspot.com.br/2015/05/quem-educa-quem.html" target="_blank">Quem educa quem.</a>
-
-<a href="http://devotos-de-maria.blogspot.com.br/2016/08/pokemon-go-pode-ou-nao-pode.html" target="_blank">Pokemon Go, pode ou não pode?</a>
-
-<a href="http://devotos-de-maria.blogspot.com.br/2016/08/o-bom-uso-do-tempo.html" target="_blank">O bom uso do tempo.</a>
-
-<a href="http://devotos-de-maria.blogspot.com.br/2016/05/exagerar-nao-e-exagerar-sim.html" target="_blank">Exagerar não e exagerar sim.</a>
+</a>
 
 fonte: Jefferson Roger

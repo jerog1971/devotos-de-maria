@@ -14,10 +14,6 @@ Um dos grandes problemas humanos é exatamente este, quando se fala das relaçõ
 
 Como vemos, temos a possibilidade de escolhermos, mas não temos licença para pecar (Eclesiástico 15,20-21), até porque, se devemos ser imitadores de Cristo (1ª Coríntios 11,1), precisamos afastar de nossa natureza, que é santa, pois foi criada por mãos santas, ou alguém vai dizer que um grande artista famoso que esculpiu uma grande obra de arte em mármore o fez não por suas qualidades e esta obra não tem relação com ele? Claro que não, muito mais em relação a Deus. Por isso, se existe algo que devemos fazer é viver segundo os planos de Deus, não segundo nossos planos, porque nossos planos podem ser corrompidos por nossa concupiscência e pelas tentações, já os planos de Deus estão acima do mal para cada um de nós. Aguentemos firmes, seguremos as pontas, como diz o apóstolo todo o sofrimento desta vida não tem comparação com as alegrias que nos foram preparadas no céu. Se o que nos espera na eternidade celeste for compreendido e desejado, todo o resto não passará de mera insignificância. Satanás quer o contrário para nós, nos quer felizes no agora e com ele no depois. Deus, ao contrário do demônio, nos quer felizes agora em meio a toda tribulação pois sabemos que depois, se conformados a Ele, viveremos a gloria dos céus.
 
-Artigos relacionados:
-
-<a href="https://www.devotos-de-maria.com.br/2016/03/os-pecados-da-carne.html" target="_blank">Os pecados da carne</a>
-
-<a href="https://www.devotos-de-maria.com.br/2016/02/moteis.html" target="_blank">Motéis</a>
+</a>
 
 fonte: Jefferson Roger

@@ -23,17 +23,7 @@ Como dizia um filósofo ateu “o homem pode suportar qualquer como, desde que e
 <br />
 Na vida as pessoas de destaque acadêmico e esportivo não são aquelas com melhores preparos e estudos? Na área empresarial e no mercado de trabalho não é assim também? Ora, se a vida humana em sua natureza sempre imitou a natureza divina, o mesmo acontece em relação a nossa vida espiritual. Como acontece o preparo e crescimento dela para que possamos estar aptos e prontos para o paraíso? Através das práticas religiosas abraçadas e permitidas por Deus. Para que cresçamos no amor e na consequente santidade, Deus por sua providência nos envia ou permite os sofrimentos e tribulações para completar aqueles que tomamos a iniciativa de fazer. Tudo visando o fim último, a salvação das almas.
 
-Artigos relacionados:
-
-<a href="https://www.devotos-de-maria.com.br/2017/04/o-misterio-da-dor.html" target="_blank">O mistério da dor</a> 
-
-<a href="https://www.devotos-de-maria.com.br/2016/09/sem-sofrimento-sem-cristianismo.html" target="_blank">Sem sofrimento? Sem cristianismo!</a>
-
-<a href="https://www.devotos-de-maria.com.br/2016/07/sacrificio-sofrimento.html" target="_blank">Sacrifício ≠ Sofrimento</a>
-
-<a href="https://www.devotos-de-maria.com.br/2016/02/o-castigo-cruz-e-as-chagas.html" target="_blank">O castigo, a cruz e as chagas</a>
-
-<a href="https://www.devotos-de-maria.com.br/2016/08/deus-me-livre.html" target="_blank">Deus me livre</a> 
+</a> 
 
 fonte: Jefferson Roger
 

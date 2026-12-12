@@ -14,10 +14,6 @@ Sabedoria então que não pode faltar na vida da pessoa. Ela que é um dos sete 
 
 Elas são as esposas, são as mães que cuidam dos seus, as funcionárias dedicadas e acima de tudo, em comunhão com Jesus são, ao seu mando, imitadores de Cristo (1ª Coríntios 11,1). Se não são, lhes falta algo, lhes falta, assim como pode faltar a qualquer um de nós, a humildade em perceber que sozinhos não podemos fazer nada. Jesus nos alertou que sem ele nada podemos fazer (João 15,5) e que aquele que se humilhar será exaltado (Mateus 23,12). O orgulho e o ego são inimigos da humildade que Jesus nos incentiva a praticar tendo um comportamento de alguém que serve e é o último. As mulheres de hoje em dia e também cada um de nós, não devemos almejar sermos super, pois podemos ser algo infinitamente maior: filhos de Deus e herdeiros do seu reino, predestinados para a santidade. Se filhos, somos herdeiros nos recorda o apóstolo. Existe algo melhor?
 
-Artigo relacionado:
-
-<a href="http://devotos-de-maria.blogspot.com.br/2016/07/minha-mulher-esta-sempre-cansada.html" target="_blank">Minha mulher está sempre cansada</a>
-
-<a href="http://devotos-de-maria.blogspot.com.br/2016/06/o-desequilibrio-das-pessoas.html" target="_blank">O desequilíbrio das pessoas</a>
+</a>
 
 fonte: Jefferson Roger

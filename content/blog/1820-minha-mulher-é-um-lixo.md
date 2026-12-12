@@ -16,12 +16,6 @@ Assim é na relação interpessoal. Nossas atitudes provocam reações e comport
 
 Tudo fruto das influências do mundo e das mentiras do enganador diabólico que promove com suas tentações muitas confusões no que as pessoas pensam. Como mostra a foto que colhi de alguns depoimentos espalhados pela internet, as pessoas de forma egoísta e frustradas, pois esperam um mar de rosas em sua vida esquecendo que as rosas possuem espinhos, tratam da questão de uma maneira mais humana e menos espiritual. Querem só o casamento sem o sacramento. Aí, como não podemos fazer nada sem Jesus (João 15,5) sofremos tentando enfrentar o processo de santificação do matrimônio com nossas próprias forças. Muitos já sabem que não dá certo. Se dissermos que minha mulher é um lixo ou que meu marido é um lixo, estamos bem distantes de sermos imitadores do Cristo (1ª Coríntios 11,1).  Não é fácil, muitos podem dizer e não é mesmo. Foi criado para não ser fácil. Não vivemos num paraíso ou parque de diversões. Aqui é um lugar de provações, onde num curto espaço de tempo conquistamos o céu. Quem não quer provações, não almeje o céu. Em Efésios 5,25 aprendemos que devemos tratar nossas esposas como Cristo trata a sua igreja. E se queremos ser bem tratados por ele devemos fazer aos outros o que gostaríamos que fizessem a nós, pois ele nos ensinou que o que fazemos ao outro é a ele que fazemos, pois somos todos membros do Corpo de Cristo.
 
-Artigos relacionados:
-
-<a href="https://www.devotos-de-maria.com.br/2016/07/minha-mulher-esta-sempre-cansada.html" target="_blank">Minha mulher está sempre cansada</a>
-
-<a href="https://www.devotos-de-maria.com.br/2016/06/o-desequilibrio-das-pessoas.html" target="_blank">O desequilíbrio das pessoas</a>
-
-<a href="https://www.devotos-de-maria.com.br/2017/04/as-mulheres-de-hoje-em-dia.html" target="_blank">As mulheres de hoje em dia</a>
+</a>
 
 fonte: Jefferson Roger

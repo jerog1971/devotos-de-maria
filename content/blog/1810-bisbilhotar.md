@@ -16,8 +16,6 @@ Bem distante do que aprendemos de Jesus no seu evangelho e também no livro de T
 
 Pois muito bem, temos que concordar com o apóstolo: “não convém que seja assim” e sem dúvida alguma concordar com Jesus (Mateus 20,26): “não seja assim entre vós”. Tentar levar uma vida que satisfaça o próprio umbigo na maioria avassaladora e não raras vezes, irá, como nos recorda o padre Tomas Kemphis, desagradar a Deus. Como vemos e Jesus bem nos alertou, temos a trave nos olhos, temos primeiro nossa alma para salvar. Largar a deriva o leme de nossas vidas para ficarmos com o binóculo focando o alheio apenas para comparar, praguejar, nos satisfazer com o mau na vida dos outros e nos motivar com isso o ego, enaltecendo nossas atitudes por conta desse tipo de termo de comparação, nada mais é do que abandonar a retidão e a exigência que o amor de Deus pede a cada um. Um amor que castiga e corrige aqueles que tem por filhos e se torna íntimo dos que o temem.
 
-Artigo relacionado:
-
-<a href="https://devotos-de-maria.blogspot.com.br/2016/04/o-perigo-da-curiosidade.html" target="_blank">O perigo da curiosidade</a>
+</a>
 
 fonte: Jefferson Roger

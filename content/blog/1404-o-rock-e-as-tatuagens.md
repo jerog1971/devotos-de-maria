@@ -18,10 +18,8 @@ Portanto, cuidemos, pois sem perceber se pode ser levado por essa cultura que qu
 
 Vídeo relacionado ao tema:
 
-<div style="height: 0px; padding-bottom: 62%; position: relative; width: 100%;"><iframe allowfullscreen="" frameborder="0" height="238" scrolling="no" src="https://gloria.tv/post/q9oLz17dbuAo3vetd9y2TVPTs/embed" style="bottom: 0; height: 100%; left: 0; position: absolute; right: 0; top: 0; width: 100%;" width="384"></iframe></div>
+<div style="height: 0px; padding-bottom: 62%; position: relative; width: 100%;"><iframe allowfullscreen="" frameborder="0" height="238" scrolling="no" src="https://gloria.tv/post/q9oLz17dbuAo3vetd9y2TVPTs/embed" style="bottom: 0; height: 100%; left: 0; position: absolute; right: 0; top: 0; width: 100%;" width="384"></iframe>
 
-Artigo relacionado:
-
-<a href="https://www.devotos-de-maria.com.br/2016/06/o-catolico-e-as-tatuagens.html" target="_blank">O católico e as tatuagens</a>
+</a>
 
 Fonte: Jefferson Roger

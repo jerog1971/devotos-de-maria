@@ -14,8 +14,6 @@ Por outro lado, existe também o sentimento que é causado pela insegurança na 
 
 1ª Coríntios 3,3 – “Com efeito, enquanto houver entre vós CIÚMES e contendas, não será porque sois carnais e procedeis de um modo totalmente humano?” Romanos 13,12-14 – “Despojemo-nos das obras das trevas e vistamo-nos das armas da luz. Comportemo-nos honestamente, como em pleno dia: nada de orgias, nada de bebedeira; nada de desonestidades nem dissoluções; nada de contendas, nada de CIÚMES. Ao contrário, revesti-vos do Senhor Jesus Cristo e não façais caso da carne nem lhe satisfaçais aos apetites.” Gálatas 5,19-21 – “Ora, as obras da carne são estas: fornicação, impureza, libertinagem, idolatria, superstição, inimizades, brigas, CIÚMES, ódio, ambição, discórdias, partidos, invejas, bebedeiras, orgias e outras coisas semelhantes. Dessas coisas vos previno, como já vos preveni: os que as praticarem não herdarão o Reino de Deus!” Como vemos caros leitores ter ciúmes pode ser uma atitude boa ou ruim, saudável ou doentia. Sabemos que é uma reação natural que pode brotar do coração e precisamos estar atentos para corta-la pela raiz se a origem não for boa. As vezes não é algo simples porque não procuramos em alguns casos termos ciúmes, ele foi provocado em nós. Desta forma, corta o mal pela raiz é uma atitude que precisa ser feita a dois através do diálogo para acerto de detalhes e diferenças de modo a se evitar, com vimos nas escrituras, as contendas. Do contrário, uma boa dose de ciúmes que não ultrapasse o desapego é bem-vinda uma vez que preserva em nós a consciência de que devemos valorizar tudo que possa produzir bons frutos em nossa vida e na vida das pessoas como é o ciúme de Deus por nós.
 
-Artigo relacionado:
-
-<a href="https://www.devotos-de-maria.com.br/2016/05/outra-familia-que-se-vai.html" target="_blank">Outra família que se vai</a>
+</a>
 
 fonte: Jefferson Roger

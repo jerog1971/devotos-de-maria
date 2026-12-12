@@ -27,8 +27,6 @@ E para encerrar esta série de artigos sobre o equívoco espiritual denominado d
 <b>Jansenismo</b>: uma heresia do século XVI que tentou incorporar os erros do protestantismo dentro da Fé Católica. Eles confundiram a graça com o sentimento de consolação, afirmando que só aqueles que são totalmente espirituais podem se salvar. Essa doutrina lhes permitia viver longe dos Sacramentos, entregando-se totalmente a “graça de Deus”. Novamente aqui os Sacramentos, a principal fonte da graça santificante, são trocados pelos sentimentos.
 Fica assim comprovado que o Renovação Carismática é má em si mesma. As doutrinas e práticas carismáticas são errôneas e nocivas ao bem comum. A Igreja, cuja missão é dar testemunho da verdade, não pode (não deveria) aceitar esse movimento em seu seio.
 
-Artigo relacionado:
-
-<a href="https://www.devotos-de-maria.com.br/2016/02/nao-seja-um-carismatico.html" target="_blank">Não seja um carismático</a>
+</a>
 
 Fonte: Jefferson Roger e adaptação do site controversiacatolica

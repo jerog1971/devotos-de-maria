@@ -18,8 +18,4 @@ Adultos precisam se vestir como adultos, crianças, como crianças e cada qual s
 
 A confusão é muita? Já não sabes o que é modesto para se vestir? Comece então eliminando o que não é! Algumas roupas (ou a falta delas) em nosso corpo, simplesmente não são para os cristãos. Ou alguém sabe de algum santo, santa de Deus ou que Jesus ou ainda a Virgem Santíssima deram um exemplo que nos conduzisse para a completa liberdade no vestir? No livro das revelações vemos que no paraíso, vivem na presença de Deus, todos que alvejaram suas vestes no sangue do Cordeiro; estão vestidos de túnicas. Portanto, agora é a hora de se tirar o cavalo da chuva e parar de querer ser livre se tornando escravo da moda do mundo. O bem vestir faz com que as verdadeiras qualidades da pessoa apareçam. Os extremos estão por aí, agora se “ensina” que (pelo menos aparentemente)  se pode usar qualquer coisa, em qualquer lugar e a qualquer hora, sem que alguma consequência aconteça por causa do que se veste. Dizer que se veste assim por causa da liberdade e do conforto é errado. Alguém diz que o propósito do alimento é o sabor e não a nutrição? Alguém diz que o propósito de se ler um livro é para se passar o tempo e não para aprender?  Pois bem, essas roupas descoladas não se originaram de uma essência cristã, são do mundo. Você se lembra que Jesus disse que não podemos servir a dois senhores? E o apóstolo São Tiago nos recordou que quem se faz amigo do mundo se torna inimigo de Deus. A desculpa de que isso não é pecado, já foi ou não uso com propósitos errados não passam disso, de desculpa.
 
-Artigos relacionados:
-
-<a href="https://www.devotos-de-maria.com.br/2017/09/a-vitrine-das-vaidades.html" target="_blank">A vitrine das vaidades</a>
-
-<a href="https://www.devotos-de-maria.com.br/2017/05/as-modas-e-igreja.html" target="_blank">As modas e a Igreja</a>
+Fonte: Jefferson Roger

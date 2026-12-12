@@ -34,4 +34,6 @@ O justo juiz e aquele que vê o coração do homem é quem nos entregará o prê
 Padre Leo - rock e tatuagens
 
 <iframe allowfullscreen="" frameborder="0" height="360" scrolling="no" src="//gloria.tv/embed/frame/media/rQNLzLPTApY/width/640/height/360" width="640"></iframe>
-Padre Paulo Ricardo - piercings e tatuagens</div><div><br /></div><div>Artigos Relacionados: </div><div><br /></div><div><a href="http://devotos-de-maria.blogspot.com.br/2016/09/a-finalidade-do-corpo.html" target="_blank">A Finalidade do Corpo</a> </div><div><a href="http://devotos-de-maria.blogspot.com.br/2015/12/nosso-corpo-pertence-deus.html" target="_blank">Nosso Corpo Pertence a Deus</a> </div><div><a href="http://devotos-de-maria.blogspot.com.br/2016/06/fostes-comprados-por-um-grande-preco.html" target="_blank">Fostes Comprados por Um Grande Preço</a> </div><div><a href="http://devotos-de-maria.blogspot.com.br/2016/08/os-pais-devem-saber-dizer-sim-e-nao.html" target="_blank">Os Pais Devem Saber Dizer Sim e Não</a> </div><div><a href="http://devotos-de-maria.blogspot.com.br/2016/10/a-fraca-autoridade-da-mae.html" target="_blank">A Fraca Autoridade da Mãe</a> </div><div><a href="https://www.devotos-de-maria.com.br/2020/02/o-rock-e-as-tatuagens.html" target="_blank">O rock e as tatuagens</a> </div><div><br /></div><div>Fonte: o fiel católico, Jefferson Roger e gloria.tv</div>
+Padre Paulo Ricardo - piercings e tatuagens</div><div><br /></div><div>
+
+</a> </div><div><br /></div><div>Fonte: o fiel católico, Jefferson Roger e gloria.tv</div>

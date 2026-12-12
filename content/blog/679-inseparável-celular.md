@@ -16,16 +16,6 @@ Vamos repetir outra vez, nada de mal, a tecnologia é benvinda, mas ela precisa 
 
 E o vigiai e orai sem cessar? Onde fica? Em tudo dai graças e a todo o tempo, onde fica? Amai a Deus sobre todas as coisas (inclusive sobre o celular e a internet) e ao próximo (fisicamente e espiritualmente) como a ti mesmo, onde fica? Se dirige com o celular na mão, se anda pela rua com o celular na mão, se alimenta com o celular na mão, se vai ao banheiro com o celular na mão, se vai a santa missa com o celular na mão. Até quando se está em casa assistindo algum filme e o celular bipa mais que imediatamente acorremos a ele porque pode ser algo importante. Postar e compartilhar é a mania do momento. Não importa o que é preciso curtir, dar um joinha e passar adiante porque precisamos ficar online ocupando nosso tempo tão escasso e concorrido com coisas que passam, deixando de lado todas aquelas que não passam. Realmente é preciso tanta dedicação e tempo colocado à mercê do smartphone e sua acompanhante a internet? Vamos refletir, estamos no tempo da graça nos disse Jesus Misericordioso através de Santa Maria Faustina Kowalska. Agora é hora de trabalharmos pela nossa salvação nos disse São João Maria Vianney. Aqui não é parque de diversão, aqui é um vale de lágrimas, um lugar de provações, onde por um curto espaço de tempo merecemos o céu. Não queremos provações? Não almejemos o céu.
 
-Artigos relacionados:
-
-<a href="http://devotos-de-maria.blogspot.com.br/2016/09/ja-rezou-hoje-e-o-celular-ja-usou-hoje.html" target="_blank">Já rezou hoje? E o celular? Já usou hoje?</a>
-
-<a href="http://devotos-de-maria.blogspot.com.br/2016/09/veridico-x-imaginario-real-x-virtual.html" target="_blank">Verídico x Imaginário - Real x Virtual</a>
-
-<a href="http://devotos-de-maria.blogspot.com.br/2015/05/quem-educa-quem.html" target="_blank">Quem educa quem?</a>
-
-<a href="http://devotos-de-maria.blogspot.com.br/2016/11/o-jejum-da-tecnologia.html" target="_blank">O jejum da tecnologia</a>
-
-<a href="http://devotos-de-maria.blogspot.com.br/2016/05/exagerar-nao-e-exagerar-sim.html" target="_blank">Exagerar não e Exagerar sim</a>
+</a>
 
 fonte: Jefferson Roger

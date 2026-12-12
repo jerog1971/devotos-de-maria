@@ -62,6 +62,8 @@ Deus olha por nós e nos entrega aos cuidados de um padre voltado para a
 salvação das almas, um padre que atua no escondimento, pois Deus olha os corações
 e vê o oculto. Que Deus continue sempre a derramar suas bênçãos e graças sobre
 o Padre Everton para que sua caminhada dê frutos a 100 por 1 para a Igreja de
-Nosso Senhor Jesus Cristo.</p><p class="MsoNormal">Artigo Relacionado:</p><p class="MsoNormal"><a href="https://www.devotos-de-maria.com.br/2021/04/bom-pastor-ou-mercenario.html" target="_blank">Bom Pastor ou Mercenário</a><br /></p>
+Nosso Senhor Jesus Cristo.</p><p class="MsoNormal">
+
+</a><br /></p>
 
 <p class="MsoNormal">Fonte: Jefferson Roger</p></div>

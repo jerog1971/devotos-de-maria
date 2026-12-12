@@ -16,8 +16,6 @@ E São Paulo adverte nessa passagem da carta aos Romanos 12,1-2 – “Eu vos ex
 
 Jesus disse no evangelho que não tem parte com o príncipe do mundo (satanás), e disse que quem não está com ele (Jesus Cristo) está contra ele. São Tiago diz que quem se faz amigo do mundo se constitui inimigo de Deus. Então, como sempre dizemos por aqui, mais claro impossível: temos que escolher, o bem ou o mal, viver com o Cristo já aqui nesta terra ou viver de mãos dadas com o príncipe do mundo. Que se dane Deus? Que se dane o mundo? A escolha pertence a cada um.
 
-Artigo relacionado:
-
-<a href="https://www.devotos-de-maria.com.br/2016/08/como-manter-as-ofertas-do-mundo-fora-de.html" target="_blank">Como manter as ofertas do mundo fora de casa</a>
+</a>
 
 Fonte: Jefferson Roger

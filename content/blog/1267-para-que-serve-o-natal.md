@@ -44,7 +44,9 @@ inabaláveis na esperança do Evangelho que ouvistes”.<o:p></o:p></p>
 Paulo exorta os Colossenses a fazer: “Estai de sobreaviso, para que ninguém vos
 engane com filosofias e vãos sofismas baseados nas tradições humanas, nos
 rudimentos do mundo, em vez de se apoiar em Cristo. Pois nele habita
-corporalmente toda a plenitude da divindade” – Colossenses 2,8-9.<o:p></o:p></p><p class="MsoNormal">Artigos relacionados:</p><p class="MsoNormal"><a href="https://www.devotos-de-maria.com.br/2015/12/o-natal-e-de-jesus.html" target="_blank">O Natal é de Jesus</a><br /></p><p class="MsoNormal"><a href="https://www.devotos-de-maria.com.br/2018/12/cuidado-com-o-natal.html" target="_blank">Cuidado com o Natal</a><br /></p><p class="MsoNormal"><a href="https://www.devotos-de-maria.com.br/2016/12/os-presentes-e-o-natal.html" target="_blank">Os presentes e o Natal</a><br /></p>
+corporalmente toda a plenitude da divindade” – Colossenses 2,8-9.<o:p></o:p></p><p class="MsoNormal">
+
+</a><br /></p>
 
 <p class="MsoNormal">Fonte: Jefferson Roger<o:p></o:p></p></div>
 

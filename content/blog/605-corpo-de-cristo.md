@@ -21,11 +21,9 @@ O corpo de Cristo não é um biscoito, não é um comprimido para dor de cabeça
 
 O que o homem semeia, isso mesmo colherá.” Que façamos nós sempre um esforço para que a nossa comunhão com o Cristo Ressuscitado seja frutuosa pois do contrário ela não atingirá o coração, onde nascem todas as coisas e mudança alguma irá acontecer. Pois onde está o nosso tesouro, lá está o nosso coração (Mateus 6,21) e é no coração que nascem todas as coisas (Mateus 15,18-19), sejam más ou boas. Afastar-se da santa comunhão por comodidade, fraqueza, descrença ou seja lá qual for o motivo que o inimigo lhe encucou, ou tentar lhe encucar, nunca será um motivo suficiente para abandonarmos Jesus e troca-lo por qualquer outra coisa.
 
-Comungar uma vez na vida não tem preço. Santos choravam quando alguma enfermidade lhes impedia de participar da missa e comungar. Nos esforcemos, se não estamos em condições de comungar, tomemos vergonha em nossas caras e partamos para a briga. Com uma decisão firme e propósitos de conversão brotados do coração, essa disposição será amparada por quem mais nos quer no céu, ao autor da graça e ele não se deixará vencer pela sua ovelha perdida, se alegrará pelo retorno do filho pródigo. 
+Comungar uma vez na vida não tem preço. Santos choravam quando alguma enfermidade lhes impedia de participar da missa e comungar. Nos esforcemos, se não estamos em condições de comungar, tomemos vergonha em nossas caras e partamos para a briga. Com uma decisão firme e propósitos de conversão brotados do coração, essa disposição será amparada por quem mais nos quer no céu, ao autor da graça e ele não se deixará vencer pela sua ovelha perdida, se alegrará pelo retorno do filho pródigo.
 
-Artigo relacionado:
-
-<a href="https://www.devotos-de-maria.com.br/2016/05/acreditar-na-eucaristia.html" target="_blank">Acreditar na Eucaristia?</a>
+</a>
 
 fonte: Jefferson Roger
 

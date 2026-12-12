@@ -17,7 +17,3 @@ A pesquisa de Sterheimer, que envolve análise da cobertura jornalística e de e
 Sterheimer disse que culpar os videogames inocenta o ambiente em que a criança foi criada e também remove a culpa dos criminosos. "O problema é complicado e merece mais que uma solução simples", afirmou.”<br />
 
 Fonte: Jefferson Roger
-
-Artigo relacionado:
-
-<a href="https://devotos-de-maria.blogspot.com/2016/05/primeiro-o-reino-de-deus.html">Primeiro o reino de Deus</a>

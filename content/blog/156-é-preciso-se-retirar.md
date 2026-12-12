@@ -26,11 +26,9 @@ Em certa altura os participantes receberam cartas de amigos, parentes ou familia
 
 Cartas de incentivo e bons votos. E esta moça, a Valéria, que usa óculos de grau para corrigir sua deficiência na visão, pois sem ele não consegue ler, simplesmente pode ler toda a carta que recebeu, coisa que não lhe é possível fazer sem seus óculos. Não há certeza maior que Deus possa colocar no coração de uma pessoa quando ele, com esse pequeno toque e gesto de carinho e amor, nos faz crer que algo assim só pode vir do céu. Terminado o retiro e já em casa, para o veredito final, ela não conseguia mais ler sua carta. Pode um negócio desses? Claro que pode, o Deus vivo e Deus do impossível, cuida dos que o amam como a pupila dos seus olhos!
 
-Portanto, chega de mundo, chega de pecado, os testemunhos estão espalhados pelo mundo. Vale a pena uma vida vivida assim, com Deus no coração. Dificuldades? Existem! Sabemos disso, mas, o mais importante é que existe sim, um Deus que nos pensou, nos desejou e nos criou e, graças ao seu amor, nos concedeu o direito de um dia vivermos felizes para o reino que para todos preparastes, amém. 
+Portanto, chega de mundo, chega de pecado, os testemunhos estão espalhados pelo mundo. Vale a pena uma vida vivida assim, com Deus no coração. Dificuldades? Existem! Sabemos disso, mas, o mais importante é que existe sim, um Deus que nos pensou, nos desejou e nos criou e, graças ao seu amor, nos concedeu o direito de um dia vivermos felizes para o reino que para todos preparastes, amém.
 
-Artigo relacionado:
-
-<a href="https://www.devotos-de-maria.com.br/2016/04/a-importancia-do-retiro.html" target="_blank">A importância do retiro</a> 
+</a> 
 
 fonte: Jefferson Roger
 

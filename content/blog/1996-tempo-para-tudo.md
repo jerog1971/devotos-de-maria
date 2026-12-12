@@ -16,17 +16,7 @@ No entanto, é preciso vigilância e atenção no seguinte aspecto: já que não
 
 Uma das maneiras de se fazer com que filhos aprendam sobre as coisas do céu é participando junto com eles das atividades religiosas e relacionadas com a religião. Rezar junto com os filhos, dar-lhes catequese em casa, ler com eles a bíblia, rezar o rosário, participar da santa missa juntos, comportar-se no dia a dia conforme lhes é ensinado em casa. Ser exemplo, não só falar, mas também fazer e juntos. Os pais não devem deixar a cargo da igreja o aprendizado do evangelho aos seus filhos. Este mandato foi dado por Deus, endossado por Jesus e confirmado pelos apóstolos: Deuteronômio 6,6-7, Marcos 16,15 e Efésios 6,4. Eu, catequista que sou a muitos anos, vez por outra nas atividades que exerço pelas paróquias que tenho passado e sobretudo mais recentemente, tenho envolvido a família nas atividades que faço cujo objetivo sempre é levar, como nos disse Jesus, a palavra de Deus a toda a criatura. Nas fotos deste artigo, se retrata o episódio em que eu minha filha mais velha Yasmin, estamos a apresentar um espetáculo de mímica para a turma da catequese da preparação próxima para a primeira comunhão. Apresentação essa que aconteceu no meio do último encontro e por conta disso o ensino não se limitou apenas a atividade cênica. Foram dias de leituras bíblicas para se entender o que se ia representar, ensaios para compreender o que se queria passar. O que era o certo, qual a mensagem nos exemplos interpretados. Um simples encontro que durou cerca de uma hora e trinta minutos gerou um total de muitos dias antes e depois do evento. Exatamente quando vamos a santa missa, quando ela termina o que aprendemos nesse dia devemos praticar durante toda a semana, esperando ansiosos a chegada da próxima páscoa semanal. Assim, pais e filhos envolvidos e como família, podem desfrutar do que o céu tem a nos ensinar em todos os momentos e todas as atividades do dia a dia.
 
-Artigos relacionados:
-
-<a href="http://devotos-de-maria.blogspot.com.br/2016/10/tempo-e-questao-de-prioridade.html" target="_blank">Tempo é questão de prioridade</a>
-
-<a href="http://devotos-de-maria.blogspot.com.br/2016/09/a-administracao-do-tempo.html" target="_blank">A administração do tempo</a>
-
-<a href="http://devotos-de-maria.blogspot.com.br/2015/06/os-momentos-mais-importantes.html" target="_blank">Os momentos mais importantes</a>
-
-<a href="http://devotos-de-maria.blogspot.com.br/2017/02/estais-preparados.html" target="_blank">Estais preparados</a>
-
-<a href="http://devotos-de-maria.blogspot.com.br/2016/11/a-incerteza-da-hora-da-morte.html" target="_blank">A incerteza da hora da morte</a>
+</a>
 
 fonte: Jefferson Roger
 

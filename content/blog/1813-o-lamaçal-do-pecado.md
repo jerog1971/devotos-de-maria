@@ -21,8 +21,6 @@ Eclesiástico 41, 25 e 27 – “Envergonhai-vos da fornicação, de lançar os 
 
 Mateus 5,28 – “Eu [Jesus], porém, vos digo: todo aquele que lançar um olhar de cobiça para uma mulher, já adulterou com ela em seu coração.”
 
-Artigo relacionado:
-
-<a href="http://devotos-de-maria.blogspot.com.br/2016/02/o-prazer.html" target="_blank">O prazer no adultério e na fornicação</a>
+</a>
 
 fonte: Jefferson Roger

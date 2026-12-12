@@ -16,8 +16,6 @@ Romanos 5,20 – “Onde abundou o pecado, superabundou a graça.” Como vemos 
 
 Se as coisas andam difíceis é preciso “Sermos alegres na esperança, pacientes na tribulação e perseverantes na oração”, já nos recorda o apóstolo dos gentios em sua carta aos Romanos 12,12. O pecado está aí com suas tentações, é uma realidade que cerca a todos. Uma realidade que existe para ser vencida e que, como resultado, irá nos presentear com a glória celeste. Se caímos na tentação e pecamos, que levantemos o quanto antes para que não aconteça que nossa hora de se apresentar diante do altíssimo nos surpreenda e que nos acometa com pecados graves em nossas obras. Se estamos a recair nos mesmos pecados pode ser que estamos tentando evita-los sem ajuda celeste, não estamos contando com a graça, nem estamos querendo “querer” esta graça e inclusive a graça do arrependimento, que precisa brotar do fundo do coração, de um coração que ao pecar ofende aquele que nos amou primeiro, nos criou por seu amor e se entristece se deixamos o seu auxílio de lado.
 
-Artigo relacionado:
-
-<a href="http://devotos-de-maria.blogspot.com.br/2016/01/perseveranca-x-desanimo.html" target="_blank">Perseverança x Desânimo</a>
+</a>
 
 fonte: Jefferson Roger

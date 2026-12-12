@@ -44,7 +44,9 @@ que conduz ao pecado, e uma vergonha que atrai glória da graça. Em teu própri
 prejuízo não te mostres parcial, não mintas em prejuízo de tua alma” – Eclesiástico
 4-23-26.<o:p></o:p></p>
 
-<p class="MsoNormal">Artigos relacionados:</p><p class="MsoNormal"><a href="https://www.devotos-de-maria.com.br/2017/05/tempo-para-tudo.html" target="_blank">Tempo para tudo</a><br /></p><p class="MsoNormal"><a href="https://www.devotos-de-maria.com.br/2020/04/as-pessoas-estao-com-pressa.html" target="_blank">As pessoas estão com pressa</a><br /></p><p class="MsoNormal"><a href="https://www.devotos-de-maria.com.br/2017/09/de-tempo-ao-tempo-sera.html" target="_blank">Dê tempo ao tempo, será?</a><br /></p><p class="MsoNormal"><a href="https://www.devotos-de-maria.com.br/2018/07/o-tempo-nao-e-amigo-de-ninguem.html" target="_blank">O tempo não é amigo de ninguém</a><br /></p><p class="MsoNormal"><a href="https://www.devotos-de-maria.com.br/2016/10/tempo-e-questao-de-prioridade.html" target="_blank">Tempo é questão de prioridade</a><br /></p><p class="MsoNormal"><a href="https://www.devotos-de-maria.com.br/2016/09/a-administracao-do-tempo.html" target="_blank">A administração do tempo</a><br /></p><p class="MsoNormal"><a href="https://www.devotos-de-maria.com.br/2015/06/os-momentos-mais-importantes.html" target="_blank">Os momentos mais importantes</a><br /></p><p class="MsoNormal"><a href="https://www.devotos-de-maria.com.br/2016/10/a-vida-e-curta-entao-curta-um-caso.html" target="_blank">A vida é curta, então curta um caso</a><br /></p><p class="MsoNormal"><a href="https://www.devotos-de-maria.com.br/2015/12/cristao-perda-de-tempo.html" target="_blank">Cristão, perda de tempo?</a><br /></p><p class="MsoNormal">Fonte: Jefferson Roger<o:p></o:p></p></div>
+<p class="MsoNormal">
+
+</a><br /></p><p class="MsoNormal">Fonte: Jefferson Roger<o:p></o:p></p></div>
 
 <br /> 
 

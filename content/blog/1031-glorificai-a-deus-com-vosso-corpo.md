@@ -16,9 +16,7 @@ O templo do espírito santo (nosso corpo), que é santo, pois foi feito por mão
 
 O mundo não está nem aí para Deus e sua doutrina, ele oferece a todos uma alternativa moldada a vontade humana de se viver uma felicidade sem Deus e suas exigências. Muitos aderem à esta opção porque ela dá resultados. O problema é que valem somente para o aqui e os resíduos do que promovem mancham a segunda parte de nossas vidas, que acontecerá depois da morte e constitui-se numa vida eterna, longe da presença de Deus ou com ele no paraíso; como sempre dizemos: é uma questão de escolha.
 
-Artigo relacionado:
-
-<a href="https://www.devotos-de-maria.com.br/2016/06/o-catolico-e-as-tatuagens.html" target="_blank">O católico e as tatuagens</a>
+</a>
 
 Fonte: Jefferson Roger
 

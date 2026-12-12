@@ -17,8 +17,6 @@ Os pais sempre dizem que os filhos estão naquela fase. Que estão dando trabalh
 
 Mas Deus é quem nos revela: Deuteronômio 6,6 – “Os mandamentos que hoje te dou serão gravados no teu coração. Tu os inculcarás a teus filhos, e deles falarás, seja sentado em tua casa, seja andando pelo caminho, ao te deitares e ao te levantares.” E ainda em Efésios 6,4 – “Pais, não exaspereis vossos filhos. Pelo contrário, criai-os na educação e doutrina do Senhor.” Como vemos é Deus quem nos fala como devemos agir. Está difícil? Ao ponto das lágrimas? Será que não é porque estais tentando educar sozinhos? Sem Jesus (João 15,5)? Santa Mônica, ao se queixar para seu pároco, por causa das tantas orações e lágrimas que rogava a Deus pela conversão do seu filho Agostinho, ouviu por inspiração divina, sem dúvida, a seguinte resposta: “Não se preocupe, o filho de tantas lágrimas não ficará desamparado por Deus”.
 
-Artigo relacionado:
-
-<a href="http://devotos-de-maria.blogspot.com.br/2015/09/salmo-1263.html" target="_blank">Salmo 126,3</a>
+</a>
 
 fonte: Jefferson Roger

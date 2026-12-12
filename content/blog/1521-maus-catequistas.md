@@ -20,13 +20,9 @@ Também, assim como a muitos, já me foi dito que tenho que estudar se quiser da
 
 Negligenciemos o sono para ver no que vai dar. Tudo que se decide fazer, depois é cobrado e a fatura apresentada não vem com desconto algum.
 
-Ouve-se desde a época de Jesus que a messe é grande e os operários são poucos e pelo jeito sempre serão. O problema nem chega a ser isso, mas sim, na qualidade dos que existem. Jesus já prevendo essa situação deixou bem claro que devemos imita-lo, porque dessa forma a estatura dos cristãos (entre eles os catequistas) seriam de alta patente, realmente dignos do Cordeiro poder vistar a chegada no dia do juízo e dizer: Aí vem vindo um verdadeiro cristão. 
+Ouve-se desde a época de Jesus que a messe é grande e os operários são poucos e pelo jeito sempre serão. O problema nem chega a ser isso, mas sim, na qualidade dos que existem. Jesus já prevendo essa situação deixou bem claro que devemos imita-lo, porque dessa forma a estatura dos cristãos (entre eles os catequistas) seriam de alta patente, realmente dignos do Cordeiro poder vistar a chegada no dia do juízo e dizer: Aí vem vindo um verdadeiro cristão.
 
-Artigos relacionados:
-
-<a href="https://www.devotos-de-maria.com.br/2016/03/como-o-profeta-jonas.html">Como o profeta Jonas</a> 
-
-<a href="https://www.devotos-de-maria.com.br/2017/05/a-catequese-em-5d.html">A catequese em 5D</a> 
+</a> 
 
 fonte: Jefferson Roger
 

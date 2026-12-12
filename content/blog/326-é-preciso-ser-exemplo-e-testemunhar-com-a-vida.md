@@ -16,8 +16,6 @@ Eclesiástico 19,3 – “Aquele que se une às prostitutas é um homem de nenhu
 
 Enfim, em nossa existência como humanidade e membros do corpo de Cristo que é a sua igreja (1ª Coríntios 12 – Efésios 5) somos convidados a dar exemplo, ser exemplo e seguir exemplos. Exemplos do Cristo, exemplos dos apóstolos como vimos em Filipenses e exemplos das pessoas que conhecemos e que nos identificamos com o caminho que elas estão seguindo, pois percebemos que é o caminho do evangelho. Portanto, é preciso de nossa parte, para que nos sintamos agraciados e para que sempre agradeçamos a Deus por estarmos cumprindo, dentro do nosso esforço católico, um bom papel como cristãos batizados, como pais, irmãos, amigos e como aquele que precisa ser para o próximo sal e luz, pedirmos a graça de sermos bons exemplos, com aquilo que fazemos e falamos, procurando acertar e ensinando a se levantar em cada queda, através dos sacramentos. Assim nos enxergam as filhas e filhos, assim enxergam esposas e maridos, assim enxergam as pessoas que convivem conosco em maior ou menor grau, como a autora da lembrança da foto, carinhosamente feita por uma católica chamada Karuê, seguidora deste site, grande pessoa que também procura viver o caminho da porta estreita levando aos outros os seus exemplos. Sejamos assim, unidos ao Ressuscitado como membros do seu corpo e “membros uns dos outros – Efésios 4,25”.
 
-Artigo relacionado:
-
-<a href="https://www.devotos-de-maria.com.br/2015/06/os-maus-exemplos.html" target="_blank">Os maus exemplos</a>
+</a>
 
 fonte: Jefferson Roger

@@ -18,9 +18,7 @@ Recordo-me com isso que, no passado, existiram santos que por estarem doentes, a
 
 É um dilema para a humanidade e um paradoxo a ser vivido. Se somos um composto de corpo e alma o que fazer com os cuidados da alma em tempos como esse? Ela que aguarde? Pois bem, voltemos às raízes. Todavia, como nos é impossível ir à missa e comungar, o terceiro mandamento não fica desobedecido, pois Deus vê de quem é a culpa em casos como esse. Como diz Santo Antão, é hora de lutarmos com a única arma do cristão: a oração.
 
-Artigo relacionado:
-
-<a href="https://www.devotos-de-maria.com.br/p/comunhao-milagrosa.html" target="_blank">Comunhão milagrosa</a>
+</a>
 
 Fonte: Jefferson Roger
 

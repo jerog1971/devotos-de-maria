@@ -14,12 +14,6 @@ Porém, é preciso confissões bem feitas para podermos receber comunhões frutu
 
 Boa leitura a todos, sucesso em suas caminhadas rumo aos céus e que Maria Santíssima e seus anjos da guarda lhes ajudem a exercerem digna e corretamente suas práticas religiosas católicas de modo a bem agradarem a Deus, servindo-lhe, amando-lhe e glorificando lhe agora e para todo o sempre, amém.
 
-Artigos relacionados:
-
-<a href="https://www.devotos-de-maria.com.br/2016/04/cuide-da-confissao.html" target="_blank">Cuide da confissão</a>
-
-<a href="https://www.devotos-de-maria.com.br/2016/02/confessemos-os-nossos-pecados.html" target="_blank">Confessemos os nossos pecados</a>
-
-<a href="https://www.devotos-de-maria.com.br/2015/09/ma-confissao.html" target="_blank">Má confissão</a>
+</a>
 
 fonte: Jefferson Roger

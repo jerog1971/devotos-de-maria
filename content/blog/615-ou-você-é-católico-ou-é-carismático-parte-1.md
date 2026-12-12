@@ -16,8 +16,6 @@ O Catecismo da Igreja Católica em seu número 109 ensina que é próprio a ela 
 
 Quando um grupo de pessoas resolvem negar ou relativizar essa verdade da fé, surge a partir de então, o que se denomina de seita. Pois, já não creem e sustentam que a Igreja Católica é a única santa, a única vivificada pelo Espírito Santo. Se o católico mantém a sua fé na Igreja de Jesus Cristo (Mateus 16,18), ele não vai buscar a santidade fora dela, pois ela não existe, assim a Fé Católica o ensina e a experiência o comprova. Por outro lado, se ele não vê mal algum em buscar graças espirituais fora da Igreja, então ele já concordou com aqueles que dizem que a santidade não é uma propriedade exclusiva da Igreja Católica e assim ele já abandonou a Fé Católica nesse mesmo instante. Esse foi o caminho tomado pelo movimento carismático desde suas origens, seus membros são o que são graças ao pecado do falso ecumenismo.<a href="https://www.devotos-de-maria.com.br/2020/03/ou-voce-e-catolico-ou-e-carismatico_53.html" target="_blank">(continua na parte 2)</a>
 
-Artigo relacionado:
-
-<a href="https://www.devotos-de-maria.com.br/2016/02/nao-seja-um-carismatico.html" target="_blank">Não seja um carismático</a>
+</a>
 
 Fonte: Jefferson Roger e adaptação do site controversiacatolica

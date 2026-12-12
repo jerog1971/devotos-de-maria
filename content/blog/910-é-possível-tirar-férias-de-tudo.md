@@ -16,8 +16,6 @@ Se Jesus disse vigiai e orai sem cessar, pra todos o sem cessar diz tudo. Nada d
 
 Que nós não sejamos como os nove leprosos, que após recebermos uma graça, fiquemos achando que Jesus, fez sua obrigação. Nada disso, não deve o salvador e redentor da humanidade ser tratado como alguém que nos deve uma cura, um favor, um presente, ou um empurrãozinho em alguma situação que desejamos benefício próprio. Esse desejo e comportamento passa muito longe da túnica que o católico precisa alvejar no sangue do cordeiro. Se existe alguma coisa que devemos tirar férias e não só de trinta dias, mas uma verdadeira licença sem vencimento, são nossas más ações e atitudes e de tudo aquilo que nos afasta do caminho da porta estreita. O processo de conversão, que deve ser diário não admite espaço para férias.
 
-Artigo relacionado:
-
-<a href="http://devotos-de-maria.blogspot.com.br/2016/05/aproveitamos-os-feriados.html" target="_blank">Aproveitamos os feriados?</a>
+</a>
 
 fonte: Jefferson Roger

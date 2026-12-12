@@ -19,17 +19,7 @@ A que Deus você se refere? Ao grande rival de nosso amado mestre LÚCIFER? Fiqu
 
 Se o depoimento é verídico ou não ele retrata uma verdade bíblica comprovada na tradição da igreja católica e na vida dos santos. O pai da mentira faz isso mesmo, misturar verdades com mentiras para confundir as pessoas, colocar elas contra Deus e faze-las não dar o devido crédito a todo o ensino das sagradas escrituras sobre a condenação ao fogo eterno. O demônio como não tem uma verdade própria para vender ao povo de Deus pois não existe verdade maior e melhor do que a que sai da boca do Cristo, então ele incita as pessoas a quererem o que não devem e as convencem de que são coisas boas se esforçando para mantê-las cativas o quanto puder para, caso elas se deem conta do grave erro, seja tarde demais. E se agirmos assim, Jesus já nos avisou: Mateus 23,33 – “Como escapareis do fogo do inferno?”
 
-Artigos relacionados:
-
-<a href="https://www.devotos-de-maria.com.br/2016/02/moteis.html" target="_blank">Motéis</a>
-
-<a href="https://www.devotos-de-maria.com.br/2017/04/o-pecado-planejado.html" target="_blank">O pecado planejado</a>
-
-<a href="https://www.devotos-de-maria.com.br/2017/03/prostituir-se.html" target="_blank">Prostituir-se</a>
-
-<a href="https://www.devotos-de-maria.com.br/2016/02/o-prazer.html" target="_blank">O prazer no adultério e na fornicação</a>
-
-<a href="https://www.devotos-de-maria.com.br/2017/05/o-lamacal-do-pecado.html" target="_blank">O lamaçal do pecado</a>
+</a>
 
 fonte: Jefferson Roger
 

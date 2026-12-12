@@ -18,10 +18,6 @@ Outrossim, vale recordar que o católico não tem hora para ser católico. Jesus
 
 Não temos hora marcada para corrermos a Deus pedir sua ajuda, mas temos falta de tempo para agirmos como soldados de Cristo e fazermos nossa parte pelo bem das almas a serviço da sua Igreja. Temos que lembrar que, como dizem os antigos, Deus está vendo. Tudo no final das contas é entre cada um e Deus e ele já colocou na mesa que nossa situação final passa pela medida das obras (Romanos 2,5-8).
 
-Artigos Relacionados:
-
-<a href="https://www.devotos-de-maria.com.br/2016/10/finados-comemoracao-de-todos-os-fieis.html" target="_blank">Finados - Comemoração dos fieis defuntos</a>
-
-<a href="https://www.devotos-de-maria.com.br/2016/07/o-luto.html" target="_blank">O luto</a>
+</a>
 
 fonte: Jefferson Roger

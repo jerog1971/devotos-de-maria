@@ -22,17 +22,7 @@ Padres que querem que a comunidade reze junto a oração pela paz, própria dos 
 
 As missas não são mais santas como eram em seus primórdios. Muitas missas são shows particulares paroquiais. Pobres dos católicos que querem se esforçar em viver o que Jesus Cristo deixou em seus evangelhos. São taxados e perseguidos por causa Dele. O consolo é que Jesus disse que serão bem-aventurados. Devemos nos comportar como diz o apóstolo, “não vos conformeis com o mundo” e como dizia Santa Catarina de Gênova, “chega de pecado, chega de mundo”. Como que Maria Santíssima se comportaria dentro de uma celebração da santa missa nos dias de hoje, tendo a missa o propósito que ela tem e servindo para o que ela serve? Eis um excelentíssimo termo de comparação.
 
-Artigos relacionados:
-
-<a href="https://www.devotos-de-maria.com.br/2016/05/abusos-na-santa-missa.html" target="_blank">Abusos na Santa Missa</a>
-
-<a href="https://www.devotos-de-maria.com.br/2016/02/inculturacao-nas-missas-fruto-da-fumaca.html" target="_blank">Inculturação nas Missas, fruto da fumaça de satanás</a>
-
- <a href="https://www.devotos-de-maria.com.br/2016/05/homenagens-dentro-da-santa-missa.html" target="_blank">Homenagens dentro da Santa Missa?</a>
-
- <a href="https://www.devotos-de-maria.com.br/2017/05/as-modas-e-igreja.html" target="_blank">As modas e a igreja</a>
-
- <a href="https://www.devotos-de-maria.com.br/2016/05/palmas-na-santa-missa-nao.html" target="_blank">Palmas na santa missa não</a> 
+</a> 
 
 fonte: Jefferson Roger
 

@@ -18,12 +18,4 @@ No século XIII Jesus numa aparição concedida a Santa Angela de Foligno disse 
 “Ai, ai, ai! De todos aqueles sacerdotes que temem, ou não querem proibir que se espezinhem e profanem os Meus templos, com a nudez das modas. Muitos deles, deixaram-se seduzir pela sua presença e não querem ser rigorosos no cumprimento dos seus deveres. Eu fui atraiçoado por um falso apóstolo. E hoje, há falsos sacerdotes, religiosos e leigos, que, de forma clandestina, estão trabalhando para destruir a Minha Igreja. Falseiam a Minha Doutrina, permitindo tudo e criando um cristianismo fácil...
 Nos Meus Templos veem-se coisas mais profanas. Por exemplo: Maquilagens, penteados exóticos, joias, amuletos, óculos de sol, finos e raros tecidos... Outros, por sua vez, dedicam-se a comer, fumar, mastigar pastilhas elásticas, conversar, dormir, estudar, namoriscar, cruzar as pernas, aplaudir, bailar, cantar canções profanas e os “parabéns a você”, bisbilhotar, passear admirando obras de arte, tirar fotos durante a Santa Missa, etc. etc, como se estivessem num pic-nic. Pobres deles! Estão convertendo a Minha casa de Oração em lugar de pecados e...ninguém sai em Minha defesa...Todos calam e fogem.. Ninguém se arrisca e todos lavam as mãos como Pilatos... Onde estão os que deram a sua vida por Mim? Se um político, um desportista ou um artista lhes dizem: “Façam isso! Usem aquilo!”, todos o imitam... Eu, em troca, prometo-lhes o Prêmio Eterno se cumprirem os Meus Mandamentos e quase ninguém faz caso dos meus convites.”
 
-Artigos relacionados:
-
-<a href="http://devotos-de-maria.blogspot.com.br/2016/02/tem-vergonha-cuidado.html" target="_blank">Tem Vergonha? Cuidado!</a>
-
-<a href="http://devotos-de-maria.blogspot.com.br/2016/09/a-finalidade-do-corpo.html" target="_blank">A finalidade do corpo</a>
-
-Vídeo relacionado:
-<iframe allowfullscreen="" frameborder="0" height="288" scrolling="no" src="https://gloria.tv/embed/+/video/2C6c1aHtUuKt3aR247uE7dXGx" width="512"></iframe>
-Duração - 18min31s
+Fonte: Jefferson Roger

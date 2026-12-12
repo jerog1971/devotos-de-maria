@@ -37,17 +37,7 @@ Claro que é, mas o perseverante será salvo (Mateus 10,22) afirmou Jesus. Devem
 
 Orar a Deus pedindo as graças necessárias para nossa salvação e santificação já aqui nesta terra e também a conversão de todos os pobres pecadores. E depois, de joelhos dobrados é hora de arregaçar as mangas pois seremos julgados por nossas obras (Apocalipse 22,12).
 
-Artigos relacionados:
-
-<a href="https://www.devotos-de-maria.com.br/2016/08/o-isla-e-o-cristianismo.html" target="_blank">O Islã e o Cristianismo</a>
-
- <a href="https://www.devotos-de-maria.com.br/2016/02/ecumenismo-condenado-por-jesus.html" target="_blank">Ecumenismo condenado por Jesus</a>
-
-<a href="https://www.devotos-de-maria.com.br/2016/07/papa-francisco-distorce-as-verdades-do.html" target="_blank">Papa Francisco distorce as verdades do evangelho</a>
-
- <a href="https://www.devotos-de-maria.com.br/2015/12/mais-sobre-fumaca-de-satanas-na-igreja.html" target="_blank">Mais sobre a fumaça de satanás na igreja</a>
-
- <a href="https://www.devotos-de-maria.com.br/2016/07/para-francisco-e-reforma-protestante.html" target="_blank">Papa Francisco e a reforma protestante</a>
+</a>
 
  fonte: Jefferson Roger
 

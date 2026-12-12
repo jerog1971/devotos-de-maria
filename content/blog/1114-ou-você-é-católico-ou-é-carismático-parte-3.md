@@ -14,8 +14,6 @@ O Espírito Santo planta na alma os seus sete dons e a as virtudes infusas a fim
 
 Essa identificação é um equívoco! Vejamos o que os santos dizem: Assim diz São Vicente Ferrer: “Os êxtases, as visões e as revelações não são de jeito nenhum um argumento inconteste da permanência ou assistência de Deus em uma alma. Quantos se viram que foram enganados com esses tipos de visões? Embora tenham sido a causa de conversão ou mesmo de salvação de algumas almas, é um estratagema do espírito maligno que fica contente em perder um pouco para ganhar muito.” Já, São João da Cruz diz o mesmo: “Assim, o demônio fica muito contente de que uma alma deseja revelações ou que a veja inclinada a isso. Porque tem então uma ocasião fácil de lhe sugerir seus erros e de a desviar da Fé tanto quanto puder. Pois [como dissemos] a alma que deseja essas revelações se coloca em uma disposição muito contrária à Fé e atrai para si muitas tentações e muitos perigos.” <a href="https://www.devotos-de-maria.com.br/2020/03/ou-voce-e-catolico-ou-e-carismatico.html" target="_blank">(continua na parte 4)</a>
 
-Artigo relacionado:
-
-<a href="https://www.devotos-de-maria.com.br/2016/02/nao-seja-um-carismatico.html" target="_blank">Não seja um carismático</a>
+</a>
 
 Fonte: Jefferson Roger e adaptação do site controversiacatolica

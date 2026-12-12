@@ -36,9 +36,5 @@ Por fim, todos seguiram viagem, e todos queriam acompanhar a menina até a sua c
 
 A mãe respondeu: o que eu ensino não se enxerga com os olhos, não se escuta com os ouvidos, não se toca de maneira nenhuma, pois vejam minha filha, não tem todos os dedos e pode pegar, não fala mas pode se expressar e não ouve e ainda assim pôde ouvir seus apelos e pôde enxergar as suas necessidades. Ela que saiu a passear voltou feliz do passeio e com novos amigos. Por isso batizei minha filha com o nome de AMIZADE, e isto lhe cai bem e me enche de felicidade. Ela é muito bela além do que posso ver... ela é a amizade.
 
-Artigo relacionado:
-
-<a href="https://devotos-de-maria.blogspot.com.br/2015/05/amizades.html" target="_blank">Amizades</a>
-
 Fonte – Jefferson Roger
 

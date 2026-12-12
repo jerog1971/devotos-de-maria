@@ -24,10 +24,6 @@ Sendo assim, eis me aqui, como disse Maria Santíssima. Um servo inútil, como d
 
 Assim como o cinema em seus primórdios era sem som e se filmava com equipamentos de corda, depois tornaram-se equipamentos elétricos, depois vieram as cores e o sistema digital, mais tarde surgiram as filmagens em 3d, da mesma maneira o processo evolutivo e interior do ser humano se desenvolve. Através das experiências de vida e de nossa vivência e relações interpessoais e com Deus, vamos nos desenvolvendo, crescendo no amor e na santidade e conseguindo, estando mais próximos de Deus, sermos purificados pelo seu fogo e transmitir cada vez mais e melhor o evangelho a toda a criatura, como nos ordenou Jesus. Se olhamos para nós hoje e não conseguimos perceber nenhuma melhora, ou ainda se as pessoas olham para nós e não conseguem perceber nenhuma melhora e, mais grave ainda, se Deus não consegue olhar para nós e perceber alguma melhora, o que é que nós estamos fazendo? Ovelhas não chafurdam! E assim por onde quer que passemos, se aceitamos ser catequistas que o façamos como nos pede Jesus. E na verdade nem temos opção, porque todos, como pais, somos os primeiros catequistas de nossos filhos. Depois, na vida social e de comunidade, evangelizamos com nossos exemplos de vida e testemunhos. Se como crismados nos engajamos na catequese na paróquia que moramos ou em que paróquia Deus nos colocar, que o façamos conforme a vontade do Pai lembrando sempre que nunca se trata da nossa vontade (Mateus 6,10) e sim da sua.
 
-Artigos relacionados:
-
-<a href="https://www.devotos-de-maria.com.br/2016/03/como-o-profeta-jonas.html" target="_blank">Como o profeta Jonas</a>
-
-<a href="https://www.devotos-de-maria.com.br/2017/01/catequista-nao-tira-ferias.html" target="_blank">Catequista não tira férias</a>
+</a>
 
 fonte: Jefferson Roger

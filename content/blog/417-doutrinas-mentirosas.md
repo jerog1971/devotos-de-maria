@@ -14,9 +14,7 @@ Pois bem, o sujeito não aguenta a caminhada e faz o que? Ah, já sei, faz como 
 
 É por isso que São Paulo vai dizer em Gálatas 1,4-12 – “[Jesus Cristo] que se entregou por nossos pecados, para nos libertar da perversidade do mundo presente, segundo a vontade de Deus, nosso Pai, a quem seja dada a glória pelos séculos dos séculos. Amém. Estou admirado de que tão depressa passeis daquele que vos chamou à graça de Cristo para um evangelho diferente. De fato, não há dois (evangelhos): há apenas pessoas que semeiam a confusão entre vós e querem perturbar o Evangelho de Cristo. Mas, ainda que alguém - nós ou um anjo baixado do céu - vos anunciasse um evangelho diferente do que vos temos anunciado, que ele seja anátema. Repito aqui o que acabamos de dizer: se alguém pregar doutrina diferente da que recebestes, seja ele excomungado! É, porventura, o favor dos homens que eu procuro, ou o de Deus? Por acaso tenho interesse em agradar aos homens? Se quisesse ainda agradar aos homens, não seria servo de Cristo. Asseguro-vos, irmãos, que o Evangelho pregado por mim não tem nada de humano. Não o recebi nem o aprendi de homem algum, mas mediante uma revelação de Jesus Cristo.”
 
-Artigo relacionado:
-
-<a href="https://www.devotos-de-maria.com.br/2016/05/nao-existem-dois-evangelhos.html" target="_blank">Não existem dois evangelhos</a>
+</a>
 
 Fonte: Jefferson Roger
 

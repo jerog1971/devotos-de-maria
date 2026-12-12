@@ -16,16 +16,6 @@ Some-se ao cuidado do corpo e da alma, o bom senso e a decência, aliadas ao pud
 
 Certa vez dois rapazes conversavam entre si e um ofereceu ao outro um endereço de site pornográfico. O rapaz recusou a oferta ao passo que seu colega (amigo da onça) quis saber o porquê. Ele respondeu que, primeiro não via esse tipo de conteúdo porque é errado e segundo porque ele tinha vergonha do seu anjo da guarda. Ótima resposta e que reflete fielmente a realidade celeste em nossas vidas. Assim sendo, como vimos o cuidado é dobrado no sentido de cuidarmos tanto do corpo quanto da alma. Ao corpo é preciso um agir sob as regras do pudor e da modéstia. Nada de roupas curtas demais, decotadas demais, justas demais ou transparentes demais. Ou ainda roupas que diminuam a dignidade humana ou exponham aos olhares alheios ocasião de pecados em suas várias formas. Do mesmo modo ao corpo se deve o zelo e o asseio pois o desmazelo denota uma falta de compromisso e responsabilidade com algo que nos foi dado por Deus e que deve ser entregue de novo para que seja glorificado ou atirado nas chamas eternas. Já pensou caro leitor se Jesus nos perguntar no dia do nosso juízo porque tratamos nosso corpo dessa ou daquela maneira e não lhe demos o devido cuidado ou respeito? Como não existe segunda chance (Hebreus 9,27) poderemos não ter como responder os erros conscientemente feitos por abraçarmos doutrinas, conceitos e pensamentos que não coadunam com o evangelho. Simples como as pombas e prudentes como a serpente (Mateus 10,16) procuremos sempre agradarmos em primeiro lugar a Deus e nos conformamos a sua vontade para que tenhamos vida, e vida em abundância (João 10,10).
 
-Artigos relacionados:
-
-<a href="https://www.devotos-de-maria.com.br/2016/06/cuidado-do-corpo-e-da-alma.html" target="_blank">Cuidado do corpo e da alma</a>
-
-<a href="https://www.devotos-de-maria.com.br/2016/06/cuidado-existe-para-ser-tomado.html" target="_blank">Cuidado existe para ser tomado</a>
-
-<a href="https://www.devotos-de-maria.com.br/2016/08/cuide-para-nao-cair.html" target="_blank">Cuide para não cair</a>
-
-<a href="https://www.devotos-de-maria.com.br/2016/12/nao-deixe-vaca-ir-para-o-brejo.html" target="_blank">Não deixe a vaca ir para o brejo</a>
-
-<a href="https://www.devotos-de-maria.com.br/2017/04/a-gravidade-do-pecado.html" target="_blank">A gravidade do pecado</a>
+</a>
 
 fonte: Jefferson Roger

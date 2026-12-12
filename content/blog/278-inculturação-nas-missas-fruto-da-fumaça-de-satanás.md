@@ -27,4 +27,6 @@ Onde estão os bispos, que devem ser supervisores e moderadores da liturgia?! Se
 Padre Paulo Ricardo - AS MISSAS INCULTURADAS SÃO PERMITIDAS?
 
 <iframe allowfullscreen="" frameborder="0" height="288" scrolling="no" src="https://gloria.tv/embed/+/video/XddbPwvhT1P41NZnhY2rM6mMB" width="512"></iframe>
-Padre Demétrio - INVENÇÕES NA SANTA MISSA </div><div><br /></div><div>Artigos relacionados: </div><div><br /></div><div><a href="https://www.devotos-de-maria.com.br/2016/06/missas-personalizadas-ofendem-deus.html" target="_blank">Missas Personalizadas Ofendem a Deus</a> </div><div><a href="https://www.devotos-de-maria.com.br/2016/07/a-fumaca-de-satanas-invadiu-igreja.html" target="_blank">A fumaça de satanás invadiu a igreja</a> </div><div><a href="https://www.devotos-de-maria.com.br/2016/05/homenagens-dentro-da-santa-missa.html" target="_blank">Homenagens dentro da santa missa</a> </div><div><a href="https://www.devotos-de-maria.com.br/2016/05/palmas-na-santa-missa-nao.html" target="_blank">Palmas na santa missa não</a> </div><div><br /></div><div>Fonte: Jefferson Roger e padrepauloricardo.org</div>
+Padre Demétrio - INVENÇÕES NA SANTA MISSA </div><div><br /></div><div>
+
+</a> </div><div><br /></div><div>Fonte: Jefferson Roger e padrepauloricardo.org</div>

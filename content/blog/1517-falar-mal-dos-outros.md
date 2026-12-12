@@ -18,8 +18,6 @@ Enfim caros leitores, na prática que benefício pode ter alguém que fala mal d
 
 Evitemos o mal sobre todas as formas que nossas palavras podem produzir para no dia do juízo não sermos condenados pelo justo juiz por aquilo que poderíamos ter evitado tão facilmente nos agarrando ao coração misericordioso de Jesus e nos colocando sob a proteção de Maria Santíssima.
 
-Artigo Relacionado:
-
-<a href="http://devotos-de-maria.blogspot.com.br/2016/08/brigar-discutir-e-xingar.html">Brigar, Discutir e Xingar</a>
+</a>
 
 fonte: Jefferson Roger

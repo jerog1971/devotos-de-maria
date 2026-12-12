@@ -24,8 +24,6 @@ Desta forma, como podemos ver, a causa até é aceitável, mas o uso que se faz 
 
 O erro é da igreja que faz uso errado desta função. Se é para ser extraordinário porque usar de forma cotidiana tornando uma prática regular? Este mau exemplo de prática doutrinária exige dos céus o oitavo sacramento, o sacramento da santa ignorância, já dizia Monsenhor Athanasius, Padre Amorth, Padre Duarte Sousa Lara e Padre Paulo Ricardo, só para mencionar alguns exemplos de grandes sacerdotes.
 
-Artigo relacionado:
-
-<a href="http://devotos-de-maria.blogspot.com.br/2016/09/missa-tradicional-x-mescs.html" target="_blank">Missa Tradicional x Mesc's</a>
+</a>
 
 fonte: Jefferson Roger

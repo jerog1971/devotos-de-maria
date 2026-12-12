@@ -14,8 +14,6 @@ Citamos a Missa porque, como já foi dito (leia no artigo abaixo relacionado a r
 
 Ainda assim, mesmo nas solenidades de exaltação da Virgem santíssima, todas as orações, ainda que em reverência e homenagem a ela, são, no fundo, sempre dirigidas a Deus. O papa Francisco, em sua visita ao Brasil, rezou assim diante da imagem de Nossa Senhora Aparecida: "Mãe Aparecida, assim como vós, um dia, também eu me sinto hoje diante do vosso e meu Deus, que nos propõe para a vida uma missão...". Por maior que seja a santidade de Maria, e por mais agraciada, assim como nós ela serve a Deus. Quando Nossa Senhora das Graças apareceu a Sta. Catarina Laboré, diante do Altar da capela à Rue du Bac, a santa viu a Mãe de Cristo, toda gloriosa, humildemente ajoelhar-se diante do Santíssimo, assim como nós fazemos (e ainda que tantos de nós, miseráveis pecadores, não o façamos!). Num Mistério de proporções incompreensíveis, o Cristo, seu Filho, que um dia lhe foi submisso, é ao mesmo tempo seu Pai e Senhor.
 
-Artigo relacionado:
-
-<a href="http://devotos-de-maria.blogspot.com.br/2017/02/sera-que-os-catolicos-adoram-maria.html" target="_blank">Será que os católicos adoram Maria?</a>
+</a>
 
 fonte: adaptado de ofielcatolico

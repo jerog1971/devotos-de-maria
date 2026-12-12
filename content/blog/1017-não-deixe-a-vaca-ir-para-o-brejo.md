@@ -18,8 +18,6 @@ Transportando a analogia para nossa realidade de católicos, sob um olhar espiri
 
 Não deve ser assim: Romanos 12,12 – “Sede alegres na esperança, pacientes na tribulação e perseverantes na oração.”
 
-Artigo relacionado:
-
-<a href="http://devotos-de-maria.blogspot.com.br/2016/01/perseveranca-x-desanimo.html" target="_blank">Perseverança x Desânimo</a>
+</a>
 
 fonte: Jefferson Roger

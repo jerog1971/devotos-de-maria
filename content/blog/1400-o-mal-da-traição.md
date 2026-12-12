@@ -42,7 +42,9 @@ e um ser maligno. Deus<o:p></o:p></p>
 com tristeza e<o:p></o:p></p>
 
 <p class="MsoNormal"><b>O</b> ferece a possibilidade do arrependimento e do perdão,
-antes que a condenação aconteça.<o:p></o:p></p><p class="MsoNormal"><br /></p><p class="MsoNormal">Artigos Relacionados:</p><p class="MsoNormal"><a href="https://www.devotos-de-maria.com.br/2020/03/traiu-alguem-traiu-jesus.html" target="_blank">Traiu alguém, traiu Jesus</a><br /></p><p class="MsoNormal"><a href="https://www.devotos-de-maria.com.br/2019/11/os-detalhes-do-adulterio.html" target="_blank">Os detalhes do adultério</a><br /></p><p class="MsoNormal"><a href="https://www.devotos-de-maria.com.br/2016/09/quem-ama-nao-trai.html" target="_blank">Quem ama não trai</a><br /></p><p class="MsoNormal"><a href="https://www.devotos-de-maria.com.br/2018/11/o-que-fala-o-povo.html" target="_blank">O que fala o povo</a><br /></p><p class="MsoNormal"><a href="https://www.devotos-de-maria.com.br/2018/08/traicao-ou-infidelidade.html" target="_blank">Traição ou infidelidade</a><br /></p><p class="MsoNormal"><a href="https://www.devotos-de-maria.com.br/2017/05/a-perna-curta-da-mentira.html" target="_blank">A perna curta da mentira</a><br /></p><p class="MsoNormal"><a href="https://www.devotos-de-maria.com.br/2016/09/revista-feminina-estimula-traicao.html" target="_blank">Revista feminina divulga relato de traição</a><br /></p></div>
+antes que a condenação aconteça.<o:p></o:p></p><p class="MsoNormal"><br /></p><p class="MsoNormal">
+
+</a><br /></p></div>
 
 Fonte: Jefferson Roger<br /> 
 
