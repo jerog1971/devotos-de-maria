@@ -4,6 +4,8 @@ description: Artigo sobre ato de reparação em frente a templo satânico
 date: 2026-12-15T13:26:00.000-03:00
 heroImage: /images/posts/protesto_contra-satanistas.png
 ---
+![protesto de reparação](/images/posts/protesto_contra_satanistas.png)
+
 À medida que a temporada de Natal se aproximava, a notícia circulava sobre uma blasfêmia ultrajante do templo satânico (TST). O grupo oculto apresentou uma cena de manjedoura com o Menino Jesus faltando, blasfemamente fazendo alusão a como teria sido se Nossa Senhora tivesse escolha. Este anúncio promoveu seu “Programa de Clínica de Aborto do Milagre de Natal”, dizendo que às vezes o melhor presente “é aquele que você não recebe”. Voluntários da Sociedade Americana de Defesa da Tradição, Família e Propriedade (TFP) decidiram não deixar essa blasfêmia ficar sem resposta. Eles mobilizaram outros e montaram um ato de reparação pública em frente à sede da TST em Salem, Massachusetts.
 
 Você poderia estar se perguntando: como alguém se prepara para um comício anti satanismo? Os voluntários da TFP vieram bem preparados. Cada um carrega sempre um rosário, mesmo enquanto dorme. Eles também carregam pequenas garrafas de água benta. Além disso, os voluntários da TFP têm uma vida sacramental intensa para apoiá-los. Isso inclui a comunhão diária e a confissão frequente. Eles trouxeram cartazes com mensagens como “Buzina para guardar Cristo no Natal” e “Vingamos a honra do Cristo Criança”. Eles até trouxeram uma grande cena de manjedoura para neutralizar a blasfema publicada pelo Templo Satânico. E, claro, eles também trouxeram gaiteiros. Esta campanha foi preparada para uma reparação completa. Não haveria meias medidas.
