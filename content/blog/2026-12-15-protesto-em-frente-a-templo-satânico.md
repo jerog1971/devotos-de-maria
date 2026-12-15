@@ -4,7 +4,7 @@ description: Artigo sobre ato de reparação em frente a templo satânico
 date: 2026-12-15T13:26:00.000-03:00
 heroImage: /images/posts/protesto_contra-satanistas.png
 ---
-![protesto de reparação](/images/posts/protesto_contra_satanistas.png)
+![protesto de reparação](/images/posts/protesto_contra-satanistas.png)
 
 À medida que a temporada de Natal se aproximava, a notícia circulava sobre uma blasfêmia ultrajante do templo satânico (TST). O grupo oculto apresentou uma cena de manjedoura com o Menino Jesus faltando, blasfemamente fazendo alusão a como teria sido se Nossa Senhora tivesse escolha. Este anúncio promoveu seu “Programa de Clínica de Aborto do Milagre de Natal”, dizendo que às vezes o melhor presente “é aquele que você não recebe”. Voluntários da Sociedade Americana de Defesa da Tradição, Família e Propriedade (TFP) decidiram não deixar essa blasfêmia ficar sem resposta. Eles mobilizaram outros e montaram um ato de reparação pública em frente à sede da TST em Salem, Massachusetts.
 
