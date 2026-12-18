@@ -6,39 +6,15 @@ heroImage: "/images/posts/1141-ela-se-foi-incerteza_da_morte.png"
 
 ![](/images/posts/1141-ela-se-foi-incerteza_da_morte.png)
 
-<br /><div class="separator" style="clear: both; text-align: left;">Assim como nos aniversários natalícios e demais datas
-festivas, também nos deparamos com os aniversários de falecimento, onde as
-recordações boas – um consolo para a alma – e não tão boas assim – um peso no
-coração e consciência – trazem à tona a realidade aguardada por cada um:
-nascemos, vivemos e morremos.</div><p class="MsoNormal"><o:p></o:p></p><div class="separator" style="clear: both;">
+Assim como nos aniversários natalícios e demais datas festivas, também nos deparamos com os aniversários de falecimento, onde as recordações boas – um consolo para a alma – e não tão boas assim – um peso no coração e consciência – trazem à tona a realidade aguardada por cada um: nascemos, vivemos e morremos.
 
-<p class="MsoNormal">Ademais, Jesus, mesmo compreendendo a humanidade das pessoas
-disse que o que mais importa é que não percamos a nossa alma. Disse também que
-depois que morrermos seremos como anjos: Mateus 22,30 – “Na ressurreição, os
-homens não terão mulheres nem as mulheres, maridos; mas serão como os anjos de
-Deus no céu” – disse Jesus.<o:p></o:p></p>
+Ademais, Jesus, mesmo compreendendo a humanidade das pessoas disse que o que mais importa é que não percamos a nossa alma. Disse também que depois que morrermos seremos como anjos: Mateus 22,30 – “Na ressurreição, os
+homens não terão mulheres nem as mulheres, maridos; mas serão como os anjos de Deus no céu” – disse Jesus.
 
-<p class="MsoNormal">Marcos 8,35-36 – “O que perder a sua vida por amor de mim e
-do Evangelho, salvá-la-á. Pois que aproveitará ao homem ganhar o mundo inteiro,
-se vier a perder a sua vida?<o:p></o:p></p>
+Marcos 8,35-36 – “O que perder a sua vida por amor de mim e do Evangelho, salva-la-á. Pois que aproveitará ao homem ganhar o mundo inteiro, se vier a perder a sua vida?
 
-<p class="MsoNormal">Como bem sabemos, essa vida será perdida, falando-se em
-termos terrenos, porém, em termos divinos, ela será transformada na
-ressurreição; um corpo glorioso entrará para a glória dos céus. Lá, onde lemos
-no livro do Apocalipse que Deus enxugará toda lágrima e não haverá mais
-tristeza. Em tempos pandêmicos como este, uma saraivada vai derrubando ao solo
-muitas vidas. Pessoas que partiram, desconhecidos para nós, conhecidos, pessoas
-próximas e aquelas muito próximas. “Paixão de Cristo, confortai-me” – é o que
-pedimos em oração ao Nosso Senhor Jesus Cristo, pois a fraqueza humana precisa
-entregar as perdas e as saudades a ele, para que sejam transformadas em
-consolos e esperanças.<o:p></o:p></p>
+Como bem sabemos, essa vida será perdida, falando-se em termos terrenos, porém, em termos divinos, ela será transformada na ressurreição; um corpo glorioso entrará para a glória dos céus. Lá, onde lemos no livro do Apocalipse que Deus enxugará toda lágrima e não haverá mais tristeza. Em tempos pandêmicos como este, uma saraivada vai derrubando ao solo muitas vidas. Pessoas que partiram, desconhecidos para nós, conhecidos, pessoas próximas e aquelas muito próximas. “Paixão de Cristo, confortai-me” – é o que pedimos em oração ao Nosso Senhor Jesus Cristo, pois a fraqueza humana precisa entregar as perdas e as saudades a ele, para que sejam transformadas em consolos e esperanças.
 
-<p class="MsoNormal">Como tudo caminha para frente, o que se foi, passou. A
-vigilância deve, porém, permanecer, pois ainda temos que cuidar de algo muito
-sério: a salvação de nossas almas, o que seria realmente e profundamente triste
-termos que pensar no dia do juízo quanto a isso: ela se foi.<o:p></o:p></p>
+Como tudo caminha para frente, o que se foi, passou. A vigilância deve, porém, permanecer, pois ainda temos que cuidar de algo muito sério: a salvação de nossas almas, o que seria realmente e profundamente triste termos que pensar no dia do juízo quanto a isso: ela se foi.
 
-<p class="MsoNormal">Fonte: Jefferson Roger<o:p></o:p></p></div>
-
-<br /> 
-
+Fonte: Jefferson Roger
