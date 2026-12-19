@@ -6,7 +6,7 @@ heroImage: "/images/posts/1499-palavras-duras-AVvXsEhENgD-Va0KbeGVPr87VwCU4ewy35
 
 <br />
 
-![](/images/posts/1499-palavras-duras-AVvXsEhENgD-Va0KbeGVPr87VwCU4ewy35yIFaPDisdCrGaPluL1uXuxEkqxTEK-l5k9tcE8wkMQrp1DQFHi6uH7CRGcu4FJy8Hcb3239jbBoz8P2d_MZ14_vgSV5mVNCKCFKMDu-EUaiVqwtWU.jpgs320/falta+de+%25C3%25A1gua.png)
+![](/images/posts/1499-palavras-duras-AVvXsEhENgD-Va0KbeGVPr87VwCU4ewy35yIFaPDisdCrGaPluL1uXuxEkqxTEK-l5k9tcE8wkMQrp1DQFHi6uH7CRGcu4FJy8Hcb3239jbBoz8P2d_MZ14_vgSV5mVNCKCFKMDu-EUaiVqwtWU.jpg)
 
 <div class="separator" style="clear: both; text-align: left;"><br /></div><div class="separator" style="clear: both; text-align: left;"><p class="MsoNormal">Eclesiástico 18,15-17 – “Meu filho, não mistures a
 repreensão com o benefício, não acrescentes nunca palavras duras e más às tuas
