@@ -6,7 +6,7 @@ heroImage: "/images/posts/1689-lideranças-mascaradas-img-938592488.jpg"
 
 <br />
 
-![](/images/posts/1689-lideranças-mascaradas-img-938592488.jpgs320/charlat%25C3%25A3o_mascarado.png)
+![](/images/posts/1689-lideranças-mascaradas-img-938592488.jpg)
 
 <div class="separator" style="clear: both; text-align: left;"><br /></div><div class="separator" style="clear: both; text-align: left;"><p class="MsoNormal">Os líderes dos mega templos que abrigam de uma só vez
 milhares de pessoas tem aqui e ali aproveitado o momento pandêmico para
