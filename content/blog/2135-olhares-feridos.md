@@ -6,7 +6,7 @@ heroImage: "/images/posts/2135-olhares-feridos-img-838544891.jpg"
 
 <br />
 
-![](/images/posts/2135-olhares-feridos-img-838544891.jpgs320/Olhares_feridos.jpg)
+![](/images/posts/2135-olhares-feridos-img-838544891.jpg)
 
 <div class="separator" style="clear: both; text-align: left;"><br /></div><div class="separator" style="clear: both; text-align: left;"><p class="MsoNormal">Nossos sentidos como bem sabemos são, entre outras coisas,
 responsáveis por promover nossos sentimentos. São diariamente muito utilizados,
