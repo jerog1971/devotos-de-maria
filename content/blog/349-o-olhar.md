@@ -6,7 +6,7 @@ heroImage: "/images/posts/349-o-olhar-img-1955085353.jpg"
 
 <br />
 
-![](/images/posts/349-o-olhar-img-1955085353.jpgs320/Olhar.jpg)
+![](/images/posts/349-o-olhar-img-1955085353.jpg)
 
 <div class="separator" style="clear: both; text-align: left;"><br /></div><div class="separator" style="clear: both; text-align: left;"><p class="MsoNormal">Mateus 5,28 – “Eu, porém (Jesus), vos digo: todo aquele que
 lançar um olhar de cobiça para uma mulher, já adulterou com ela em seu coração.
