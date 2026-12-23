@@ -20,10 +20,7 @@ A dor que ele sentiu no coração, a tristeza que teve que amargar por perder a 
 
 Como dizia um filósofo ateu “o homem pode suportar qualquer como, desde que ele tenha um porquê”. Os porquês em nossas vidas, sobretudo os porquês espirituais, são de grande valia em nossa caminhada. Se andamos sem rumo ficamos acusando Deus por tudo que acontece quando achamos que ele fica intervindo em nossa felicidade como um desmancha prazeres, com se ele lá de cima quisesse ver o circo de nossa vida pegar fogo. 
 
-<br />
 Na vida as pessoas de destaque acadêmico e esportivo não são aquelas com melhores preparos e estudos? Na área empresarial e no mercado de trabalho não é assim também? Ora, se a vida humana em sua natureza sempre imitou a natureza divina, o mesmo acontece em relação a nossa vida espiritual. Como acontece o preparo e crescimento dela para que possamos estar aptos e prontos para o paraíso? Através das práticas religiosas abraçadas e permitidas por Deus. Para que cresçamos no amor e na consequente santidade, Deus por sua providência nos envia ou permite os sofrimentos e tribulações para completar aqueles que tomamos a iniciativa de fazer. Tudo visando o fim último, a salvação das almas.
 
-</a> 
-
-fonte: Jefferson Roger
+Fonte: Jefferson Roger
 
