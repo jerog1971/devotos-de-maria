@@ -18,14 +18,4 @@ Como vemos caros leitores, o “poder de fogo” do Rosário está endossado pel
 
 Peçamos a Deus a graça de não descuidarmos de nossas devoções, de nos aprofundarmos em suas verdades e de não tratarmos as coisas que vem de Deus como se fossem pesados fardos.
 
-Página relacionada:
-
-<a href="https://www.devotos-de-maria.com.br/p/blog-page.html" target="_blank">Rosário</a>
-
-Vídeo relacionado:
-
-<div style="height: 0px; padding-bottom: 56.3%; position: relative; width: 100%;"><iframe allowfullscreen="" frameborder="0" height="240" scrolling="no" src="https://gloria.tv/embed/+/video/ED9fjTJGH4L81cTCqcapEEuLo" style="bottom: 0; height: 100%; left: 0; position: absolute; right: 0; top: 0; width: 100%;" width="426"></iframe></div>
-Padre Duarte Sousa Lara - Confissão, Comunhão e Terço
-Duração - 7min59s
-
-fonte: Jefferson Roger
+Fonte: Jefferson Roger
