@@ -24,7 +24,8 @@ Nos perguntamos, depois da primeira aparição, como a nossa vida seria a partir
 
 O resto eu farei sozinha".
 
-Então eu compreendi que eu como uma criança não podia fazer muito, mas podia fazer uma coisa: dizer o meu "sim". Dizer o meu "sim" ao Senhor e deixar a minha vida e o meu coração nas Suas Mãos. A partir daquele momento para mim começou uma nova vida. Uma vida nova com o Senhor e com Nossa Senhora. Indo em frente e crescendo na fé compreendi que é um grande dom ver Nossa Senhora, mas também compreendi que recebi um dom maior: o de reconhecer Jesus através de Nossa Senhora. Isto, como disse, é o motivo pelo qual <b>Nossa Senhora vem até aqui em Medjugorje. Ela vem para nos levar até Jesus. Para nos fazer ver o caminho que nos leva a Jesus Cristo.</b> Este caminho é a oração, a conversão, a paz, o jejum e a Santa Missa.
+Então eu compreendi que eu como uma criança não podia fazer muito, mas podia fazer uma coisa: dizer o meu "sim". Dizer o meu "sim" ao Senhor e deixar a minha vida e o meu coração nas Suas Mãos. A partir daquele momento para mim começou uma nova vida. Uma vida nova com o Senhor e com Nossa Senhora. Indo em frente e crescendo na fé compreendi que é um grande dom ver Nossa Senhora, mas também compreendi que recebi um dom maior: o de reconhecer Jesus através de Nossa Senhora. Isto, como disse, é o motivo pelo qual <b>Nossa Senhora vem até aqui em Medjugorje. Ela vem para nos levar até Jesus. Para nos fazer ver o caminho que nos leva a Jesus Cristo.
 
-fonte: Jefferson Roger
+Este caminho é a oração, a conversão, a paz, o jejum e a Santa Missa.
 
+Fonte: Jefferson Roger
