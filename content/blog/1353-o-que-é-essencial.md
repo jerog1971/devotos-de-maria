@@ -20,4 +20,4 @@ O bem mais precioso que temos é Deus, se hoje ele está encarcerado em algumas 
 
 Deus, essa sim é uma realidade essencial para nós. As igrejas de tijolos estão fechadas, mas Jesus disse que ele e o pai querem fazer morada em nossos corações. São Paulo vai nos dizer em suas cartas que nada nos separará do amor de Cristo. Nem os dirigentes do clero que proibiram o que proibiram.
 
->Fonte: Jefferson Roger
+Fonte: Jefferson Roger
