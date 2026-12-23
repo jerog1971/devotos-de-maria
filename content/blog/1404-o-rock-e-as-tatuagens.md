@@ -16,10 +16,4 @@ Adiante: as pessoas se desfiguram com piercings, tatuagens, muitas vezes se muti
 
 Portanto, cuidemos, pois sem perceber se pode ser levado por essa cultura que quebra com a harmonia e beira o abismo, cultura essa já chamada por São João Paulo II de cultura da morte. Uma arte/cultura que quer destruir, mutilar, chamar o feio de bonito e se a pessoa fica namorando muito com esse tipo de coisa termina influenciada (Eclesiástico 3,27 – “quem ama o perigo nele perecerá”). Mais uma vez, precisamos de cuidado, certas coisas por si mesmas são destruidoras.
 
-Vídeo relacionado ao tema:
-
-<div style="height: 0px; padding-bottom: 62%; position: relative; width: 100%;"><iframe allowfullscreen="" frameborder="0" height="238" scrolling="no" src="https://gloria.tv/post/q9oLz17dbuAo3vetd9y2TVPTs/embed" style="bottom: 0; height: 100%; left: 0; position: absolute; right: 0; top: 0; width: 100%;" width="384"></iframe>
-
-</a>
-
 Fonte: Jefferson Roger
