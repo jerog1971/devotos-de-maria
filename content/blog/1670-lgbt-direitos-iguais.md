@@ -20,6 +20,6 @@ Jesus disse que os últimos serão os primeiros. Isso se aplica na conversão ao
 ![](/images/posts/1670-lgbt-direitos-iguais-lgbt2.png)
 
 No livro de Tobias está escrito que pessoas que praticam sexo dessa forma, sobre elas é que o diabo tem poder (Tobias 6,16-17).
-Agora, a aparente impunidade, descaso social e das autoridades, escândalo frente as verdadeiras famílias e toda a forma de desconforto moral e do pudor, parecem ganhar terreno a cada dia como se esse tipo de transformação da humanidade fosse algo necessário, inevitável, moderno e evolutivo. O consolo para os filhos de Deus é que, em nossa perseverança precisamos depositar toda a nossa vida e confiança na proteção dos céus. Deus não vai abandonar quem renuncia a si mesmo e leva sua cruz, dia após dia (Lucas 9,23). O dia do juízo chegará para os bons e maus. Quem zombou de Deus e quem amou a Deus passarão pelo crivo da justiça divina.<div><br /></div><div>
+Agora, a aparente impunidade, descaso social e das autoridades, escândalo frente as verdadeiras famílias e toda a forma de desconforto moral e do pudor, parecem ganhar terreno a cada dia como se esse tipo de transformação da humanidade fosse algo necessário, inevitável, moderno e evolutivo. O consolo para os filhos de Deus é que, em nossa perseverança precisamos depositar toda a nossa vida e confiança na proteção dos céus. Deus não vai abandonar quem renuncia a si mesmo e leva sua cruz, dia após dia (Lucas 9,23). O dia do juízo chegará para os bons e maus. Quem zombou de Deus e quem amou a Deus passarão pelo crivo da justiça divina.
 
-</a> </div><div><br /></div><div>Fonte: Jefferson Roger</div>
+Fonte: Jefferson Roger
