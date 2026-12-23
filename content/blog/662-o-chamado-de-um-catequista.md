@@ -14,7 +14,7 @@ Não importa, cedo ou tarde, cada um recebe a sua informação divina de o que t
 
 De fato, é assim que acontece, o famoso não tenho tempo entra em cena, o famoso não levo jeito entra em cena, o famoso não quero me envolver com isso entra em cena.
 
-<a href="/images/posts/662-o-chamado-de-um-catequista-Pai_2526Filha.png"><img border="0" data-original-height="569" data-original-width="584" height="195" src="/images/posts/662-o-chamado-de-um-catequista-Pai_2526Filha.png" width="200" /></a> 
+![](/images/posts/662-o-chamado-de-um-catequista-Pai_2526Filha.png)
 
 Dizer não, para pessoas assim, negligenciadoras na parte que lhes cabe é um virar as costas para Deus. Tudo, diz a escritura, concorre para o bem daqueles que amam a Deus, e não se pode escolher apenas dizer não, e não e mais não para Deus, de forma militarizada como se ele estivesse a nos perturbar e querer de nós que não tenhamos tempo para nós mesmos e nossos prazeres.
 
@@ -22,8 +22,6 @@ Como saber? Ora, é muito simples, tudo que vem de Deus e nos atinge quando esta
 
 Os catequistas, braço forte junto aos primeiros catequistas, os pais, carregam a missão de serem o rosto da igreja que leva a boa nova do Reino a todas as criaturas, com palavras, atitudes e testemunhos. Assim acontece em todas as paróquias das arquidioceses e dioceses.
 
-Há poucos dias atrás comemorou-se o dia do catequista e a data, na paróquia onde atuo foi comemorada com um evento de acolhida, palavra do pároco, momentos de oração, um jantar e uma reflexão aos presentes através de uma apresentação teatral em forma de mímica <a href="https://www.gloria.tv/video/cCE21gzVbYWN4MnbeHDdEU6Sh">
-(link da apresentação aqui)</a>, onde eu e minha filha mais velha, Yasmin, mais uma vez levamos as mensagens de Jesus através dessa forma de arte. Ficando, além do presente, a oportunidade de se pensar a respeito daquilo que Deus sempre espera de nós.
+Há poucos dias atrás comemorou-se o dia do catequista e a data, na paróquia onde atuo foi comemorada com um evento de acolhida, palavra do pároco, momentos de oração, um jantar e uma reflexão aos presentes através de uma apresentação teatral em forma de mímica, onde eu e minha filha mais velha, Yasmin, mais uma vez levamos as mensagens de Jesus através dessa forma de arte. Ficando, além do presente, a oportunidade de se pensar a respeito daquilo que Deus sempre espera de nós.
 
 Fonte: Jefferson Roger
-
