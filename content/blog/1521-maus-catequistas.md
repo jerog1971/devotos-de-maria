@@ -6,7 +6,7 @@ heroImage: "/images/posts/1521-maus-catequistas-mau_catequista.png"
 
 ![](/images/posts/1521-maus-catequistas-mau_catequista.png)
 
-As pessoas que me conhecem um pouco em relação à minha vida em comunidade paroquial, que já puderam assistir algumas das formações que ministrei ao longo desses pouco mais de trinta e três anos de catequese, já me ouviram dizer, e até já devem ter lido meu artigo com o título de <a href="https://www.devotos-de-maria.com.br/2017/01/catequista-nao-tira-ferias.html">"Catequista não tira férias"</a>, também transcrito para um de meus livros. É como a teimosia do besouro, que voa de teimoso, não flui pelos ares como um beija-flor, ou uma ave predadora de rapina. Assim são os maus catequistas, pensam que ser catequista é empurrar essa atividade pautada na boa vontade, que muitas vezes se revela uma vontade meio manca.
+As pessoas que me conhecem um pouco em relação à minha vida em comunidade paroquial, que já puderam assistir algumas das formações que ministrei ao longo desses pouco mais de trinta e três anos de catequese, já me ouviram dizer, e até já devem ter lido meu artigo com o título de catequista não tira férias, também transcrito para um de meus livros. É como a teimosia do besouro, que voa de teimoso, não flui pelos ares como um beija-flor, ou uma ave predadora de rapina. Assim são os maus catequistas, pensam que ser catequista é empurrar essa atividade pautada na boa vontade, que muitas vezes se revela uma vontade meio manca.
 
 Se o sonho de ser um professor não aconteceu, ser catequista não é uma forma de resolver a questão. Dar catequese é uma coisa, dar aulas é outra completamente diferente; e ainda assim existem maus professores. Vamos melhorar?
 
@@ -22,7 +22,5 @@ Negligenciemos o sono para ver no que vai dar. Tudo que se decide fazer, depois 
 
 Ouve-se desde a época de Jesus que a messe é grande e os operários são poucos e pelo jeito sempre serão. O problema nem chega a ser isso, mas sim, na qualidade dos que existem. Jesus já prevendo essa situação deixou bem claro que devemos imita-lo, porque dessa forma a estatura dos cristãos (entre eles os catequistas) seriam de alta patente, realmente dignos do Cordeiro poder vistar a chegada no dia do juízo e dizer: Aí vem vindo um verdadeiro cristão.
 
-</a> 
-
-fonte: Jefferson Roger
+Fonte: Jefferson Roger
 
