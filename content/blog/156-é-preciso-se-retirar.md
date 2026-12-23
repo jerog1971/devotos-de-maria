@@ -18,8 +18,6 @@ Ele terminou de ler a passagem bíblica e quando todos se preparavam para rezar 
 
 Além do testemunho colhido naquele momento, motivo de grande emoção e comoção (fico emocionado sempre falo disso e me recordo) para todos, o terço foi rezado com fervor ainda maior. Eu particularmente recitei a oração aos prantos. Maravilha das maravilhas é ser católico e fazer parte do corpo de Cristo, sua Igreja.
 
-![](/images/posts/156-é-preciso-se-retirar-retiro.png)
-
 Recentemente, uma das colegas de trabalho de minha esposa teve a mesma experiência de vida. Preparando-se para um retiro, a fúria do inimigo (vale lembrar que tudo é permissão divina), se lançou sobre a moça na tentativa de faze-la desanimar e desistir de participar do mesmo. Afinal, o diabo sabe que muitas almas são arrancadas do seu domínio nesses retiros. O poder de fogo ali reunido, move céus e terras. Pois bem, auxiliada pelo seu fiel escudeiro, seu anjo da guarda (e não pensem que ele não está envolvido, porque sempre está), ela participou do retiro, todas as dificuldades se tornaram combustível para motiva-la a ir. Lá, testemunhou as maravilhas de Deus na vida das pessoas e recebeu uma confirmação particular de que o melhor que ela poderia estar fazendo naquele momento de sua vida, era estar ali.
 
 Em certa altura os participantes receberam cartas de amigos, parentes ou familiares.
@@ -28,7 +26,5 @@ Cartas de incentivo e bons votos. E esta moça, a Valéria, que usa óculos de g
 
 Portanto, chega de mundo, chega de pecado, os testemunhos estão espalhados pelo mundo. Vale a pena uma vida vivida assim, com Deus no coração. Dificuldades? Existem! Sabemos disso, mas, o mais importante é que existe sim, um Deus que nos pensou, nos desejou e nos criou e, graças ao seu amor, nos concedeu o direito de um dia vivermos felizes para o reino que para todos preparastes, amém.
 
-</a> 
-
-fonte: Jefferson Roger
+Fonte: Jefferson Roger
 
