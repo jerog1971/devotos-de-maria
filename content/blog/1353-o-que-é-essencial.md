@@ -4,7 +4,7 @@ date: 2020-05-19T20:45:00Z
 heroImage: "/images/posts/1353-o-que-é-essencial-AVvXsEjIcr3AgFSjyG8EstNijJJy2vpU-icaYYqT7nlbgn2yghKUhsEqc003ENualoiaC8FHqifRxAFmA_AyO7Rp0w-uVM21aRZzoqpVmI2Zy2zZyslatygLltLYmxjx2c.jpg"
 ---
 
-![](/images/posts/1353-o-que-é-essencial-AVvXsEjIcr3AgFSjyG8EstNijJJy2vpU-icaYYqT7nlbgn2yghKUhsEqc003ENualoiaC8FHqifRxAFmA_AyO7Rp0w-uVM21aRZzoqpVmI2Zy2zZyslatygLltLYmxjx2cQzAVB-PkOhsyljPKk.jpg)
+![](/images/posts/1353-o-que-é-essencial.jpg)
 
 Qualquer pessoa pode fazer uma lista do que julga ser essencial para viver, tanto na esfera material quanto na esfera espiritual. As pessoas podem com muita propriedade apontar as necessidades que não podem ficar de lado. Saúde, alimentação, vestimenta são sem dúvida descritas como primordiais.
 
