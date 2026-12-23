@@ -18,11 +18,6 @@ Quando sofremos por amor a Deus ou ao próximo, eis aí uma oportunidade concedi
 
 Romanos 12,9-21 – “Que vossa caridade não seja fingida. Aborrecei o mal, apegai-vos solidamente ao bem. Amai-vos mutuamente com afeição terna e fraternal. Adiantai-vos em honrar uns aos outros. Não relaxeis o vosso zelo. Sede fervorosos de espírito. Servi ao Senhor. Sede alegres na esperança, pacientes na tribulação e perseverantes na oração. Socorrei às necessidades dos fiéis. Esmerai-vos na prática da hospitalidade. Abençoai os que vos perseguem; abençoai-os, e não os praguejeis. Alegrai-vos com os que se alegram; chorai com os que choram.
 
-Vivei em boa harmonia uns com os outros. Não vos deixeis levar pelo gosto das grandezas; afeiçoai-vos com as coisas modestas. Não sejais sábios aos vossos próprios olhos. Não pagueis a ninguém o mal com o mal. Aplicai-vos a fazer o bem diante de todos os homens. Se for possível, quanto depender de vós, vivei em paz com todos os homens. Não vos vingueis uns aos outros, caríssimos, mas deixai agir a ira de Deus, porque está escrito: A mim a vingança; a mim exercer a justiça, diz o Senhor (Dt 32,35). Se o teu inimigo tiver fome, dá-lhe de comer; se tiver sede, dá-lhe de beber. Procedendo assim, amontoarás carvões em brasa sobre a sua cabeça (Pr 25,21s). Não te deixes vencer pelo mal, mas triunfa do mal com o bem.” 
+Vivei em boa harmonia uns com os outros. Não vos deixeis levar pelo gosto das grandezas; afeiçoai-vos com as coisas modestas. Não sejais sábios aos vossos próprios olhos. Não pagueis a ninguém o mal com o mal. Aplicai-vos a fazer o bem diante de todos os homens. Se for possível, quanto depender de vós, vivei em paz com todos os homens. Não vos vingueis uns aos outros, caríssimos, mas deixai agir a ira de Deus, porque está escrito: A mim a vingança; a mim exercer a justiça, diz o Senhor (Dt 32,35). Se o teu inimigo tiver fome, dá-lhe de comer; se tiver sede, dá-lhe de beber. Procedendo assim, amontoarás carvões em brasa sobre a sua cabeça (Pr 25,21s). Não te deixes vencer pelo mal, mas triunfa do mal com o bem.”
 
-<iframe allowfullscreen="" frameborder="0" height="360" scrolling="no" src="https://gloria.tv/embed/+/video/7mHA2FDS7doFEAApdCEMM6joJ" width="640"></iframe> 
-
-Duração = 14min38s
-
-fonte: Jefferson Roger
-
+Fonte: Jefferson Roger
