@@ -1,7 +1,7 @@
 ---
 title: "O que é essencial?"
 date: 2020-05-19T20:45:00Z
-heroImage: "/images/posts/1353-o-que-é-essencial-AVvXsEjIcr3AgFSjyG8EstNijJJy2vpU-icaYYqT7nlbgn2yghKUhsEqc003ENualoiaC8FHqifRxAFmA_AyO7Rp0w-uVM21aRZzoqpVmI2Zy2zZyslatygLltLYmxjx2c.jpg"
+heroImage: "/images/posts/1353-o-que-é-essencial.jpg"
 ---
 
 ![](/images/posts/1353-o-que-é-essencial.jpg)
