@@ -19,12 +19,8 @@ Pois bem, lá vamos nós... O papa Paulo VI disse que a fumaça de Satanás tinh
 
 "Com a Comunhão na mão vocês Me têm desgraçado! Esta irreverência fez Meu coração sangrar! Foram diabos disfarçados sob pele de cordeiros, que mudaram na Minha Igreja tudo isso! A Santíssima Eucaristia deve ser recebida na língua, e não sujada por mãos humanas. Mas isto é exatamente o que Meus Servos Sagrados têm feito. Estas leis não foram passadas por Mim em espírito. Meus Servos Sagrados têm sido levados por um caminho que não se coaduna com os ensinamentos dos Meus Apóstolos."
 
-As autoridades da igreja se justificam com suas normas bestiais usando a passagem da bíblia que diz que “quem vos ouve a mim ouve”. Cômodo não é mesmo? No entanto, Jesus, além de exortar também sobre a comunhão na boca nos prometeu grandes graças. <a href="https://www.devotos-de-maria.com.br/2020/03/jesus-quer-comunhao-na-mao.html" target="_blank">(confiram neste artigo)</a>
+As autoridades da igreja se justificam com suas normas bestiais usando a passagem da bíblia que diz que “quem vos ouve a mim ouve”. Cômodo não é mesmo? No entanto, Jesus, além de exortar também sobre a comunhão na boca nos prometeu grandes graças.
 
 Ademais: Gálatas 1,10 – “É, porventura, o favor dos homens que eu procuro, ou o de Deus? Por acaso tenho interesse em agradar aos homens? Se quisesse ainda agradar aos homens, não seria servo de Cristo.” Atos 5,20 – “Pedro e os apóstolos replicaram: Importa obedecer antes a Deus do que aos homens.” Portanto... façamos o que agrada a Jesus, ou você acha que ele vai permitir que ao comunga-lo de brinde você ainda irá receber a contaminação do virus? É nessas horas que percebemos quão fraca é a fé das autoridades católicas em nosso senhor Jesus Cristo. Certamente os que comungam sempre na boca não irão quebrar sua comunhão com Jesus acatando leis humanas incapazes de superar mandatos divinos. Tempos cada vez mais difíceis vivem os autênticos católicos.
-
-Página relacionado ao tema:
-
-<a href="https://www.devotos-de-maria.com.br/p/comunhao-na-mao.html" target="_blank">Comunhão na mão?</a>
 
 Fonte: Jefferson Roger
