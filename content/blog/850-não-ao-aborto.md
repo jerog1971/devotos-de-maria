@@ -19,11 +19,6 @@ Foi apresentando então, no mesmo ano, o Projeto 5.069, com o intuito de barrar 
 </br>
 Com este novo Projeto haverá a necessidade de comprovar o que foi dito, ou seja, se houve mesmo um estupro. O projeto também criminaliza o anúncio e a venda de substâncias  destinada a provocar aborto, assim como orientar gestantes sobre como  praticar o aborto. O Projeto não visa limitar o atendimento das mulheres, mas sim impedir a banalização do aborto.</br>
 </br>
-A pressão contra o projeto, movida pelas ONGs financiadas pelas Fundações Internacionais que promovem o aborto é gigantesca, por isso temos que agir em favor deste projeto.</br>
-</br>
-O que fazer?</br>
-</br>
-<a href= "http://www.citizengo.org/pt-pt/30272-pela-aprovacao-do-pl-5069">
-Clique aqui e assine e passe para seus contatos esta petição que pede a aprovação deste projeto de lei contra a legalização do aborto</a></br>
-</br>
+A pressão contra o projeto, movida pelas ONGs financiadas pelas Fundações Internacionais que promovem o aborto é gigantesca, por isso temos que agir em favor deste projeto.
+
 fonte: Associação Pró-Vida Curitiba
