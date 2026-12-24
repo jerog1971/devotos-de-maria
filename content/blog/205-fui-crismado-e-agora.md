@@ -28,11 +28,5 @@ Assim como um médico nunca encerra seus estudos, assim como um cientista nunca 
 Portanto nos ensina o catecismo da igreja católica que o sacramento da confirmação dá-nos uma força especial do Espírito Santo para difundir e defender a fé pela palavra e pela ação, como verdadeiras testemunhas de Cristo, para confessar com valentia o nome de Cristo e para nunca sentir vergonha em relação a cruz.</br>
 </br>
 Ou seja, quem é católico o é em 100% do tempo. Fui crismado, e agora? E agora sigo como soldado de Cristo e instrumento de sua vontade para trabalhar a serviço de sua igreja e pela instauração do Seu Reino, sendo seu imitador e vivendo o seu evangelho sempre aceitando por amor a Ele as cruzes do nosso dia a dia, uma vez que nosso fim último é a vida eterna.</br>
-</br>
-Vídeo relacionado:</br>
-</br>
-<div style="position:relative;width:100%;height:0;padding-bottom:56.2%;"><iframe src="https://gloria.tv/embed/+/video/TNt2NFYyqod83sEzya4xUFrjv" width="768" height="432" frameborder="0" scrolling="no" allowfullscreen style="position:absolute;top:0;right:0;bottom:0;left:0;height:100%;width:100%;"></iframe></div>
-Duração = 3min20s</br>
-</br>
-</br>
+
 fonte: Jefferson Roger
