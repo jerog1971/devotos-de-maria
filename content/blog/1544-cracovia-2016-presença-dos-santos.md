@@ -18,10 +18,6 @@ Pela Europa, São Vicente de Paula. Pela Ásia, Madre Teresa de Calcutá. Pela �
 
 Que emoção foi para nós brasileiros testemunhar a bandeira que mostrava a Irmã Dulce, o anjo bom da Banhia representando toda a América do Sul. Com seu exemplo máximo de serviço ao próximo, sem dúvida alguma esta mulher de fibra e incessante caridade muito fez em vida e ainda faz no céu, muito por todos os cristãos que ainda peregrinam pelo vale de lágrimas.</br>
 </br>
-Após este desfile, chegou o momento da leitura do evangelho, que foi lido em polonês e no dialeto do povo de Cracovia. Antes, porém, numa enquete realizada nas redes sociais pela organização do evento, os jovens da jornada mundial escolherão o nome de 10 santos e/ou beatos que viveram pouco tempo aqui na terra por conta de uma morte muito jovem por amor a Cristo e seu evangelho. Um a um eles foram representados por atores trajados com as vestimentas da época e em seguida o evangelho entrou sendo passado de mãos em mãos por todos os santos ali representados para finalmente ser entregue no ambão para a pessoa que faria a leitura, simbolizando que a palavra de Deus, da qual os santos e santas de Deus viveram e deram seu testemunho até com a vida, chega até os dias de hoje, continuando a transformar as pessoas e converter muitos corações colocando-os no caminho da porta estreita.</br>
-</br>
-<div style="position:relative;width:100%;height:0;padding-bottom:75%;"><iframe src="https://gloria.tv/embed/+/video/AsVNCsFko4RSUjy1DqcdC3fHc" width="320" height="240" frameborder="0" scrolling="no" allowfullscreen style="position:absolute;top:0;right:0;bottom:0;left:0;height:100%;width:100%;"></iframe></div>
-Homilia do Papa Francisco na cerimônia de boas vindas - JMJ 2016 Cracovia
-</br>
-</br>
-fonte: Jefferson Roger
+Após este desfile, chegou o momento da leitura do evangelho, que foi lido em polonês e no dialeto do povo de Cracovia. Antes, porém, numa enquete realizada nas redes sociais pela organização do evento, os jovens da jornada mundial escolherão o nome de 10 santos e/ou beatos que viveram pouco tempo aqui na terra por conta de uma morte muito jovem por amor a Cristo e seu evangelho. Um a um eles foram representados por atores trajados com as vestimentas da época e em seguida o evangelho entrou sendo passado de mãos em mãos por todos os santos ali representados para finalmente ser entregue no ambão para a pessoa que faria a leitura, simbolizando que a palavra de Deus, da qual os santos e santas de Deus viveram e deram seu testemunho até com a vida, chega até os dias de hoje, continuando a transformar as pessoas e converter muitos corações colocando-os no caminho da porta estreita.
+
+Fonte: Jefferson Roger
