@@ -26,10 +26,5 @@ E quando Jesus exortou o povo a respeito deste mistério entre homem e mulher, u
 Mas e então! O que fazer? Este artigo se dirige intencionalmente a todos aqueles que querem e procuram viver suas vidas segundo o que Deus pede. Porque acreditam nele e na sua promessa de vida eterna e por isso, procuram viver o propósito do matrimônio que é o de “se santificar e ajudar os membros da família a se santificarem” para todos receberem um dia a glória eterna do paraíso. O que fazer é convidar Jesus para seu casamento, porque senão irás ceder ao mundo que te ensina que você pode solucionar os problemas do seu casamento com o divórcio, vá em frente, diz o mundo, parte para outra. Mas saiba que o divórcio é uma realidade inventada pelos homens, numa tentativa de se afastar de um problema que sempre irá acompanhar a natureza de cada um, que está moldada pelo mundo, por um desejo de não sofrer. Esqueça isso, a dor é filha do amor. Ou se vive a realidade cheia de bênçãos (Gênesis 1,28) ou se fica brincando de casinha.</br>
 </br>
 Na tua cruz de cada dia, ou existe o peso do matrimônio ou existe o peso da vida consagrada religiosa ou existe o peso do sacerdócio. Se você não sentir o peso dela não se alegre, quer dizer que você não está com ela nos ombros (Lucas 9,23). Cuidemos! Só se tem uma vida e uma chance para salvar a única alma que possuímos.</br>
-</br>
-<a href="https://gloria.tv/video/x5grP4m3fAGfHkNBXSdG8hzZ1">São José - O maior devoto da Virgem Maria</a></br>
-Padre Paulo Ricardo (recomendado)</br>
-Vídeo relacionado ao tema deste artigo com duração de 54min</br>
-</br>
-</br>
-fonte: Jefferson Roger
+
+Fonte: Jefferson Roger
