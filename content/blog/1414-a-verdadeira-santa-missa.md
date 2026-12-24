@@ -50,18 +50,5 @@ Padre Edson - sacerdote que preside na Paróquia Nossa Senhora de Guadalupe - Ba
 
 </br>
 Padre Paulo Ricardo - sacerdote que preside na Paróquia Cristo Rei, Cuiabá - Minas Gerais</br>
-</br>
-</br>
-</br>
-</br>
-</br>
-</br>
-</br>
-</br>
-</br>
-</br>
-</br>
-</br>
-</br>
-</br>
+
 fonte: Jefferson Roger
