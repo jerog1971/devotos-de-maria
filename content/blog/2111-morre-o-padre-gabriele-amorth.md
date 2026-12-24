@@ -16,8 +16,8 @@ Ele conta em sua autobiografia que após receber por escrito da mão de seu bisp
 
 Pois bem, eu não parei por aí. Além das entrevistas que assisti, dos livros que li e de tudo que sobre ele encontrei, como catequista que sou tratei logo de levar nas palestras que dou e nos encontros que faço, seus testemunhos e ensinamentos para os jovens e para aqueles a quem me foi dada a oportunidade de falar a respeito de temas que envolvem nossa batalha constante contra o mal.
 
-Percebem vocês caros leitores que com este pequeno artigo que escrevo estou, além de prestar uma pequena homenagem, indicando os ensinamentos do Padre Gabriele Amorth. Também aqui neste site, dediquei uma página ao seu livro <a href="https://www.devotos-de-maria.com.br/p/blog-page_27.html" target="_blank">“Confissões do Inferno”</a>, onde coloquei um resumo do mesmo. A leitura não é demorada e vale a pena o aprofundamento sobre as verdades que acompanham essa realidade presente na vida da igreja. Haja vista Jesus, salvador da humanidade, ele foi, segundo os quatro evangelhos, o primeiro exorcista por excelência.
+Percebem vocês caros leitores que com este pequeno artigo que escrevo estou, além de prestar uma pequena homenagem, indicando os ensinamentos do Padre Gabriele Amorth. Também aqui neste site, dediquei uma página ao seu livro “Confissões do Inferno”, onde coloquei um resumo do mesmo. A leitura não é demorada e vale a pena o aprofundamento sobre as verdades que acompanham essa realidade presente na vida da igreja. Haja vista Jesus, salvador da humanidade, ele foi, segundo os quatro evangelhos, o primeiro exorcista por excelência.
 
 Que esta alma sacerdotal que tanto bem fez para os membros da igreja com sua vida, e me enquadro aqui, com seu ministério e com sua doutrina possa receber o descanso eterno e que a luz perpétua o ilumine, amém.
 
-fonte: Jefferson Roger
+Fonte: Jefferson Roger
