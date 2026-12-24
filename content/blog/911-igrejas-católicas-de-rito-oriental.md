@@ -21,8 +21,8 @@ No Vaticano existe a Sagrada Congregação para as Igrejas Orientais, cuja final
 </br>
 Os católicos orientais também são chamados pelos irmãos ortodoxos, com sentido pejorativo, de uniatas, pois se uniram a Roma como se tivessem traído suas origens orientais. A situação do católico oriental, como vemos, é difícil, pois nós, católicos latinos, não os vemos como católicos, e seus irmãos orientais acham que eles se latinizaram e deixaram de ser orientais. Esta situação mostra, talvez, o desafio maior do católico oriental: mostrar que ser católico não significa necessariamente ser latino e que ser oriental e ortodoxo na disciplina não significa romper com o Bispo de Roma.</br>
 </br>
-<h2>Quais são as igrejas católicas orientais</h2></br>
-</br>
+<h2>Quais são as igrejas católicas orientais</h2><
+
 Igreja Copta Católica; Igreja Etíope Católica; Igreja Maronita; Igreja Síria Católica; Igreja Siro-Malancar Católica; Igreja Greco-Melquita Católica;
 Igreja Grega Católica; Igreja Ítalo-Albanesa Católica; Igreja Ucrâniana Católica; Igreja Búlgara Católica; Igreja Eslovaca Católica; Igreja Húngara Católica;
 Igreja Iugoslava Católica; Igreja Romena Católica; Igreja Rutena Católica; Igreja (Comunidade) Bielo-russa Católica; Igreja (Comunidade) Russa Católica;
