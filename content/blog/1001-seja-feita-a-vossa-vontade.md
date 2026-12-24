@@ -37,11 +37,6 @@ Um dom que chega para transformar vidas, para nos melhorar, para nos dar exemplo
 29 Tomai meu jugo sobre vós e recebei minha doutrina, porque eu sou manso e humilde de coração e achareis o repouso para as vossas almas.</br>
 30 Porque meu jugo é suave e meu peso é leve.</br>
 </br>
-Concluo esta postagem compartilhando um video de um casal que tem dois filhos com síndrome de down. Verdadeiro exemplo de felicidade estas crianças trazem ao seio de sua família. E a mãe relata em seu depoimento que não trocaria e não mudaria nada neles!</br>
-</br>
-<iframe src="https://gloria.tv/embed/frame/media/1REgL5FFLqy/width/512/height/384" width="512" height="384" frameborder="0" scrolling="no" allowfullscreen></iframe></br>
-</br>
-Para não esquecer: Dom da Fortaleza: Fazer aquilo que damos conta e entregar a Deus aquilo que não damos conta.</br>
-</br>
-</br>
-fonte: Jefferson Roger
+Concluo esta postagem compartilhando um video de um casal que tem dois filhos com síndrome de down. Verdadeiro exemplo de felicidade estas crianças trazem ao seio de sua família. E a mãe relata em seu depoimento que não trocaria e não mudaria nada neles!
+
+Fonte: Jefferson Roger
