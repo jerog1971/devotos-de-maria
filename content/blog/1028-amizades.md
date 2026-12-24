@@ -16,8 +16,6 @@ Todos são chamados a essa espécie de amizade. Um bom amigo é capaz de inspira
 </br>
 A amizade, quando bem orientada, também é um dos alicerces da vida contemplativa, de modo que não se pode alcançar esse grau de oração sem um prudente discernimento sobre o significado da caridade fraterna. Parece óbvio a qualquer um que almeje a santidade os perigos que existem no relacionamento com quem se dedica ao pecado. Tudo ameaça ruir se não se coloca logo um ponto final. Não que seja proibido o contato com essas pessoas. A regra cristã exige justamente o contrário. Mas para levá-las a Deus. A cumplicidade com o erro está fora de cogitação. Todavia, há outro risco nessa seara, tanto mais perigoso pois menos evidente, que pode igualmente causar sérios estragos para o progresso espiritual. É preciso afastá-lo com firmeza e determinação, ainda que custe. Falamos das grandes amizades.</br>
 </br>
-<iframe src="//gloria.tv/embed/frame/media/21pquAT94on/width/426/height/240" width="426" height="240" frameborder="0" scrolling="no" allowfullscreen></iframe>
-</br>
 É natural que, no trato com as várias pessoas de nosso ambiente, afeiçoemo-nos a umas mais que a outras. De fato, somos propensos a querer estar perto de quem comunga de nossos interesses pessoais e gostos. Isso parte sobretudo da personalidade de cada indivíduo. Notem a advertência da Sagrada Escritura: "Dá-te bem com muitos, mas escolhe para conselheiro um entre mil" (Eclo 6, 6). Uma regra salutar. Há amigos para os momentos de recreação, mas não muitos para a tempestade. Prova-se uma amizade pelo fogo da tribulação.</br>
 </br>
 Contudo, tais amizades, se não forem guiadas pelo espírito da oração e da ascese, podem converter-se em graves obstáculos ao crescimento no amor a Deus, levando-nos à escravidão.</br>
@@ -25,6 +23,5 @@ Contudo, tais amizades, se não forem guiadas pelo espírito da oração e da as
 Em nossas amizades portanto, devemos ser como que faróis, não freios, para a caminhada de nossos amigos rumo à santidade. Às vezes, acontece de sermos solicitados somente nos momentos de dificuldade, na hora das lágrimas. Quase nunca para os momentos de recreação e divertimento. Que importa? Mais vale uma amizade para as lágrimas que para as gargalhadas, pois "há amigo que só o é para a mesa, e que deixará de o ser no dia da desgraça" (Eclo 6, 10).</br>
 </br>
 Lembremos da mensagem da Beata Madre Teresa de Calcutá: "O bem que você faz hoje, pode ser esquecido amanhã. Faça-o assim mesmo. Veja que, ao final das contas, é tudo entre você e Deus! Nunca foi entre você e os outros."</br>
-</br>
 </br>
 adaptado da fonte: padrepauloricardo.org
