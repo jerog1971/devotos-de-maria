@@ -23,37 +23,34 @@ Também o Profeta Daniel, que viveu duzentos anos após Isaías, ao falar da res
 </br>
 O mesmo testemunho é dado por outros Profetas, até chegar ao precursor do Messias, São João Batista, que também fala ao povo de Jerusalém sobre o eterno fogo do inferno, como uma verdade de todos conhecida, da qual jamais se duvidou: "Eis o Cristo que se aproxima", disse; "Ele recolherá o Seu trigo (os eleitos) no celeiro, mas queimará as palhas (os pecadores) num fogo inextinguível."</br>
 </br>
-<h2>O inferno existe: foi Deus mesmo quem nos revelou</h2></br>
-</br>
+<h2>O inferno existe: foi Deus mesmo quem nos revelou</h2>
 
 ![](/images/posts/692-reflexão-sobre-a-realidade-do-infern-inferno.png)
 
+As passagens do antigo testamento vistas anteriormente nos mostram que foi o próprio Deus quem revelou o dogma do inferno aos Patriarcas, aos Profetas a ao antigo povo de Israel. Com efeito, não são apenas testemunhos históricos; são, sobretudo, testemunhos divinos que comandam a fé, que se impõem à nossa consciência com a autoridade infalível das verdades reveladas.
 </br>
-As passagens do antigo testamento vistas anteriormente nos mostram que foi o próprio Deus quem revelou o dogma do inferno aos Patriarcas, aos Profetas a ao antigo povo de Israel. Com efeito, não são apenas testemunhos históricos; são, sobretudo, testemunhos divinos que comandam a fé, que se impõem à nossa consciência com a autoridade infalível das verdades reveladas.</br>
+Nosso Senhor confirmou solenemente essa formidável revelação, pois fala quatorze vezes sobre o inferno nos Evangelhos. Não nos reportaremos aqui a todas essas palavras, mas veremos apenas as principais. Não esqueçamos caro leitor, que é Deus mesmo quem fala aqui, e Ele disse:"Passarão o céu e a terra, mas não passarão as minhas palavras".
 </br>
-Nosso Senhor confirmou solenemente essa formidável revelação, pois fala quatorze vezes sobre o inferno nos Evangelhos. Não nos reportaremos aqui a todas essas palavras, mas veremos apenas as principais. Não esqueçamos caro leitor, que é Deus mesmo quem fala aqui, e Ele disse:"Passarão o céu e a terra, mas não passarão as minhas palavras".</br>
+Pouco após a sua admirável transfiguração no Monte Tabor, Nosso Senhor disse aos seus e as pessoas que o seguiam: "Se tua mão ou teu pé te escandalizam, corta-os e atira-os para longe de ti. Melhor é que entres mutilado ou manco para a vida do que, tendo duas mãos e dois pés, seres atirado no fogo eterno. E, se teu olho te escandaliza, arranca-o e atira-o para longe de ti. Melhor é que entres com um olho só para a vida do que, tendo dois olhos, seres atirado no fogo do inferno, onde o fogo jamais extinguirá".
 </br>
-Pouco após a sua admirável transfiguração no Monte Tabor, Nosso Senhor disse aos seus e as pessoas que o seguiam: "Se tua mão ou teu pé te escandalizam, corta-os e atira-os para longe de ti. Melhor é que entres mutilado ou manco para a vida do que, tendo duas mãos e dois pés, seres atirado no fogo eterno. E, se teu olho te escandaliza, arranca-o e atira-o para longe de ti. Melhor é que entres com um olho só para a vida do que, tendo dois olhos, seres atirado no fogo do inferno, onde o fogo jamais extinguirá".</br>
+Ele também fala que chegará o fim dos tempos: "O Filho do Homem enviará Seus anos e eles apanharão do Seu Reino todos os escândalos e os que praticam a iniquidade e lança-los-ão na fornalha ardente. Ali haverá choro e ranger com o dentes. Então os justos brilharão como o sol no Reino de Seu Pai. O que tem ouvidos, ouça!".
 </br>
-Ele também fala que chegará o fim dos tempos: "O Filho do Homem enviará Seus anos e eles apanharão do Seu Reino todos os escândalos e os que praticam a iniquidade e lança-los-ão na fornalha ardente. Ali haverá choro e ranger com o dentes. Então os justos brilharão como o sol no Reino de Seu Pai. O que tem ouvidos, ouça!".</br>
+Quando o Filho de Deus prediz o juízo final, no vigésimo quinto capítulo do Evangelho de São Mateus, faz-nos saber de antemão os próprios termos da sentença que Ele pronunciará contra os condenados: "Apartai-vos de mim, malditos, para o fogo eterno preparado para o diabo e para os seus anjos". E acrescenta: "E irão esses para o suplício eterno".
 </br>
-Quando o Filho de Deus prediz o juízo final, no vigésimo quinto capítulo do Evangelho de São Mateus, faz-nos saber de antemão os próprios termos da sentença que Ele pronunciará contra os condenados: "Apartai-vos de mim, malditos, para o fogo eterno preparado para o diabo e para os seus anjos". E acrescenta: "E irão esses para o suplício eterno".</br>
+Pode haver algo mais decisivo?
+
+Os Apóstolos, encarregados pelo Salvador para desenvolver Sua doutrina e ensinar Suas revelações, não falam de maneira menos explícita sobre o inferno e suas chamas eternas. Para citar algumas de suas palavras, lembremos que São Paulo, pregando sobre o juízo final, disse aos cristãos de Tessalônica: "O Senhor Jesus descerá do céu com os Anjos da Sua virtude, em chama de fogo para vingar-se daqueles que não conhecem a Deus, e que não obedecem ao Evangelho de Nosso Senhor Jesus Cristo. O castigo deles será a ruína eterna longe da face do Senhor e do esplendor de Sua majestade".
 </br>
-Pode haver algo mais decisivo?</br>
+O Apóstolo Pedro diz que os ímpios partilharão do castigo dos anjos maus, que o Senhor os precipitou nas profundezas do inferno, no tormento do Tártaro. Ele os chama de filhos da maldição, a quem são reservados os horrores das trevas.
 </br>
-Os Apóstolos, encarregados pelo Salvador para desenvolver Sua doutrina e ensinar Suas revelações, não falam de maneira menos explícita sobre o inferno e suas chamas eternas. Para citar algumas de suas palavras, lembremos que São Paulo, pregando sobre o juízo final, disse aos cristãos de Tessalônica: "O Senhor Jesus descerá do céu com os Anjos da Sua virtude, em chama de fogo para vingar-se daqueles que não conhecem a Deus, e que não obedecem ao Evangelho de Nosso Senhor Jesus Cristo. O castigo deles será a ruína eterna longe da face do Senhor e do esplendor de Sua majestade".</br>
+São João, do mesmo modo falou-nos do inferno e suas chamas eternas. Quanto ao anticristo e seu falso profeta, disse: "ambos foram lançados vivos no lago de fogo, que arde com enxofre para serem atormentados noite e dia e por todos os séculos".
 </br>
-O Apóstolo Pedro diz que os ímpios partilharão do castigo dos anjos maus, que o Senhor os precipitou nas profundezas do inferno, no tormento do Tártaro. Ele os chama de filhos da maldição, a quem são reservados os horrores das trevas.</br>
+Finalmente, também o Apóstolo São Judas nos falou sobre o inferno, mostrando-nos os demônios e os condenados presos em "cadeias eternas sob as trevas", sujeitos so "castigo de fogo eterno".
 </br>
-São João, do mesmo modo falou-nos do inferno e suas chamas eternas. Quanto ao anticristo e seu falso profeta, disse: "ambos foram lançados vivos no lago de fogo, que arde com enxofre para serem atormentados noite e dia e por todos os séculos".</br>
+Em todas as epístolas inspiradas, os Apóstolos recorrem constantemente ao temor dos julgamentos de Deus e Suas punições eternas, que estão à espera dos pecadores impertinentes.
 </br>
-Finalmente, também o Apóstolo São Judas nos falou sobre o inferno, mostrando-nos os demônios e os condenados presos em "cadeias eternas sob as trevas", sujeitos so "castigo de fogo eterno".</br>
+Diante de tão claros esclarecimentos, é de se admirar que a Igreja nos apresente o castigo eterno como um dogma de fé propriamente dito? E de tal modo que, havendo quem ouse negar, ou mesmo pôr em dúvida, seja considerado herético?
 </br>
-Em todas as epístolas inspiradas, os Apóstolos recorrem constantemente ao temor dos julgamentos de Deus e Suas punições eternas, que estão à espera dos pecadores impertinentes.</br>
-</br>
-Diante de tão claros esclarecimentos, é de se admirar que a Igreja nos apresente o castigo eterno como um dogma de fé propriamente dito? E de tal modo que, havendo quem ouse negar, ou mesmo pôr em dúvida, seja considerado herético?</br>
-</br>
-Enfim, a existência do inferno é um artigo de fé católica. E estamos tão seguros disso como da existência de Deus. Assim sendo, o inferno existe.</br>
-</br>
-</br>
+Enfim, a existência do inferno é um artigo de fé católica. E estamos tão seguros disso como da existência de Deus. Assim sendo, o inferno existe.
+
 fonte: trecho retirado por Jefferson Roger do livro "O inferno - se existe - o que é - como evitá-lo de autoria de Monsenhor de Ségur
