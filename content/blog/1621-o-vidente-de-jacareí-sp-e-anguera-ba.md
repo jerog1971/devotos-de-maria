@@ -19,6 +19,4 @@ Já em Jacareí a história é bem diferente. Existe uma tentativa da aparição
 </br>
 Portanto, sigamos com Jesus que nos garantiu que o inferno não prevalecerá sobre sua igreja. Jesus sim, não se engana e não engana ninguém. Ele é a verdade e por isso sua mãe Maria Santíssima, quando desce ao mundo a mando de Deus, nada mais faz do que nos recordar a revelação do filho, sempre com seu semblante sério, mas com a pureza e o amor de mãe para com seus filhos (João 19,26). Tudo que passar disso, provém do maligno (Mateus 5,37).</br>
 </br>
-<iframe src="https://gloria.tv/embed/frame/media/VARZy5kna4KFHpdLj5cGzeF8b/width/640/height/360" width="640" height="360" frameborder="0" scrolling="no" allowfullscreen></iframe></br>
-Vídeo do Padre Duarte Souza Lara - Aparições, como discernir.</br>
-Palestra relacionada ao tema das aparições - duração 1h07min
+Fonte: Jefferson Roger
