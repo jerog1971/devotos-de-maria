@@ -20,10 +20,7 @@ Dessa forma, estes mártires se ofereciam para cumprir penitência no lugar de o
 
 “A indulgência é parcial ou plenária, conforme libera parcial ou totalmente da pena devida pelos pecados (Indulgentiarum Doctrina,2 ). Todos os fiéis podem adquirir indulgências (…) para si mesmos ou para aplicá-las aos defuntos” (CDC, cân 994).
 
-E quanto ao modo de se receber a indulgência plenária, que exceto perigo de morte, só pode se receber uma vez por dia, existem três condições: confissão sacramental que tem validade por sete dias, comunhão eucarística e oração nas intenções do Papa. Se uma das condições faltar a indulgência será parcial. Quanto a indulgência parcial algumas várias obras são enriquecidas com esse tipo de graça e alguns exemplos delas serão publicadas em nosso próximo artigo, retiradas do manual das indulgências da igreja, intitulado <a href="https://www.devotos-de-maria.com.br/2016/09/tipos-de-indulgencia-parcial.html" target="_blank">"Tipos de Indulgência Parcial"</a>.
+E quanto ao modo de se receber a indulgência plenária, que exceto perigo de morte, só pode se receber uma vez por dia, existem três condições: confissão sacramental que tem validade por sete dias, comunhão eucarística e oração nas intenções do Papa. Se uma das condições faltar a indulgência será parcial. Quanto a indulgência parcial algumas várias obras são enriquecidas com esse tipo de graça e alguns exemplos delas serão publicadas em nosso próximo artigo, retiradas do manual das indulgências da igreja, intitulado "Tipos de Indulgência Parcial".
 
-<div style="height: 0px; padding-bottom: 56.2%; position: relative; width: 100%;"><iframe allowfullscreen="" frameborder="0" height="432" scrolling="no" src="https://gloria.tv/embed/+/video/RPm2VfRAVdZE4bm7RBQ1sB9Uc" style="bottom: 0; height: 100%; left: 0; position: absolute; right: 0; top: 0; width: 100%;" width="768"></iframe></div>
-Padre Paulo Ricardo - Indulgências
-
-fonte: Jefferson Roger
+Fonte: Jefferson Roger
 
