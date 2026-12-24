@@ -53,6 +53,5 @@ Horrível não é mesmo, ouvir da boca de uma criança afirmações como estas t
 </br>
 Jesus disse que não veio para os justos, mas para os pecadores. Sigamos o seu evangelho e todos os ensinamentos da tradição católica e apostólica onde está testemunhado que o corpo de Cristo, a sua igreja, peregrina por este vale de lágrimas na comunhão dos santos e na vivência dos sacramentos e da palavra de Deus, sempre em busca de colaborar na missão da igreja do Senhor que é a de levar mais e mais pessoas para o céu. Seja pelas nossas orações, testemunhos, exemplos e atitudes.</br>
 </br>
-</br>
-fonte: Jefferson Roger e www.paulopes.com.br
+fonte: Jefferson Roger
 
