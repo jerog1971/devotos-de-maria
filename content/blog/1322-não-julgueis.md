@@ -32,10 +32,6 @@ Ou então quando dizem: "Quem sou eu para perdoar?" Ou ainda: "Só Deus perdoa",
 </br>
 Se nos ferem então, se nos magoam ou nos decepcionam, uma, duas, três ou mais vezes então o "caldo" entorna pra valer! Esquecemos completamente nestes momentos que Jesus disse a Pedro que devemos perdoar 70x7, e sabemos que isto significa "sempre". Lembrando que, temos que seguir o exemplo de Deus, que quer perdoar sempre, embora existam situações em que a pessoa se fecha ao perdão, não recorre à misericórdia divina, endurecendo e fechando o seu coração para a graça da reconciliação, amor e amizade para com nosso dono, Deus Pai nosso criador.</br>
 </br>
-Os ensinamentos celestes são muitos e todos convergem para um mesmo fim. Este artigo poderia ir adiante em sua reflexão mas já conseguimos refletir com estas poucas linhas sobre alguns detalhes esquecidos ou que não queremos sempre ter em mente. No fim, trata-se de sermos vigilantes pois é na distração que nosso cruel inimigo, sempre a espreita à dar o bote, nos apresenta a tentação, e esta distração nos faz pecar. E muitos esquecem que quem não perdoa também peca pois trata Deus como um inimigo, exigindo ser perdoado por Ele mas não querendo perdoar o próximo.</br>
-</br>
-<iframe src="https://gloria.tv/embed/frame/media/fQMoR6cUoKc/width/512/height/380" width="512" height="380" frameborder="0" scrolling="no" allowfullscreen></iframe></br>
-</br>
-</br>
-fonte: Jefferson Roger
+Os ensinamentos celestes são muitos e todos convergem para um mesmo fim. Este artigo poderia ir adiante em sua reflexão mas já conseguimos refletir com estas poucas linhas sobre alguns detalhes esquecidos ou que não queremos sempre ter em mente. No fim, trata-se de sermos vigilantes pois é na distração que nosso cruel inimigo, sempre a espreita à dar o bote, nos apresenta a tentação, e esta distração nos faz pecar. E muitos esquecem que quem não perdoa também peca pois trata Deus como um inimigo, exigindo ser perdoado por Ele mas não querendo perdoar o próximo.
 
+Fonte: Jefferson Roger
