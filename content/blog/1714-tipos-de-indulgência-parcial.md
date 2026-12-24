@@ -40,5 +40,4 @@ Esta concessão vem assinalada na const. apost. Indulgentiarum Doctrina, norma 1
 </br>
 Como vimos caro leitor, são apenas alguns exemplos de nossa rica doutrina a respeito das práticas indulgenciadas que tanto podem nos ajudar quanto ajudar os fiéis defuntos. O manual das indulgências conta com 70 obras indulgenciadas mais 35 exemplos de piedosas invocações Mãos a obra e como membros do corpo de Cristo ajudemo-nos uns aos outros.</br>
 </br>
-</br>
-fonte: por Jefferson Roger retirado dos documentos da igreja
+Fonte: por Jefferson Roger retirado dos documentos da igreja
