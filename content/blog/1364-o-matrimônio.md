@@ -6,8 +6,6 @@ heroImage: "/images/posts/1364-o-matrimônio-matrim_25C3_25B4nio.png"
 
 ![](/images/posts/1364-o-matrimônio-matrim_25C3_25B4nio.png)
 
-<div><br /></div><div><br /></div><div><br /></div><div><br /></div><div><br /></div><div><br /></div><div><br /></div><div><br /></div><div><br /></div><div><br /></div><div><br /></div><div><br /></div><div><br /></div><div><br /></div>
-
 Vez por outra podemos nos deparar em meio a alguma conversa com a seguinte pergunta: "Você é casado?" E certas vezes a resposta é "só no civil".
 
 E esta resposta que muitos dão, muitas vezes sem levar em conta o principio pensado por Deus, é a mais pura verdade. Pois o casamento se celebra na igreja perante Deus, para recebermos o sacramento do matrimônio. Onde Jesus disse que o que Deus uniu o homem não separe. Se trata de uma ordem, um mandamento.
@@ -42,5 +40,6 @@ Tente ser interessante para o outro e fazer o outro mais interessante para você
 Mateus 18,19-20- 19- Digo-vos ainda isto: se dois de vós se unirem sobre a terra para pedir, seja o que for, consegui-lo-ão de meu Pai que está nos céus.
 20- Porque onde dois ou três estão reunidos em meu nome, aí estou eu no meio deles.
 
-Lutemos por nossas famílias, pois assim quis nosso salvador, Jesus se fez família e habitou entre nós, sigamos o exemplo da sagrada família, vivendo felizes com nossa cruz e fazendo a vontade do Pai. </div><div><br /></div><div>Fonte: Jefferson Roger e adaptação do boletim da Paróquia Nossa Senhora da Luz dos Pinhais
-</div>
+Lutemos por nossas famílias, pois assim quis nosso salvador, Jesus se fez família e habitou entre nós, sigamos o exemplo da sagrada família, vivendo felizes com nossa cruz e fazendo a vontade do Pai.
+
+Fonte: Jefferson Roger e adaptação do boletim da Paróquia Nossa Senhora da Luz dos Pinhais
