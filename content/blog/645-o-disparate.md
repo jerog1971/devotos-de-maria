@@ -33,3 +33,4 @@ E encontramos ainda na carta do apóstolo São Tiago 4,4-7-8: "Todo aquele que q
 </br>
 E assim, caros leitores, peçamos sempre a Deus a Misericórdia e a oportunidade para as pessoas que não “enxergam” o sentido da vida, de se encontrarem nela com o Cristo que morreu na cruz, que deu sua vida também por elas que acham que a “religião não ajuda ninguém”, pois aquele que aceitou sofrer por cada um de nós não agiu como um hipócrita no alto do madeiro. Infelizmente o que Jesus fez, fez por muitos (Mateus 26,28) e não por todos, porque nem todos o aceitam e aceitam tudo que vem dele e isso inclui a religião. Preferem pagar o preço de viverem num caminho que não é o do Ressuscitado (João 14,6).</br>
 </br>
+Fonte: Jefferson Roger
