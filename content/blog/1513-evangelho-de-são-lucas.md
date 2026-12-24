@@ -1,7 +1,10 @@
 ---
 title: "Evangelho de São Lucas"
 date: 2016-11-07T12:15:00.007Z
+heroImage: "/static/images/biblia.png"
 ---
+
+![](/static/images/biblia.png)
 
 <b>Capítulo 1</b></br>
 </br>
