@@ -1,7 +1,10 @@
 ---
 title: "Evangelho de São Marcos"
 date: 2016-10-28T13:03:00Z
+heroImage: "/static/images/biblia.png"
 ---
+
+![](/static/images/biblia.png)
 
 <b>Capítulo 1</b></br>
 </br>
