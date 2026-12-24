@@ -27,7 +27,6 @@ O mundo nos ensina? Quem educa quem?</br>
 </br>
 Quem é cristão, católico apostólico romano não é ensinado pelo mundo. No sacramento do batismo nós renunciamos ao mundo, satanás e suas pompas e ao pecado através de nossos pais e padrinhos. Depois no sacramento da Crisma, nossa maturidade na fé nos permite renovarmos esse compromisso assumido no batismo para abraçarmos as coisas que não passam em detrimento daquelas que passam.</br>
 </br>
-Como nos relembra São João Maria Vianney, "não gasteis seu tempo com coisas que não acrescentam nada para sua salvação"!.
+Como nos relembra São João Maria Vianney, "não gasteis seu tempo com coisas que não acrescentam nada para sua salvação"!
 </br>
-</br>
-fonte: Jefferson Roger
+Fonte: Jefferson Roger
