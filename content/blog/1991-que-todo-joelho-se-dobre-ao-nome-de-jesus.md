@@ -16,7 +16,7 @@ Que falta de respeito, consideração e gratidão só para começo de conversa. 
 
 Mas enfim, os que agem assim perante aquele que se deixou pregar na cruz por nós, são os mesmos que não se admitem ajoelharem-se dentro da santa missa, da capela do santíssimo ou seja onde for. Já ouvi pessoas dizerem, e aqui também estão incluídas as mulheres, que “eu não me ajoelho diante de um padre”. Não disse, é ignorância ou falta de fé, ou os dois, pelo menos.
 
-Recordemos que no ato da consagração, ápice da celebração da santa missa, as espécies de pão e vinho, pela transubstanciação tornam-se para nós, católicos, o corpo e o sangue de nosso senhor Jesus Cristo. Recomendo aqui caros leitores, para vos enriquecer, a leitura do artigo sobre o milagre de Lanciano, que você pode encontrar <a href="http://devotos-de-maria.blogspot.com.br/2015/12/o-milagre-de-lanciano.html" target="_blank">(aqui neste site).</a>
+Recordemos que no ato da consagração, ápice da celebração da santa missa, as espécies de pão e vinho, pela transubstanciação tornam-se para nós, católicos, o corpo e o sangue de nosso senhor Jesus Cristo.
 
 Pois bem, sigamos com a reflexão. O sacerdote age “in persona Christi” (na pessoa de Cristo), representa Ele, portanto o ajoelhar-se é sempre para Jesus, sempre para o que é sagrado, sempre para o que é importantíssimo. É uma atitude de reconhecimento.
 
