@@ -29,7 +29,4 @@ Ora, se por amor a cada um de nós, fez o que fez, porque devemos agir diferente
 </br>
 Ahhh, mas alguns irão dizer que o que está feito está feito. E isso é pura verdade, mas Deus instituiu o arrependimento e o perdão, seguidos de uma profunda conversão. Pedir perdão é fácil, sempre foi. Conceder o perdão é outra história. Só perdoa quem se recorda que Jesus se entregou por nós, fazendo a vontade do Pai para nos resgatar da ofensa do paraíso. Só perdoa quem se recorda que a cada vez que se ajoelha no confessionário, para receber o sacramento da penitência, é perdoado por Jesus que nos recebe de braços abertos, sempre nos avisando para não pecarmos mais (João 5,14). E ainda, só perdoa quem reza a oração do Pai Nosso e aprende que só seremos perdoados se perdoarmos o irmão (Mateus 6,14-15).</br>
 </br>
-<div style="position:relative;width:100%;height:0;padding-bottom:56.3%;"><iframe src="https://gloria.tv/embed/+/video/spF42q6WgkkbJiTM3Jvqthm5p" width="426" height="240" frameborder="0" scrolling="no" allowfullscreen style="position:absolute;top:0;right:0;bottom:0;left:0;height:100%;width:100%;"></iframe></div>
-Padre Paulo Ricardo - O Perdão, a Justiça e a Misericórdia</br>
-</br>
-fonte: Jefferson Roger
+Fonte: Jefferson Roger
