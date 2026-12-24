@@ -6,7 +6,7 @@ heroImage: "/images/posts/2133-o-fracasso-de-satanás-protesto.png"
 
 ![](/images/posts/2133-o-fracasso-de-satanás-protesto.png)
 
-Caros leitores, como membro da associação América Precisa de Fátima, com sede nos Estados Unidos, a semanas atrás noticiei aqui neste site a pretensão dos satanistas de realizarem na cidade de Oklahoma, EUA uma missa negra no dia da Assunção de Nossa Senhora (15 de agosto), a matéria pode ser lida <a href="https://www.devotos-de-maria.com.br/2016/07/ofensa-nossa-senhora-no-dia-da-assuncao.html" target="_blank">(clicando aqui)</a>. Na ocasião toda a massa católica mobilizou-se pelo mundo afora para contra atacar neste dia em protesto, repúdio e reparação a este ato de ofensa aos Corações Santíssimos de Jesus e Maria. Segue agora o relato que recebi do presidente da associação para mostrar o resultado da empreitada católica. A tradução para o português é de minha autoria:
+Caros leitores, como membro da associação América Precisa de Fátima, com sede nos Estados Unidos, a semanas atrás noticiei aqui neste site a pretensão dos satanistas de realizarem na cidade de Oklahoma, EUA uma missa negra no dia da Assunção de Nossa Senhora (15 de agosto). Na ocasião toda a massa católica mobilizou-se pelo mundo afora para contra atacar neste dia em protesto, repúdio e reparação a este ato de ofensa aos Corações Santíssimos de Jesus e Maria. Segue agora o relato que recebi do presidente da associação para mostrar o resultado da empreitada católica. A tradução para o português é de minha autoria:
 
 “Caro Sr. Roger,
 
